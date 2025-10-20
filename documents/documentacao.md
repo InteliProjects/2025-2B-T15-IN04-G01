@@ -49,7 +49,9 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 _Link para os templates de negócios: https://drive.google.com/drive/folders/1lTqisJ_gxxtc5J5aXM8ula2kQ4MsII_M?usp=sharing_
 
-### 3.1.1. Contexto da Indústria (sprint 1)	
+### 3.1.1. Contexto da Indústria (sprint 1)
+
+Antes de desenvolver um projeto, é crucial traçar uma análise da indústria na qual o parceiro está inserido, a fim de garantir que o planejamento do produto se alinhe às expectativas e ao contexto vigente. Ao investigar fatores como ameaças ao modelo de negócio, tendências de crescimento e barreiras de entrada, é possível identificar riscos e oportunidades que moldam o cenário competitivo. Essa compreensão permite que o projeto se adapte melhor às mudanças externas e construa estratégias sólidas para manter uma posição relevante e sustentável, especialmente em setores cuja evolução ocorre de maneira veloz. Dessa forma, esta seção reúne análises que fundamentam o desenvolvimento das estratégias adotadas no projeto (nome do projeto).
 
 _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidores - 1 parágrafo; modelo de negócio - 1 parágrafo, e tendências - 1 parágrafo). Considere o setor do parceiro. Por exemplo, se o parceiro for a Rede Gazeta, o setor de Televisão.<br>
 <br>
