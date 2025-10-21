@@ -66,8 +66,8 @@ A Renault Brasil atua no setor da indústria automotiva, competindo com empresas
 
 As principais tendências do setor automotivo relacionadas à Renault Brasil incluem o aumento da demanda por mobilidade eficiente, impulsionada pela eletrificação, e a crescente importância da descarbonização na indústria global, além da popularização do modelo "As a Service". Regulamentações governamentais, como o Programa Mover e as normas de emissões Proconve L8, pressionam as montadoras a investir em eficiência energética, reduzir drasticamente as emissões de CO₂ e atender a novos padrões de segurança veicular. Paralelamente, os consumidores buscam veículos cada vez mais conectados, seguros e sustentáveis. Nesse contexto, a eletrificação, tanto híbrida quanto 100% elétrica, destaca-se como a principal tendência tecnológica, impulsionando a transição para uma mobilidade de baixo carbono. A Renault Brasil acompanha esse movimento com sua linha E-Tech, que inclui modelos como Kwid, Megane e Kangoo. Além disso, novos modelos de uso, como a “Mobilidade como Serviço” (MaaS), ganham espaço ao transformar a relação entre posse e uso do veículo. Essa mudança estimula soluções mais flexíveis para o cliente e promove formas mais eficientes de gestão de ativos de mobilidade, como os planos de assinatura “Renault on Demand”, operados pela marca Mobilize.
 
-_O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidores - 1 parágrafo; modelo de negócio - 1 parágrafo, e tendências - 1 parágrafo). Considere o setor do parceiro. Por exemplo, se o parceiro for a Rede Gazeta, o setor de Televisão.<br>
-<br>
+#### 3.1.1.4 Análise das 5 Forças de Porter
+
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
 ### 3.1.2. Análise SWOT (sprint 1)	
