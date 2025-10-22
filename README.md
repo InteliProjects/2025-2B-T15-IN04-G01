@@ -21,13 +21,13 @@
 
 ## 👩‍🏫 Professores:
 ### Orientador(a) 
-- <a href="https://www.linkedin.com/in/victorbarq/">Cláudio Fernando André</a>
+- <a href="https://www.linkedin.com/in/profclaudioandre/">Cláudio Fernando André</a>
 ### Instrutores
-- <a href="https://www.linkedin.com/in/victorbarq/">Ana Cristina dos Santos</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">André Godoi Chiovato</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Bruna Mayer Costa</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Geraldo Magela Severino Vasconcelos</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Rafael Ricardo Jacomossi</a> 
+- <a href="https://www.linkedin.com/in/anacristinadossantos/">Ana Cristina dos Santos</a>
+- <a href="https://www.linkedin.com/in/andregodoichiovato/">André Godoi Chiovato</a>
+- <a href="https://www.linkedin.com/in/bruna-mayer/">Bruna Mayer Costa</a> 
+- <a href="https://www.linkedin.com/in/geraldo-magela-severino-vasconcelos-22b1b220/">Geraldo Magela Severino Vasconcelos</a> 
+- <a href="https://www.linkedin.com/in/rafael-jacomossi-6135b0a1/">Rafael Ricardo Jacomossi</a> 
 
 ## 📜 Descrição
 
