@@ -63,12 +63,18 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
 
-&nbsp;&nbsp;&nbsp;&nbsp;Recentemente, carros elétricos vêm se tornado cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional, tiveram problemas atrelados ao barulho que seus veículos faziam, logo, seria de grande importância utilizar de testes Squeak and Rattle para melhorias em seu produto. 
+&nbsp;&nbsp;&nbsp;&nbsp; Recentemente, carros elétricos vêm se tornado cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional, tiveram problemas atrelados ao barulho que seus veículos faziam, logo, seria de grande importância utilizar de testes Squeak and Rattle para melhorias em seu produto. 
 
 &nbsp;&nbsp;&nbsp;&nbsp; O problema a ser resolvido para a Renault, se relaciona ao conceito de Squeak and Rattle, que seria a forma que objetos se chocam ou se atritam, e isso gera ruído, ruído esse presente na forma como os materiais se comportam em conjunto quando o carro se movimenta em N pistas, portanto o objetivo é desenvolver um dispositivo IoT capaz de se fixar ao carro e fornecer informações sobre as vibrações presentes ao fazer o teste de Squeak and Rattle, para a identificação de ruídos que possivelmente incomodem o usuário final. 
 
 
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
+
+&nbsp;&nbsp;&nbsp;&nbsp; A solução proposta seria o desenvolvimento de um dispositivo IoT,  capaz de auxiliar os engenheiros de simulação e pilotos de teste, nos testes de Squeak and Rattle. O objetivo dessa solução é estar no carro durante os testes, e conseguir captar vibrações durante a realização do mesmo,com auxílio de diversos sensores, para a detecção de possíveis ruídos que possam contribuir negativamente para a experiência do usuário.
+
+&nbsp;&nbsp;&nbsp;&nbsp; 
+
+
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
 
