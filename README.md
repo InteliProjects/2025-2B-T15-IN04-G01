@@ -8,7 +8,7 @@
 
 # Nome do projeto
 
-## Nome do grupo
+## OS++
 
 ## 👨‍🎓 Integrantes: 
 - <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Alessandra Nascimento Santos Sena</a>
