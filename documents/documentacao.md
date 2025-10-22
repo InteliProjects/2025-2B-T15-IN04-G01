@@ -89,7 +89,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 
 &nbsp;&nbsp;&nbsp;&nbsp; O critério de sucesso da solução será a identificação de ruídos no interior e exterior do veículo, proporcionando a Renault uma possibilidade de intervenção e aprimoramento do produto final. Ou seja, nosso dispositivo deve captar com sucesso as vibrações nos testes de Squeak and Rattle, que se caracterizam como ruído problema, assim auxiliando no mapeamento desses empecilhos ou possíveis empecilhos para o usuário final e para a Renault em relação a retrabalhos e custos adicionais.
-	
+
+&nbsp;&nbsp;&nbsp;&nbsp; A medida utilizada para avaliar, seria a identificação otimizada de ruídos tornando-os mais fáceis de se identificar, a redução de custos para a Renault, a otimização do tempo de na produção do veículo, o mapeamento mais preciso desses problemas. Assim possibilitando poupar recursos. 
+
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
 _O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
