@@ -84,6 +84,7 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 &nbsp;&nbsp;&nbsp;&nbsp; Como já elucidado nos textos acima, esse problema tem como cerne a grande popularização dos carros elétricos no Brasil,por isso, carros que fazem muito barulho, principalmente os incômodos, têm sido deixados de lado como escolha de compra da população.Portanto, os benefícios finais estão diretamente relacionados a duas personas principais: a Renault e o cliente final. 
 
+&nbsp;&nbsp;&nbsp;&nbsp; A Renault é beneficiada ao oferecer um produto cujo desempenho sonoro causa pouco ou nenhum incômodo ao consumidor, agregando valor à marca e aprimorando a experiência de uso. Além disso, há redução de custos com eventuais defeitos crônicos de montagem, que poderiam gerar recolhimentos e retrabalhos, bem como economia nos testes finais de homologação, realizados por órgãos reguladores e que demandam investimentos significativos por parte da empresa.Já o cliente final usufrui de um produto que atende plenamente às suas expectativas, oferecendo maior conforto, qualidade e satisfação.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 	
