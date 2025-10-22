@@ -76,8 +76,48 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 _O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura x.
 
-_A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estão criando. Deve ser entregue no template disponível no drive da turma. Os alunos devem enumerar os riscos, distribuí-los na matriz e justificar suas decisões._     
+<div align = "center">
+    <p>Figura x - Matriz de riscos</p>
+    <img src = "../assets/matriz-de-riscos.png">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;A descrição detalhada dos riscos, bem como os planos de ação voltados a cada um deles estão explicitados no quadro x.
+
+<div align = "center">
+    <p>Quadro x - análise dos riscos - ameaças</p>
+
+| **Número do risco** | **Ameaças** | **Descrição e análise do risco** | **Plano de ação** |
+|----------|----------|----------|----------|
+|1|Dificuldade de alinhamento entre equipe e parceiro (no caso, a Renault)|Como o projeto envolve dois segmentos distintos (acadêmico e automotivo), há diferenças de ritmo e linguagem. Nesse sentido, falhas de comunicação ou desalinhamento de expectativas podem causar atrasos ou retrabalho.| Anotar dúvidas e questões que surgem ao longo das sprints para que elas sejam sanadas pelo parceiro, a fim de que haja constante alinhamento de comunicação entre os stakeholders.|
+|2|Atraso na entrega do projeto final|Como o projeto envolve dois segmentos distintos (acadêmico e automotivo), há diferenças de ritmo e linguagem. Nesse sentido, falhas de comunicação ou desalinhamento de expectativas podem causar atrasos ou retrabalho.| Reavaliar os prazos e tamanhos das tarefas, ajustando-os com margens de contingência e priorização de atividades que demandam maior esforço, assegurando acompanhamento contínuo e comunicação assertiva entre a equipe.|
+|3|Sobrecarga ou subdimensionamento das tarefas por parte da equipe|Basicamente, o alto acúmulo de tarefas por parte de membros específicos da equipe pode gerar atrasos e baixa produtividade no contexto do projeto.| Criar um volume de tasks a cada sprint planning para que seja claro e transparente o quanto de horas estimadas cada membro da equipe irá trabalhar, a fim de evitar concentração de trabalho em poucas pessoas.|
+|4|Falta de dados suficientes para a análise final dos testes de Squeak and Rattle|Neste caso, há dependência de fatores externos como o uso de um veículo para teste e de pistas com diferentes relevos. Desse modo, caso os testes do projeto não produzam a quantidade deseja pelo parceiro para as análises entre simulações já feitas pela Renault e testes reais (objetos deste projeto), a análise final pode ser inconclusiva, não atendendo às expectativas da Renault| Planejar testes em múltiplas datas, monitorando aquisição de dados em tempo real, validando sensores antes do teste.|
+|5|Problemas de conectividade e transmissão de dados|Interrupções no WI-FI ou falhas na transmissão MQTT podem acarretar perdas de dados durante os testes do projeto, de modo a não gerar o objetivo final esperado pela equipe e pela Renault| Validar previamente a força da rede e o monitoramento em tempo real dos dados, além de garantir a redundância do armazenamento dos dados (salvar localmente) em caso de falhas.|
+|6|Alterações de requisitos pelo parceiro|Mudanças inesperadas no que tange aos requisitos funcionais e não funcionais do projeto por parte da Renault podem gerar ajustes adicionais no protótipo, na coleta e no armazenamento de dados, o que impactaria diretamente no cronograma de trabalho.| Estabelecer requisitos claros desde a primeira sprint com base no Termo de Abertura de Projeto Inteli (TAPI) e validação constante com a Renault durante as sprint reviews, além de priorizar tarefas críticas e realocar recursos e energia para atender a novos critérios que, de fato, sejam relevantes e dentro do escopo do projeto.|
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+
+&nbsp; &nbsp; &nbsp; &nbsp;Já descrição detalhada das oportunidades está no quadro x.
+
+<div align = "center">
+    <p>Quadro x - análise dos riscos - oportunidades</p>
+
+| **Número da oportunidade** | **Oportunidade** | **Descrição e análise da oportunidade** |
+|----------|----------|----------|
+|1|Dificuldade de alinhamento entre equipe e parceiro (no caso, a Renault)|O envolvimento direto e participativo da Renault no projeto assegura maior suporte técnico e validação industrial referente conhecimento de domínio do setor automotivo. Tal aspecto pode possibilitar continuidade ao projeto (com iterações) e fortalecimento institucional entre equipe, Inteli e Renault.|
+|2|Maximização da experiência do cliente da Renault com a redução de ruído|Com o vigente projeto, há a possibilidade de melhorar a experiência do usuário de produtos Renault a partir da redução de ruídos de veículos.
+|3|Otimização de processos internos da Renault|Dados obtidos a partir do projeto podem ajudar a Renault a identificar padrões e oportunidades de melhoria em seus processos de teste.|
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
 
 ### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
@@ -259,9 +299,4 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
 ## <a name="c5"></a>5. Referências
-
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
-Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
+NAPOLEÃO, Bianca Minetto. Matriz de Riscos (Matriz de Probabilidade e Impacto). [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
