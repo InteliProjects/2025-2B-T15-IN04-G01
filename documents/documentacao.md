@@ -32,8 +32,17 @@ _Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de a
 _Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem entrar em méritos técnicos ou especificações de tecnologia. Aqui importa o objetivo em si, não os meios para se chegar até lá._
 
 ## 1.2 Proposta da solução
+&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire, transmite e analisa dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão armazenados em um banco de dados e apresentados em uma plataforma as a service para a equipe de engenharia da Renault. 
 
-_Descreva resumidamente sua proposta de solução (em alto nível) e como essa solução pretende resolver o problema, atendendo os objetivos listados na seção anterior._
+&nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o sistema será composto por três partes principais:
+
+- camada de sensoriamento: composta por acelerômetros e sensores piezoelétricos para capturar os sinais dinâmicos durante os testes em diferentes pistas; 
+- camada do microcontrolador ESP32: responsável por enviar os dados obtidos pelos sensores à plataforma via protocolo MQTT;
+- camada de armazenamento e monitoramento: receberá, organizará e disponibilizará tais dados para análises posteriores.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Nesse sentido, a ferramenta supracitada gerará sinais genéricos de relação entre força, aceleração e ruídos entre os veículos da Renault e diversos tipos de pista (asfaltada, rural etc). A partir de tais dados, poder-se-á comparar a simulação (já realizada e praticada pela Renault) com os resultados desta solução, averiguando o quanto os modelos virtuais usados pela marca reproduzem com precisão o comportamento físico que será observado nos testes deste projeto. Portanto, a proposta mencionada preconiza aproximar simulação dos dados da realidade, como explicitado pelo parceiro durante o kick-off.
+
+
 
 ## 1.3 Justificativa
 
