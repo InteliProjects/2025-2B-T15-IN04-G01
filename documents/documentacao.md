@@ -87,6 +87,8 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 &nbsp;&nbsp;&nbsp;&nbsp; A Renault é beneficiada ao oferecer um produto cujo desempenho sonoro causa pouco ou nenhum incômodo ao consumidor, agregando valor à marca e aprimorando a experiência de uso. Além disso, há redução de custos com eventuais defeitos crônicos de montagem, que poderiam gerar recolhimentos e retrabalhos, bem como economia nos testes finais de homologação, realizados por órgãos reguladores e que demandam investimentos significativos por parte da empresa.Já o cliente final usufrui de um produto que atende plenamente às suas expectativas, oferecendo maior conforto, qualidade e satisfação.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
+
+&nbsp;&nbsp;&nbsp;&nbsp; O critério de sucesso da solução será a identificação de ruídos no interior e exterior do veículo, proporcionando a Renault uma possibilidade de intervenção e aprimoramento do produto final. Ou seja, nosso dispositivo deve captar com sucesso as vibrações nos testes de Squeak and Rattle, que se caracterizam como ruído problema, assim auxiliando no mapeamento desses empecilhos ou possíveis empecilhos para o usuário final e para a Renault em relação a retrabalhos e custos adicionais.
 	
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
