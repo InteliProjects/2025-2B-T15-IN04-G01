@@ -31,10 +31,9 @@
 
 ## 📜 Descrição
 
-Descreva seu projeto (até 600 palavras)
+&nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, este projeto consiste em uma solução IoT (Internet of Things) direcionada à empresa automotiva Renault. Tal proposta visa adquirir dados dinâmicos (como aceleração e força) dos veículos da marca francesa (por meio de sensores piezoelétricos e acelerômetros) e transmiti-los a uma plataforma as a service, a fim de entender com profundidade a relação entre esses dados e ruídos que surgem nos carros da companhia em diferentes perfis de pista (asfaltada, rural etc). Nesse sentido, busca-se obter uma base de dados robusta por intermédio desse sistema embarcado, com o objetivo de tornar as simulações virtuais de teste de ruídos Squeak and Rattle (já realizadas pela Renault) mais precisas, aproximando real do virtual e eliminando esses ruídos antes mesmo da produção em larga escala dos carros testados.
 
-Inclua um link para o vídeo de demonstração do funcionamento de seu projeto (sprint 5)
-
+&nbsp; &nbsp; &nbsp; &nbsp;Link do vídeo demonstrativo: será adicionado na sprint 5.
 
 ## 📁 Estrutura de pastas
 
