@@ -11,13 +11,13 @@
 ## Nome do grupo
 
 ## 👨‍🎓 Integrantes: 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 1</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 2</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 4</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 5</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 6</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 7</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Alessandra Nascimento Santos Sena</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Isabela Rosati Peçanha</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Luana de Jesus Lima</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Luiz Felipe Paravatti Maciel Hinuy</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Mariana Pereira de Souza</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Paulo Vitor Barros de Almeida</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Sarah Araujo Duarte</a>
 
 ## 👩‍🏫 Professores:
 ### Orientador(a) 
