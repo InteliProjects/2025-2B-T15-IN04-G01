@@ -153,6 +153,11 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 ### 3.1.7. Bill of Material (BOM)
 &nbsp; &nbsp; &nbsp; &nbsp;De modo geral, Bill of Materials (BOM) é uma lista com todos os componentes necessários para a criação de um projeto. Com base nisso, realizou-se o quadro subsequente para mostrar os elementos utilizados neste projeto.
 
+| **Nome** | **Quantidade** | **Descrição** | **Preço** |
+|----------|----------|----------|----------|
+
+
+
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
 ### 3.2.1. Personas (sprint 1)	
