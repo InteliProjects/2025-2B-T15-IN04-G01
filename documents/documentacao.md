@@ -72,8 +72,7 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 &nbsp;&nbsp;&nbsp;&nbsp; A solução proposta seria o desenvolvimento de um dispositivo IoT,  capaz de auxiliar os engenheiros de simulação e pilotos de teste, nos testes de Squeak and Rattle. O objetivo dessa solução é estar no carro durante os testes, e conseguir captar vibrações durante a realização do mesmo,com auxílio de diversos sensores, para a detecção de possíveis ruídos que possam contribuir negativamente para a experiência do usuário.
 
-&nbsp;&nbsp;&nbsp;&nbsp; 
-
+&nbsp;&nbsp;&nbsp;&nbsp; Esses objetos visam garantir melhorias no produto final entregue ao cliente, e a valorização do insumo conquistado, permitindo os carros da Renault mesmo com motor híbrido ou convencional, se assimilarem a carros que não emitem ou emitem pouco barulho.
 
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
