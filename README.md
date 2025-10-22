@@ -21,14 +21,13 @@
 
 ## 👩‍🏫 Professores:
 ### Orientador(a) 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 1</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Cláudio Fernando André</a>
 ### Instrutores
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 2</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 4</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 5</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 6</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 7</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Ana Cristina dos Santos</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">André Godoi Chiovato</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Bruna Mayer Costa</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Geraldo Magela Severino Vasconcelos</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Rafael Ricardo Jacomossi</a> 
 
 ## 📜 Descrição
 
