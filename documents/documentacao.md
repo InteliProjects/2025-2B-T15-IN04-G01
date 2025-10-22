@@ -63,6 +63,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
 
+&nbsp;&nbsp;&nbsp;&nbsp;Recentemente, carros elétricos vêm se tornado cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional, tiveram problemas atrelados ao barulho que seus veículos faziam, logo, seria de grande importância utilizar de testes Squeak and Rattle para melhorias em seu produto. 
+
+
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
