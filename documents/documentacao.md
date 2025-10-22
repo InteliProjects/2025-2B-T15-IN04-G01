@@ -56,8 +56,32 @@ _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidor
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
 ### 3.1.2. Análise SWOT (sprint 1)	
+<img src="../assets/SWOT.png" alt="Análise SWOT">
 
+&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto.
+
+#### Forças:
+- Presença global -> A Renault é uma empresa com uma forte presença internacional, ocupando mercados automotivos importantes, especialmente o europeu, onde ela possui um market share de 11,9%. Dessa forma, sua consolidação no mercado internacional garante visibilidade e estabilidade para a marca.
+- Parcerias significativas -> Desde 1999, a aliança Renault-Nissan fortaleceu a posição das empresas no mercado, beneficiando fortemente as duas. 
+- Boa reputação e credibilidade -> A empresa está em funcionamento há 126 anos, tendo construído ao longo dos anos uma marca sólida e confiável.
+
+#### Fraquezas:
+- Dependência do mercado europeu -> A maior parte das vendas da Renault está concentrada em países da Europa (11 dos 15 principais países com mais vendas da empresa). Isso a torna vulnerável às crises e oscilações econômicas europeias.
+- Recalls abalando a imagem da empresa -> A ocorrência de diversos recalls nos últimos anos tem abalado a boa imagem da empresa quanto à qualidade. Além disso, esse acontecimento gera custos adicionais de correção para a empresa que devem ser evitados.
+- Ausência de presença relevante no mercado da Ásia e América do Norte -> A empresa possui presença baixa em países das Américas e Ásia, tendo destaque somente no Brasil, Índia e Coreia do Sul (únicos países das Américas e Ásia dentro dos 15 maiores mercados da Renault). Países com importantes mercados dentro dessas regiões não estão sendo aproveitados. A ausência de atuação significativa em países como Estados Unidos e China, por exemplo, pode ser uma fragilidade competitiva, já que esses países representam os dois maiores mercados automotivos do mundo.
+
+#### Oportunidades:
+- Crescimento em mercados emergentes -> Devido ao crescimento das economias, a demanda por automóveis está aumentando em regiões como Índia, no Sudeste Asiático e na África. A Renault poderia se aproveitar desse cenário para ampliar ainda mais sua presença e consolidar novos mercados.
+- Expansão para carros híbridos -> Com o crescimento da importância dada à mobilidade sustentável, a empresa vem ampliando sua oferta de veículos elétricos, atualmente com 3 modelos principais. No entanto, investimentos em carros híbridos, por exemplo, poderiam ampliar a gama de perfis de clientes atingidos pela marca. Assim, atingindo também aqueles que buscam os benefícios da tecnologia elétrica, mas que ainda valorizam os motores a combustão.
+- Parcerias em tecnologia de baterias para veículos elétricos -> A parceria com empresas especializadas em baterias e tecnologias de energia limpa pode reduzir custos de produção e aumentar a eficiência na produção de veículos elétricos, fortalecendo ainda mais a competitividade da marca.
+
+#### Ameaças:
+- Mercado oceano vermelho -> O setor automotivo atualmente é bastante saturado, com diversas grandes marcas oferecendo produtos semelhantes. Assim, podemos chamar esse mercado de um oceano vermelho, onde a competição é voraz e a busca pela diferenciação por inovação é essencial.
+- Pressão por alternativas ambientalmente amigáveis -> A pressão por veículos ambientalmente amigáveis tem aumentado cada vez mais. Isso pode gerar custos adicionais à empresa de adaptação. Porém, ao mesmo tempo, se a Renault optar por ir contra esse fluxo, pode acabar perdendo parte de sua competitividade no mercado.
+- Tendência de aumento de preço no mercado de commodities -> A tendência de alta nos preços das matérias-primas como aço, alumínio e lítio ataca diretamente o custo na cadeia produtiva dos veículos, afetando o custo de produção e consequentemente as margens de lucro e competitividade dos preços.
 _A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
+
+
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
