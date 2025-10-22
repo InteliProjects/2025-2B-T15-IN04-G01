@@ -77,6 +77,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
 
+&nbsp;&nbsp;&nbsp;&nbsp; A proposta da solução deve ser utilizada de algumas formas distintas para atingir o resultado esperado. Durante os testes de Squeak and Rattle pelos pilotos de teste, deve se utilizar a solução física o hardware para a coleta de informações relevantes para o banco de dados, permitindo ao engenheiro de simulação ter acesso a essas informações a partir de uma referência gráfica, para a implementação de melhorias nos testes e feedbacks referentes a possíveis barulhos identificados facilitando a melhora do produto final.
+
+
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
