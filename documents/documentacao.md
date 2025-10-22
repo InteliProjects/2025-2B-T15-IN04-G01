@@ -82,6 +82,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
 
+&nbsp;&nbsp;&nbsp;&nbsp; Como já elucidado nos textos acima, esse problema tem como cerne a grande popularização dos carros elétricos no Brasil,por isso, carros que fazem muito barulho, principalmente os incômodos, têm sido deixados de lado como escolha de compra da população.Portanto, os benefícios finais estão diretamente relacionados a duas personas principais: a Renault e o cliente final. 
+
+
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 	
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
