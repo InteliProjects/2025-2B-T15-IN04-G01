@@ -164,9 +164,17 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 &nbsp; &nbsp; &nbsp; &nbsp;Esta política de privacidade informa como o projeto X, desenvolvido pelo grupo X, trata os dados coletados durante o uso da solução IoT está em conformidade com a Lei nº 13.709/2018 – LGPD. Desta forma, entende-se que a empresa Renault do Brasil LTDA, pessoa jurídica de direito privado, com filial brasileira em São José dos Pinhais - Paraná, de CNPJ 00.913.443/0001-73, se faz ciente dos dados a serem coletados pelo grupo X por meio deste documento, bem como o desenvolvimento da solução IoT que sana o problema apresentado pela mesma. Os dados levantados serão utilizados unicamente para o desenvolvimento do Minimum Viable Product (MVP) da solução, sendo proibido o compartilhamento dos mesmos de maneira pública sem o consentimento da empresa parceira.
 
 #### 3.1.6.2 Informações sobre o tratamento de dados
-Os dados coletados a partir dos componentes informados na seção 3.1.6.4[guia para seção 3.1.6.4](#c7) e transmitidos para a plataforma de armazenamento em nuvem via protocolo MQTT. 
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados a partir dos componentes informados na [seção 3.1.6.4](#c7) e transmitidos para a plataforma de armazenamento em nuvem via protocolo MQTT. 
 
 #### 3.1.6.3 Quais são os dados coletados
+&nbsp; &nbsp; &nbsp; &nbsp;Dentre os dados a serem coletados automaticamente se encontram:
+
+- Aceleração do veículo.
+- Força da fricção mecânica identificada.
+- Ruído mecânico.
+- Tempo de execução do teste.
+- Data de execução do teste.
+- Conexão com rede Wi-Fi.
 
 #### <a name="c7"></a>3.1.6.4 Onde os dados são coletados 
 
