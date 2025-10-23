@@ -114,6 +114,7 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 |5|Problemas de conectividade e transmissão de dados|Interrupções no WI-FI ou falhas na transmissão MQTT podem acarretar perdas de dados durante os testes do projeto, de modo a não gerar o objetivo final esperado pela equipe e pela Renault| Validar previamente a força da rede e o monitoramento em tempo real dos dados, além de garantir a redundância do armazenamento dos dados (salvar localmente) em caso de falhas.|
 |6|Alterações de requisitos pelo parceiro|Mudanças inesperadas no que tange aos requisitos funcionais e não funcionais do projeto por parte da Renault podem gerar ajustes adicionais no protótipo, na coleta e no armazenamento de dados, o que impactaria diretamente no cronograma de trabalho.| Estabelecer requisitos claros desde a primeira sprint com base no Termo de Abertura de Projeto Inteli (TAPI) e validação constante com a Renault durante as sprint reviews, além de priorizar tarefas críticas e realocar recursos e energia para atender a novos critérios que, de fato, sejam relevantes e dentro do escopo do projeto.|
 
+
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
@@ -126,9 +127,10 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 
 | **Número da oportunidade** | **Oportunidade** | **Descrição e análise da oportunidade** |
 |----------|----------|----------|
-|1|Dificuldade de alinhamento entre equipe e parceiro (no caso, a Renault)|O envolvimento direto e participativo da Renault no projeto assegura maior suporte técnico e validação industrial referente conhecimento de domínio do setor automotivo. Tal aspecto pode possibilitar continuidade ao projeto (com iterações) e fortalecimento institucional entre equipe, Inteli e Renault.|
-|2|Maximização da experiência do cliente da Renault com a redução de ruído|Com o vigente projeto, há a possibilidade de melhorar a experiência do usuário de produtos Renault a partir da redução de ruídos de veículos.
-|3|Otimização de processos internos da Renault|Dados obtidos a partir do projeto podem ajudar a Renault a identificar padrões e oportunidades de melhoria em seus processos de teste.|
+|1|Parceria direta com a Renault, uma das maiores montadoras de carros presentes no Brasil|O envolvimento direto e participativo da Renault no projeto assegura maior suporte técnico e validação industrial referente conhecimento de domínio do setor automotivo. Tal aspecto pode possibilitar continuidade ao projeto (com iterações) e fortalecimento institucional entre equipe, Inteli e Renault.|
+|2|Expansão do projeto para outros segmentos de veículos|Com o vigente projeto, há a possibilidade de aprimorá-lo para inserção em outros mercados de veículos, como por exemplo o de motocicletas.
+|3|Tornar-se referência nacional no processo de detecção de ruídos no setor automotivo |Projetos como este são novos no mercado, ou seja, representam um oceano azul nesse sentido.|
+|4|Capacidade de integração com outras tecnologias|Além de IoT, o vigente projeto pode utilizar outras tecnologias emergentes da indústria 4.0, como machine learning para previsão de ruídos|
 
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
