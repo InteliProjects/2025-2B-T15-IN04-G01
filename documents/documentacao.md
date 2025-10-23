@@ -187,12 +187,16 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão utilizados unicamente para a análise do desempenho das peças do veículo escolhido para teste, não tendo assim outra finalidade a não ser esta.
 
 #### 3.1.6.6 Onde os dados ficam armazenados 
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados em uma plataforma de armazenamento em nuvem.
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados de outubro à dezembro de 2025, enquanto a solução ainda estiver em desenvolvimento. 
 
 #### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
+&nbsp; &nbsp; &nbsp; &nbsp;Atualmente o uso de cookies e/ou tecnologias semelhantes não se aplica ao desenvolvimento do projeto atual.
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
+
 
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
 
