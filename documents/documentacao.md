@@ -280,8 +280,7 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 ## <a name="c5"></a>5. Referências
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
-Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
+CNN Brasil. 57% dos motoristas terão um carro elétrico nos próximos 10 anos. São Paulo: CNN Brasil, 2024. <br>
+Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/
+ <br>
+Acesso em: 23 out. 2025.
