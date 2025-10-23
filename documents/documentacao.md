@@ -91,9 +91,44 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 	
-### 3.1.4. Value Proposition Canvas (sprint 1)	
+### 3.1.4. Value Proposition Canvas
 
-_O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
+&nbsp;&nbsp;&nbsp;&nbsp;O Canvas de Proposta de Valor é uma ferramenta estratégica crucial que define como o projeto se alinha às necessidades e expectativas dos clientes. O modelo estruturado, desenvolvido por Alexander Osterwalder, aborda os elementos que geram valor (Ganhos e Criadores de Ganho) e os desafios que são resolvidos (Dores e Analgésicos), garantindo que o desenvolvimento da solução seja centrado no cliente (OSTERWALDER et al., 2019).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Frente ao desafio de identificar e eliminar barulhos (Squeak & Rattle) nos veículos antes do lançamento, processo marcado pela ineficiência e alto custo dos testes físicos, a solução proposta foca na implementação de um sistema IoT embarcado capaz de coletar dados dinâmicos reais (como aceleração e força) diretamente do veículo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa abordagem visa aumentar a confiabilidade e a precisão das simulações virtuais, substituindo parte dos testes físicos. O objetivo é reduzir custos e tempo de desenvolvimento, melhorar a percepção de qualidade da marca e posicionar a empresa (Renault) como pioneira na aplicação de IoT para validação de produtos.
+
+#### Estrutura da Proposta de Valor
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado na tabela x:
+
+<div align = "center">
+    <p>Quadro x - Proposta de Valor e Perfil do Cliente</p>
+</div>
+
+| Proposta de Valor (Solução) | Perfil do Cliente (Necessidade) |
+| :--- | :--- |
+| **1. Criadores de Ganho** | **1. Ganhos (Benefícios Desejados)** |
+| - Aumenta a velocidade de lançamento de novos modelos sem comprometer a qualidade.<br>- Gera aprendizado contínuo com base em dados reais.<br>- Posiciona a Renault como pioneira na aplicação de IoT. | - Veículos mais silenciosos e refinados.<br>- Aumento da precisão e confiabilidade das simulações virtuais.<br>- Redução de custos e tempo ao substituir testes físicos por virtuais. |
+| **2. Produtos e Serviços** | **2. Tarefas do Cliente (Jobs)** |
+| - Sistema IoT embarcado capaz de coletar dados dinâmicos (aceleração e força). | - Identificar e eliminar barulhos S&R (Squeak & Rattle) nos veículos antes do lançamento.<br>- Integrar dados reais às simulações virtuais ("e-line").<br>- Substituir parte dos testes físicos por simulações digitais. |
+| **3. Analgésicos (Aliviadores de Dor)** | **3. Dores (Pontos de Frustração)** |
+| - Redução de custos e tempo de desenvolvimento ao substituir testes físicos.<br>- Aumento da confiabilidade e previsibilidade de testes virtuais.<br>- Melhoria na percepção de qualidade ao realizar testes mais precisos e eficazes. | - Ineficiência e alto custo dos testes físicos.<br>- Falta de dados reais para realizar simulações virtuais.<br>- Prejuízos à marca devido a ruídos não identificados. |
+
+<div align = "center">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+
+#### 3.1.4.3. Conclusão
+
+&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa.
+
+<div align = "center">
+    <p>Figura x - Canvas Proposta de Valor</p>
+    <img src = "../assets/canvas-proposta-de-valor.png">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 &nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura x.
@@ -326,3 +361,5 @@ NAPOLEÃO, Bianca Minetto. Matriz de Riscos (Matriz de Probabilidade e Impacto).
 RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil.** [S. l.], 15 abr. 2025. Disponível em: https://www.imprensa.renault.com.br/release/item/renault-kardian-atinge-50-mil-unidades-produzidas-no-brasil?utm_source=carro.blog.br. Acesso em: 21 out. 2025.
 
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
+
+OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. Value Proposition Design: como criar produtos e serviços que os clientes desejam. Rio de Janeiro: Alta Books, 2019. Tradução de Luís Fernando Tannous.
