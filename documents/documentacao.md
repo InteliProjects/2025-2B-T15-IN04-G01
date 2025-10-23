@@ -177,13 +177,14 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 - Conexão com rede Wi-Fi.
 
 #### <a name="c7"></a>3.1.6.4 Onde os dados são coletados
- &nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes: 
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes: 
 
 - Acelerômetro: dados de aceleração.
 - Sensor Piezoelétrico: dados de capta energia mecânica (como força e vibração) e a converte em energia elétrica.
 - ESP32: conexão Wi-Fi. 
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão utilizados unicamente para a análise do desempenho das peças do veículo escolhido para teste, não tendo assim outra finalidade a não ser esta.
 
 #### 3.1.6.6 Onde os dados ficam armazenados 
 
