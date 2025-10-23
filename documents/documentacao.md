@@ -25,7 +25,12 @@
 
 # <a name="c1"></a>1. Introdução (sprint 1)
 
-_Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de atuação e posicionamento no mercado. Maiores detalhes deverão ser descritos na seção 4. Descreva resumidamente o problema a ser resolvido (sem ainda mencionar a solução)._
+&nbsp; &nbsp; &nbsp; &nbsp;O Grupo Renault chegou ao Brasil em 1998 com a inauguração do Complexo Industrial Ayrton Senna, no Paraná, surgindo assim a divisão Renault Brasil uma empresa de grande porte, que se estabeleceu como uma marca de destaque no mercado nacional, tendo mais de 5,1 bilhões de reais em investimentos no Brasil entre 2021 e 2025, tendo o país como 2° maior mercado no mundo, perdendo apenas para França, segundo kick-off realizado com parceiro. 
+
+&nbsp; &nbsp; &nbsp; &nbsp;A empresa com atuação na indústria automotiva conta com uma gama completa de veículos, destacando-se pela inovação e o pioneirismo em mobilidade elétrica no país. A mesma inclui em sua fabricação desde os carros híbridos aos manuais até sua divisão de veículos E-Tech (carros 100% elétricos), como Kwid E-Tech. Além disso, a companhia também conta com os serviços Renault On Demand,voltado ao aluguel de veículos a longo prazo e o Instituto Renault, voltado para ações socioambientais, colaborando com o desenvolvimento da sociedade, impactando mais de 940 mil pessoas ao longo de seus 14 anos de atuação nos eixos de inclusão e segurança (RENAULT DO BRASIL, 2025).
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, no presente projeto, o desafio proposto vem do interesse da empresa em oferecer aos seus clientes carros com menos ruídos, melhorando a experiência e a percepção de ruídos aos usuários. A demanda neste segmento vem sendo crescente após a vinda dos carros elétricos, desta forma, buscando antecipar-se dentro do mercado, a empresa busca aprimorar as métricas no momento do desenvolvimento de seus veículos, oferecendo mais qualidade ao seu cliente final. 
+
 
 ## 1.1 Objetivos
 
@@ -317,3 +322,7 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 ## <a name="c5"></a>5. Referências
 NAPOLEÃO, Bianca Minetto. Matriz de Riscos (Matriz de Probabilidade e Impacto). [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
+
+RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil.** [S. l.], 15 abr. 2025. Disponível em: https://www.imprensa.renault.com.br/release/item/renault-kardian-atinge-50-mil-unidades-produzidas-no-brasil?utm_source=carro.blog.br. Acesso em: 21 out. 2025.
+
+RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
