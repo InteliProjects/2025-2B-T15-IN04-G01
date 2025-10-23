@@ -56,9 +56,14 @@ _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidor
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
 ### 3.1.2. Análise SWOT (sprint 1)	
-<img src="../assets/SWOT.png" alt="Análise SWOT">
+&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto.
+<div align = "center">
+    <p>Figura x - Análise SWOT</p>
+    <img src = "../assets/SWOT.png">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
 
 #### Forças:
 - Presença global -> A Renault é uma empresa com uma forte presença internacional, ocupando mercados automotivos importantes, especialmente o europeu, onde ela possui um market share de 11,9%. Dessa forma, sua consolidação no mercado internacional garante visibilidade e estabilidade para a marca.
