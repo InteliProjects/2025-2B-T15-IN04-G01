@@ -199,6 +199,7 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 &nbsp; &nbsp; &nbsp;Os dados coletados por meio da solução Barbegazi serão compartilhados apenas com o escritório de projetos da rede Inteli e os stakeholders do projeto. 
 
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+&nbsp; &nbsp; &nbsp;Para a realização das medidas de segurança do projeto Barbegazi, adotamos as técnicas organizacionais necessárias ao caso atual. Dentre essas medidas está o método de transmissão de dados (Protocolo MQTT), além de estarem armazenados em uma plataforma em nuvem. Garantindo assim a segurança dos dados coletados por meio da solução desenvolvida.  
 
 #### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
 
