@@ -32,7 +32,7 @@ _Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de a
 _Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem entrar em méritos técnicos ou especificações de tecnologia. Aqui importa o objetivo em si, não os meios para se chegar até lá._
 
 ## 1.2 Proposta da solução
-&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire, transmite e analisa dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão armazenados em um banco de dados e apresentados em uma plataforma as a service para a equipe de engenharia da Renault. 
+&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão armazenados em um banco de dados e apresentados em uma plataforma as a service para a equipe de engenharia da Renault. 
 
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o sistema será composto por três partes principais:
 
@@ -40,13 +40,13 @@ _Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem e
 - camada do microcontrolador ESP32: responsável por enviar os dados obtidos pelos sensores à plataforma via protocolo MQTT;
 - camada de armazenamento e monitoramento: receberá, organizará e disponibilizará tais dados para análises posteriores.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Nesse sentido, a ferramenta supracitada gerará sinais genéricos de relação entre força, aceleração e ruídos entre os veículos da Renault e diversos tipos de pista (asfaltada, rural etc). A partir de tais dados, poder-se-á comparar a simulação (já realizada e praticada pela Renault) com os resultados desta solução, averiguando o quanto os modelos virtuais usados pela marca reproduzem com precisão o comportamento físico que será observado nos testes deste projeto. Portanto, a proposta mencionada preconiza aproximar simulação dos dados da realidade, como explicitado pelo parceiro durante o kick-off.
+&nbsp; &nbsp; &nbsp; &nbsp;Nesse sentido, a ferramenta supracitada gerará sinais de relação entre força, aceleração e ruídos entre os veículos da Renault e diversos tipos de pista (asfaltada, rural etc). A partir de tais dados, poder-se-á comparar a simulação (já realizada e praticada pela Renault) com os resultados desta solução, averiguando o quanto os modelos virtuais usados pela marca reproduzem com precisão o comportamento físico que será observado nos testes deste projeto. Portanto, a proposta mencionada preconiza aproximar simulação dos dados da realidade, como explicitado pelo parceiro durante o kick-off.
 
 
 
 ## 1.3 Justificativa
 
-&nbsp; &nbsp; &nbsp; &nbsp;De modo geral, a solução proposta e explicitada na seção 1.2 assegura à Renault uma averiguação precisa no que se refere a causadores de ruído no contexto de seus testes de Squeak and Rattle, com base em dados dinâmicos já mencionados previamente.Tal ponto acarreta a possibilidade de identificar padrões específicos de vibração e força que geram os ruídos indesejados, permitindo que a equipe de engenharia da Renault compreenda as condições exatas em que Squeak e Rattle ocorrem.
+&nbsp; &nbsp; &nbsp; &nbsp;De modo geral, a solução proposta e explicitada na seção 1.2 assegura à Renault uma averiguação precisa no que se refere a causadores de ruído no contexto de seus testes de Squeak and Rattle, com base em dados dinâmicos já mencionados previamente. Tal ponto acarreta a possibilidade de identificar padrões específicos de vibração e força que geram os ruídos indesejados, permitindo que a equipe de engenharia da Renault compreenda as condições exatas em que Squeak e Rattle ocorrem.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Ademais, tal análise auxilia significativamente na comparação entre simulações e realidade, enfatizando divergências e possibilitando ajustes nos modelos virtuais utilizados nos projetos da empresa automotiva mencionada. Com isso, a solução proposta atenua os riscos de falhas no que diz respeito a ruídos nos veículos da Renault antes da produção em larga escala, o que gera menores custos de manutenção à companhia.
 
