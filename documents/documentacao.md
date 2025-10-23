@@ -63,9 +63,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
 
-&nbsp;&nbsp;&nbsp;&nbsp; Recentemente, carros elétricos vêm se tornado cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional, tiveram problemas atrelados ao barulho que seus veículos faziam, logo, seria de grande importância utilizar de testes Squeak and Rattle para melhorias em seu produto. 
+&nbsp;&nbsp;&nbsp;&nbsp; Recentemente, carros elétricos vêm se tornando cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional tiveram problemas atrelados ao barulho que seus veículos faziam, já que o ruído se tornou um fator de desconforto perceptível ao consumidor. 
 
-&nbsp;&nbsp;&nbsp;&nbsp; O problema a ser resolvido para a Renault, se relaciona ao conceito de Squeak and Rattle, que seria a forma que objetos se chocam ou se atritam, e isso gera ruído, ruído esse presente na forma como os materiais se comportam em conjunto quando o carro se movimenta em N pistas, portanto o objetivo é desenvolver um dispositivo IoT capaz de se fixar ao carro e fornecer informações sobre as vibrações presentes ao fazer o teste de Squeak and Rattle, para a identificação de ruídos que possivelmente incomodem o usuário final. 
+&nbsp;&nbsp;&nbsp;&nbsp; O problema a ser resolvido para a Renault se relaciona ao conceito de Squeak and Rattle, que seria a forma que objetos se chocam ou se atritam, gerando ruído, ruído esse presente na forma como os materiais se comportam em conjunto quando o carro se movimenta em diferentes pistas, impactando diretamente a experiência do usuário final e a percepção de qualidade do produto.
 
 
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
