@@ -88,10 +88,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 
-&nbsp;&nbsp;&nbsp;&nbsp; O critério de sucesso da solução será a identificação de ruídos no interior e exterior do veículo, proporcionando a Renault uma possibilidade de intervenção e aprimoramento do produto final. Ou seja, nosso dispositivo deve captar com sucesso as vibrações nos testes de Squeak and Rattle, que se caracterizam como ruído problema, assim auxiliando no mapeamento desses empecilhos ou possíveis empecilhos para o usuário final e para a Renault em relação a retrabalhos e custos adicionais.
+&nbsp;&nbsp;&nbsp;&nbsp; O critério de sucesso da solução será a identificação precisa de ruídos no interior e exterior do veículo, proporcionando à Renault a possibilidade de intervenção e aprimoramento do produto final. Ou seja, o dispositivo deve captar com sucesso as vibrações presentes nos testes de Squeak and Rattle, que se caracterizam como ruídos-problema, auxiliando no mapeamento desses empecilhos ou possíveis falhas que possam gerar desconforto ao usuário final, além de retrabalhos e custos adicionais para a Renault.
 
-&nbsp;&nbsp;&nbsp;&nbsp; A medida utilizada para avaliar, seria a identificação otimizada de ruídos tornando-os mais fáceis de se identificar, a redução de custos para a Renault, a otimização do tempo de na produção do veículo, o mapeamento mais preciso desses problemas. Assim possibilitando poupar recursos. 
-
+&nbsp;&nbsp;&nbsp;&nbsp; As métricas utilizadas para avaliação serão baseadas em parâmetros físicos coletados durante os testes, conforme descrito no TAPI, como aceleração (A × t) e força (F × t). Esses dados permitirão quantificar a intensidade e a frequência das vibrações, tornando possível identificar de forma mais precisa a origem dos ruídos. A partir dessas medições, será possível avaliar a eficiência na identificação dos ruídos, a redução de custos de retrabalho, a otimização do tempo de produção e o mapeamento detalhado dos pontos críticos. Assim, o projeto possibilita o uso mais eficiente dos recursos e contribui para o aprimoramento contínuo dos processos da Renault.
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
 _O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
