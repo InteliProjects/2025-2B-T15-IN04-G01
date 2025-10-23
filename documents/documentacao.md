@@ -84,9 +84,6 @@ A análise de 5 forças deve ser feita considerando também o parceiro, o aluno 
 - Mercado com muitos competidores -> O setor automotivo atualmente é bastante saturado, com diversas grandes marcas oferecendo produtos semelhantes. Assim, com a competição voraz, a busca pela diferenciação por inovação é essencial.
 - Pressão por alternativas ambientalmente amigáveis -> A pressão por veículos ambientalmente amigáveis tem aumentado cada vez mais. Isso pode gerar custos adicionais à empresa de adaptação. Porém, ao mesmo tempo, se a Renault optar por ir contra esse fluxo, pode acabar perdendo parte de sua competitividade no mercado.
 - Tendência de aumento de preço no mercado de commodities -> A tendência de alta nos preços das matérias-primas como aço, alumínio e lítio ataca diretamente o custo na cadeia produtiva dos veículos, afetando o custo de produção e consequentemente as margens de lucro e competitividade dos preços.
-_A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
-
-
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
