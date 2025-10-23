@@ -126,7 +126,7 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 <div align = "center">
     <p>Figura x - Canvas Proposta de Valor</p>
-    <img src = "../assets/canvas-proposta-de-valor-v2.png" widht="800">
+    <img src = "../assets/canvas-proposta-de-valor-v2.png" width="800">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
