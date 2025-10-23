@@ -168,8 +168,11 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 |Capacitor de 10uF e 25V|1|Componente de carga e descarga para atenuar os ruídos nos sensores piezoelétricos|R$ 0,15, segundo [Baú da Eletrônica](https://www.baudaeletronica.com.br/produto/capacitor-eletrolitico-10uf-25v-105c.html?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&gad_source=1&gad_campaignid=20292490697&gbraid=0AAAAADonfB1oW_gyCiLelP0wva7AZsAq_&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEjtpklCOhrYRaeZVC87QUE8s9LfLxbvZBMxgPFd2W_cJYdmmupPVRRoCMkIQAvD_BwE)
 
 <p>Fonte: material produzido pelos autores (2025).</p>
-
 </div>
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, tais materiais serão os norteadores para a execução do protótipo deste projeto. 
+
 <br>
 
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
