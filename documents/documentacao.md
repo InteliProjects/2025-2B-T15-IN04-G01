@@ -34,7 +34,20 @@
 
 ## 1.1 Objetivos
 
-_Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem entrar em méritos técnicos ou especificações de tecnologia. Aqui importa o objetivo em si, não os meios para se chegar até lá._
+#### 1.1.1 Objetivos Gerais
+
+&nbsp; &nbsp; &nbsp; &nbsp;A Renault Brasil possui como objetivo geral entregar qualidade e inovação mantendo o pioneirismo em conceitos, inovações em tecnologias e soluções para melhorar a dirigibilidade para seus clientes, investindo também em novas modalidades de vendas, créditos e garantias ampliadas beneficiando diretamente seus compradores. Além disso, a marca busca manter um compromisso com a sustentabilidade, reduzindo emissões no ciclo de vida dos veículos, preservando a flora local ao redor de suas fábricas e trabalhando na expansão da produção de carros elétricos. 
+
+&nbsp; &nbsp; &nbsp; &nbsp;Com o projeto, a empresa possui como principal objetivo geral melhorar os custos de produção no momento de realizar os testes para identificação de ruídos, buscando aprimorar a experiência de seus clientes e entregando carros com menos barulhos, mantendo seus índices de qualidade, reputação e fidelização de seu público. 
+
+#### 1.1.2 Objetivos Específicos com o projeto.
+
+- **Diminuição dos ruídos presentes em seus veículos:**  a empresa busca uma solução capaz de auxiliar de forma efetiva no momento de identificação desses ruídos durante a produção, permitindo entregar produtos com menos barulhos conforme a demanda atual do mercado. 
+- **Agregar valor ao produto final e para o cliente:** visando manter a fidelidade de seus atuais clientes, identificar os ruídos no momento de produção permite entregar um produto final de maior qualidade de acordo com o esperado pelos clientes e o mercado do qual a empresa se encontra. 
+- **Manter-se competitivo no mercado em relação a outras marcas:** a empresa busca manter-se relevante no mercado, competindo diretamente com outras marcas em relação ao tratamento de ruídos em veículos. 
+
+- **Otimizar o tempo de teste de ruídos no momento da produção:** diminuição dos custos de produção e manutenção de seus veículos em comparação a simulações já realizadas pela empresa, de modo que aproxime os testes virtuais se aproximem dos reais. 
+
 
 ## 1.2 Proposta da solução
 
@@ -75,9 +88,35 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
-### 3.1.2. Análise SWOT (sprint 1)	
+### 3.1.2. Análise SWOT
+&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
 
-_A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
+<div align = "center">
+    <p>Figura x - Análise SWOT</p>
+    <img src = "../assets/SWOT.png">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+#### Forças:
+- Presença global -> A Renault é uma empresa com uma forte presença internacional, ocupando mercados automotivos importantes, especialmente o europeu, onde ela possui um market share de 11,9% (REUTERS, 2025). Dessa forma, sua consolidação no mercado internacional garante visibilidade e estabilidade para a marca.
+- Parcerias significativas -> Desde 1999, a aliança Renault-Nissan fortaleceu a posição das empresas no mercado, beneficiando fortemente as duas. 
+- Boa reputação e credibilidade -> A empresa está em funcionamento há 126 anos, tendo construído ao longo dos anos uma marca sólida e confiável.
+
+#### Fraquezas:
+- Dependência do mercado europeu -> A maior parte das vendas da Renault está concentrada em países da Europa (REUTERS, 2025). Isso a torna vulnerável às crises e oscilações econômicas europeias.
+- Recalls abalando a imagem da empresa -> A ocorrência de diversos recalls nos últimos anos tem abalado a boa imagem da empresa quanto à qualidade. Além disso, esse acontecimento gera custos adicionais de correção para a empresa que devem ser evitados.
+- Ausência de presença relevante no mercado da Ásia e América do Norte -> A empresa possui presença baixa em países das Américas e Ásia, tendo destaque somente no Brasil, Índia e Coreia do Sul (únicos países das Américas e Ásia dentro dos 15 maiores mercados da Renault). Países com importantes mercados dentro dessas regiões não estão sendo aproveitados. A ausência de atuação significativa em países como Estados Unidos e China, por exemplo, pode ser uma fragilidade competitiva, já que esses países representam os dois maiores mercados automotivos do mundo.
+
+#### Oportunidades:
+- Crescimento em mercados emergentes -> Devido ao crescimento das economias, a demanda por automóveis está aumentando em regiões como Índia, no Sudeste Asiático e na África. A Renault poderia se aproveitar desse cenário para ampliar ainda mais sua presença e consolidar novos mercados.
+- Expansão para carros híbridos -> Com o crescimento da importância dada à mobilidade sustentável, a empresa vem ampliando sua oferta de veículos elétricos, atualmente com 3 modelos principais. No entanto, investimentos em carros híbridos, por exemplo, poderiam ampliar a gama de perfis de clientes atingidos pela marca. Assim, atingindo também aqueles que buscam os benefícios da tecnologia elétrica, mas que ainda valorizam os motores a combustão.
+- Parcerias em tecnologia de baterias para veículos elétricos -> A parceria com empresas especializadas em baterias e tecnologias de energia limpa pode reduzir custos de produção e aumentar a eficiência na produção de veículos elétricos, fortalecendo ainda mais a competitividade da marca.
+
+#### Ameaças:
+- Mercado com muitos competidores -> O setor automotivo atualmente é bastante saturado, com diversas grandes marcas oferecendo produtos semelhantes. Assim, com a competição voraz, a busca pela diferenciação por inovação é essencial.
+- Pressão por alternativas ambientalmente amigáveis -> A pressão por veículos ambientalmente amigáveis tem aumentado cada vez mais. Isso pode gerar custos adicionais à empresa de adaptação. Porém, ao mesmo tempo, se a Renault optar por ir contra esse fluxo, pode acabar perdendo parte de sua competitividade no mercado.
+- Tendência de aumento de preço no mercado de commodities -> A tendência de alta nos preços das matérias-primas como aço, alumínio e lítio ataca diretamente o custo na cadeia produtiva dos veículos, afetando o custo de produção e consequentemente as margens de lucro e competitividade dos preços.
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
@@ -207,11 +246,30 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
 
-### 3.1.7. Bill of Material (BOM) (sprint 1)
-_BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
+### 3.1.7. Bill of Material (BOM)
+&nbsp; &nbsp; &nbsp; &nbsp;De modo geral, Bill of Materials (BOM) é uma lista com todos os componentes necessários para a criação de um projeto. Com base nisso, realizou-se o quadro subsequente para mostrar os elementos utilizados neste projeto.
 
+<div align = "center">
+<p>Quadro x - bill of materials</p>
 
+| **Nome** | **Quantidade** | **Descrição** | **Preço** |
+|----------|----------|----------|----------|
+|ESP32|1|Microcontrolador com conexões WI-FI e Bluetooth, adequado para a transmissão de dados dos sensores usados neste projeto|R$ 48,40, segundo [Robocore](https://www.robocore.net/wifi/esp32-wifi-bluetooth?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEVAKjjMlH95I-St1_aG8UkLbG2Q3EhJMWZm3OB4HGBZotll6OyHJphoCiYYQAvD_BwE)
+|Protoboard|1|Placa de plástico com 400 pinos para montagem de circuitos eletrônicos|R$ 6,90, segundo [Robocore](https://www.robocore.net/protoboard/protoboard-400-pontos?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNES8IG_zpmREk8lRqiHIQSXfB5JkyUrRlvDtjWcUzDKhyjAvUbGT0ERoCvfkQAvD_BwE)
+|Sensor piezoelétrico|1|Sensor que converte sinais de vibração em sinais elétricos|R$ 19,00, segundo [Mercado Livre](https://www.mercadolivre.com.br/sensor-piezoeletrico-disco-20mm-sensores-e-robotica-kit-3-un/up/MLBU3366122791?pdp_filters=item_id:MLB4167048581&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=494502565&matt_product_id=MLB4167048581&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEbaY76R0p7HMbTh78vNiZx2XqA6NTsA9ubWssHVQCmsgTkYU5Mft6RoCIbwQAvD_BwE)
+|Acelerômetro|1|Sensor para detectar a variação de velocidade de um objeto|R$ 23,99, segundo [Casa da Robótica](https://www.casadarobotica.com/sensores-modulos/sensores/movimento-proximidade/modulo-acelerometro-3-eixos-gy-291-adxl345-sensor-aceleracao-da-gravidade?parceiro=3259&srsltid=AfmBOoqpEDZ7S3WS877XadaflC9RMHj5TNRy3bHUsHxDD0vuMxjxnoP7XOU)
+|Jumper|40 (foi pesquisado um conjunto com jumpers macho-macho, macho-fêmea e fêmea-fêmea)|Componente para expandir ou fechar circuitos elétricos|R$ R$ 32,75, segundo [Mercado Livre](https://www.mercadolivre.com.br/kit-cabo-jumper-120pcs-20cm-m-x-m--f-x-f--macho-x-femea/up/MLBU731327902?pdp_filters=item_id:MLB1406918293&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=139590642&matt_product_id=MLB1406918293&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESIN7f_6flW8RrfGZcvrsiAmQaA_g5xkXD4C8_APO1SJjTuGH8S8eRoCfJ8QAvD_BwE)
+|LCD|1|Componente para mostrar dados de maneira visual|R$ 14,90, segundo [Robocore](https://www.robocore.net/display/lcd-16x2-5v-branco-no-azul?gad_source=4&gad_campaignid=16517456855&gbraid=0AAAAADzrkI5K04kz7ZVlmoaT3J35gU4Lz&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESUdsRjisiaY_IXTl3u4QMM8ITNBxpgNkOw7yRtVY_5plaae6Q1rJxoCEHsQAvD_BwE)
+|Resistores 1 KΩ|10|Componentes para controlar a corrente elétrica|R$ 0,71, segundo [Robocore](https://www.robocore.net/resistor-potenciometro/resistor-1k-pacote-com-10-unidades?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEUHMMRxw8DvnBh-eqJvRcWFalXqTWTvri0_E_Y-gkpbO9AyeCUR5XBoCQJoQAvD_BwE )
+|Capacitor de 10uF e 25V|1|Componente de carga e descarga para atenuar os ruídos nos sensores piezoelétricos|R$ 0,15, segundo [Baú da Eletrônica](https://www.baudaeletronica.com.br/produto/capacitor-eletrolitico-10uf-25v-105c.html?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&gad_source=1&gad_campaignid=20292490697&gbraid=0AAAAADonfB1oW_gyCiLelP0wva7AZsAq_&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEjtpklCOhrYRaeZVC87QUE8s9LfLxbvZBMxgPFd2W_cJYdmmupPVRRoCMkIQAvD_BwE)
 
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, tais materiais serão os norteadores para a execução do protótipo deste projeto. 
+
+<br>
 
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
@@ -363,3 +421,6 @@ RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
 
 OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. Value Proposition Design: como criar produtos e serviços que os clientes desejam. Rio de Janeiro: Alta Books, 2019. Tradução de Luís Fernando Tannous.
+
+REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
+
