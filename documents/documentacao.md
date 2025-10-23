@@ -55,7 +55,7 @@ _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidor
 <br>
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
-### 3.1.2. Análise SWOT (sprint 1)	
+### 3.1.2. Análise SWOT
 &nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
 
 <div align = "center">
@@ -66,12 +66,12 @@ A análise de 5 forças deve ser feita considerando também o parceiro, o aluno 
 <br>
 
 #### Forças:
-- Presença global -> A Renault é uma empresa com uma forte presença internacional, ocupando mercados automotivos importantes, especialmente o europeu, onde ela possui um market share de 11,9%. Dessa forma, sua consolidação no mercado internacional garante visibilidade e estabilidade para a marca.
+- Presença global -> A Renault é uma empresa com uma forte presença internacional, ocupando mercados automotivos importantes, especialmente o europeu, onde ela possui um market share de 11,9% (REUTERS, 2025). Dessa forma, sua consolidação no mercado internacional garante visibilidade e estabilidade para a marca.
 - Parcerias significativas -> Desde 1999, a aliança Renault-Nissan fortaleceu a posição das empresas no mercado, beneficiando fortemente as duas. 
 - Boa reputação e credibilidade -> A empresa está em funcionamento há 126 anos, tendo construído ao longo dos anos uma marca sólida e confiável.
 
 #### Fraquezas:
-- Dependência do mercado europeu -> A maior parte das vendas da Renault está concentrada em países da Europa (11 dos 15 principais países com mais vendas da empresa). Isso a torna vulnerável às crises e oscilações econômicas europeias.
+- Dependência do mercado europeu -> A maior parte das vendas da Renault está concentrada em países da Europa (REUTERS, 2025). Isso a torna vulnerável às crises e oscilações econômicas europeias.
 - Recalls abalando a imagem da empresa -> A ocorrência de diversos recalls nos últimos anos tem abalado a boa imagem da empresa quanto à qualidade. Além disso, esse acontecimento gera custos adicionais de correção para a empresa que devem ser evitados.
 - Ausência de presença relevante no mercado da Ásia e América do Norte -> A empresa possui presença baixa em países das Américas e Ásia, tendo destaque somente no Brasil, Índia e Coreia do Sul (únicos países das Américas e Ásia dentro dos 15 maiores mercados da Renault). Países com importantes mercados dentro dessas regiões não estão sendo aproveitados. A ausência de atuação significativa em países como Estados Unidos e China, por exemplo, pode ser uma fragilidade competitiva, já que esses países representam os dois maiores mercados automotivos do mundo.
 
@@ -285,9 +285,4 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
 ## <a name="c5"></a>5. Referências
-
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
-Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
+REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
