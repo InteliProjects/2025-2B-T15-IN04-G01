@@ -156,7 +156,9 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 
 ### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
-_A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita considerando o projeto que os alunos estão criando. Os pontos a seguir precisam ser apresentados. O aluno pode utilizar  o Gerador de Política de Privacidade (https://www.nuvemshop.com.br/ferramentas/gerador-politica-de-privacidade), criado pela Nuvemshop e, de acordo com a empresa, já adaptado a LGPD para ter uma prévia e ajustar de acordo com o seu projeto._
+&nbsp; &nbsp; &nbsp; &nbsp;A elaboração de uma política de privacidade fundamenta-se na necessidade de assegurar a proteção de dados pessoais de usuários, especialmente diante dos riscos associados ao uso indevido ou inadequado das informações obtidas por meios digitais, uma vez que o meio tecnológico se faz dinâmico e apresenta frequentes transformações no ambiente digital, torna-se indeclinável a adoção de diretrizes que asseverem a segurança e a transparência no tratamento de dados. No contexto brasileiro, a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), sancionada em agosto de 2018 estabelece princípios, obrigações e direitos relacionados ao tratamento de dados pessoais, disciplinando assim sua coleta, armazenamento e compartilhamento, sobretudo em cenários quais o titular das informações não possui plena ciência sobre o uso dos seus dados.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Para os dispositivos de IoT (Internet of Things) a política se faz necessária por conta de muitas vezes os dispositivos se utilizarem de dados como localização geográfica, acesso a câmera e dados biométricos, que são dados sensíveis e que demandam cuidado de tratamento e armazenamento. Apesar do projeto atual não aparentar uma necessidade intrínseca do desenvolvimento de uma política de privacidade, ainda estamos lidando com um tema muito atual e um projeto até então restrito a empresa parceira.
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
 
