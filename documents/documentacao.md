@@ -176,7 +176,12 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 - Data de execução do teste.
 - Conexão com rede Wi-Fi.
 
-#### <a name="c7"></a>3.1.6.4 Onde os dados são coletados 
+#### <a name="c7"></a>3.1.6.4 Onde os dados são coletados
+ &nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes: 
+
+- Acelerômetro: dados de aceleração.
+- Sensor Piezoelétrico: dados de capta energia mecânica (como força e vibração) e a converte em energia elétrica.
+- ESP32: conexão Wi-Fi. 
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
 
