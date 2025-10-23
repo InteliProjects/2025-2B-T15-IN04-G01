@@ -50,12 +50,26 @@
 
 
 ## 1.2 Proposta da solução
+&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão armazenados em um banco de dados e apresentados em uma plataforma as a service para a equipe de engenharia da Renault. 
 
-_Descreva resumidamente sua proposta de solução (em alto nível) e como essa solução pretende resolver o problema, atendendo os objetivos listados na seção anterior._
+&nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o sistema será composto por três partes principais:
+
+- camada de sensoriamento: composta por acelerômetros e sensores piezoelétricos para capturar os sinais dinâmicos durante os testes em diferentes pistas; 
+- camada do microcontrolador ESP32: responsável por enviar os dados obtidos pelos sensores à plataforma via protocolo MQTT;
+- camada de armazenamento e monitoramento: receberá, organizará e disponibilizará tais dados para análises posteriores.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Nesse sentido, a ferramenta supracitada gerará sinais de relação entre força, aceleração e ruídos entre os veículos da Renault e diversos tipos de pista (asfaltada, rural etc). A partir de tais dados, poder-se-á comparar a simulação (já realizada e praticada pela Renault) com os resultados desta solução, averiguando o quanto os modelos virtuais usados pela marca reproduzem com precisão o comportamento físico que será observado nos testes deste projeto. Portanto, a proposta mencionada preconiza aproximar simulação dos dados da realidade, como explicitado pelo parceiro durante o kick-off.
+
+
 
 ## 1.3 Justificativa
 
-_Faça uma breve defesa de sua proposta de solução, escreva sobre seus potenciais, seus benefícios e como ela se diferencia._
+&nbsp; &nbsp; &nbsp; &nbsp;De modo geral, a solução proposta e explicitada na seção 1.2 assegura à Renault uma averiguação precisa no que se refere a causadores de ruído no contexto de seus testes de Squeak and Rattle, com base em dados dinâmicos já mencionados previamente. Tal ponto acarreta a possibilidade de identificar padrões específicos de vibração e força que geram os ruídos indesejados, permitindo que a equipe de engenharia da Renault compreenda as condições exatas em que Squeak e Rattle ocorrem.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Ademais, tal análise auxilia significativamente na comparação entre simulações e realidade, enfatizando divergências e possibilitando ajustes nos modelos virtuais utilizados nos projetos da empresa automotiva mencionada. Com isso, a solução proposta atenua os riscos de falhas no que diz respeito a ruídos nos veículos da Renault antes da produção em larga escala, o que gera menores custos de manutenção à companhia.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Por fim, menciona-se que os principais diferenciais desta solução são a capacidade de reduzir consideravelmente os ruídos nos veículos antes mesmo destes serem comercializados em larga escala por meio de sua identificação precoce; melhoria da experiência do usuário final, uma vez que a detecção prévia e atenuação antecipada de ruídos indesejáveis gera conforto e confiabilidade aos clientes Renault; e a otimização do ciclo de desenvolvimento na engenharia da empresa, a qual terá informações objetivas que, de fato, orientarão ajustes de componentes e de testes, montagem e materiais ainda na fase de protótipo dos veículos.
+
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
