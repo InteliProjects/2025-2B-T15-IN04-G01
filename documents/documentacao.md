@@ -161,12 +161,15 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 &nbsp; &nbsp; &nbsp; &nbsp;Para os dispositivos de IoT (Internet of Things) a política de privacidade se faz necessária por conta de muitas vezes os dispositivos se utilizarem de dados como localização geográfica, acesso a câmera e dados biométricos, que são dados sensíveis e que demandam cuidado de tratamento e armazenamento adequado. Apesar do presente projeto não aparentar uma necessidade intrínseca do desenvolvimento de uma política de privacidade, dado que não estamos lidando com dados sensíveis ainda estamos lidando com um tema muito recente e um projeto até então restrito a empresa parceira —— Renault.
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
+
 &nbsp; &nbsp; &nbsp; &nbsp;Esta política de privacidade informa como o projeto X, desenvolvido pelo grupo X, trata os dados coletados durante o uso da solução IoT está em conformidade com a Lei nº 13.709/2018 – LGPD. Desta forma, entende-se que a empresa Renault do Brasil LTDA, pessoa jurídica de direito privado, com filial brasileira em São José dos Pinhais - Paraná, de CNPJ 00.913.443/0001-73, se faz ciente dos dados a serem coletados pelo grupo X por meio deste documento, bem como o desenvolvimento da solução IoT que sana o problema apresentado pela mesma. Os dados levantados serão utilizados unicamente para o desenvolvimento do Minimum Viable Product (MVP) da solução, sendo proibido o compartilhamento dos mesmos de maneira pública sem o consentimento da empresa parceira.
 
 #### 3.1.6.2 Informações sobre o tratamento de dados
+
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados a partir dos componentes informados na [seção 3.1.6.4](#c7) e transmitidos para a plataforma de armazenamento em nuvem via protocolo MQTT. 
 
 #### 3.1.6.3 Quais são os dados coletados
+
 &nbsp; &nbsp; &nbsp; &nbsp;Dentre os dados a serem coletados automaticamente se encontram:
 
 - Aceleração do veículo.
@@ -177,6 +180,7 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 - Conexão com rede Wi-Fi.
 
 #### <a name="c7"></a>3.1.6.4 Onde os dados são coletados
+
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes: 
 
 - Acelerômetro: dados de aceleração.
@@ -184,28 +188,47 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 - ESP32: conexão Wi-Fi. 
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
+
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão utilizados unicamente para a análise do desempenho das peças do veículo escolhido para teste, não tendo assim outra finalidade a não ser esta.
 
 #### 3.1.6.6 Onde os dados ficam armazenados 
+
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados em uma plataforma de armazenamento em nuvem.
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
+
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados de outubro à dezembro de 2025, enquanto a solução ainda estiver em desenvolvimento. 
 
 #### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
+
 &nbsp; &nbsp; &nbsp; &nbsp;Atualmente o uso de cookies e/ou tecnologias semelhantes não se aplica ao desenvolvimento do projeto atual.
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
+
 &nbsp; &nbsp; &nbsp;Os dados coletados por meio da solução Barbegazi serão compartilhados apenas com o escritório de projetos da rede Inteli e os stakeholders do projeto. 
 
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+
 &nbsp; &nbsp; &nbsp;Para a realização das medidas de segurança do projeto Barbegazi, adotamos as técnicas organizacionais necessárias ao caso atual. Dentre essas medidas está o método de transmissão de dados (Protocolo MQTT), além de estarem armazenados em uma plataforma em nuvem. Garantindo assim a segurança dos dados coletados por meio da solução desenvolvida.  
 
 #### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
 
+&nbsp; &nbsp; &nbsp;O grupo OS++ se orgulha em seguir as normas definidas pela Lei Geral de Proteção de Dados consolidada em agosto de 2018. Deixando-se disponível para quaisquer dúvidas ou demais requerimentos em quentão do uso de dados durante a utilização da solução Barbegazi. 
+
 #### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
 
+&nbsp; &nbsp; &nbsp;Em caso de uso indevído dos dados, titular pode requerer a qualquer momento: 
+
+- A confirmação de que seus dados pessoais estão sendo tratados pela empresa. 
+- O acesso aos seus dados pessoais, bem como a realização de correções de dados inexatos, incompletos ou desatualizados
+- O bloqueio, anonimação ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade de acordo com o previsto na lei. 
+- A revogação do consentimento. 
+
+&nbsp; &nbsp; &nbsp;Os seus pedidos serão tratados como prioridade, assegurando assim o cumprimento dos seus direitos. Porém, qualquer dos pedidos acima ao serem realizados é necessário ter em mente que se o pedido tiver relação com o previstoo dentro dos requesitos do projeto, a aprovação do mesmo pode demorar mais. 
+
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
+
+&nbsp; &nbsp; &nbsp;Em caso de requerimento a qualquer um dos direitos previstos nesta Política de Privacidade e/ou nas Lei de Proteção de Dados, ou em necessidade de resposta para quaisquer dúvidas relacionadas ao tratamento de seus dados pessoais, favor contatar-nos através do e-mail dpo@barbegazi.com.
 
 
 ### 3.1.7. Bill of Material (BOM)
