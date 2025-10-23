@@ -154,13 +154,14 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 </div>
 <br>
 
-### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
+### 3.1.6. Política de Privacidade de acordo com a LGPD 	
 
 &nbsp; &nbsp; &nbsp; &nbsp;A elaboração de uma política de privacidade fundamenta-se na necessidade de assegurar a proteção de dados pessoais de usuários, especialmente diante dos riscos associados ao uso indevido ou inadequado das informações obtidas por meios digitais, uma vez que o meio tecnológico se faz dinâmico e apresenta frequentes transformações no ambiente digital, torna-se indeclinável a adoção de diretrizes que asseverem a segurança e a transparência no tratamento de dados. No contexto brasileiro, a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), sancionada em agosto de 2018 estabelece princípios, obrigações e direitos relacionados ao tratamento de dados pessoais, disciplinando assim sua coleta, armazenamento e compartilhamento, sobretudo em cenários quais o titular das informações não possui plena ciência sobre o uso dos seus dados.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Para os dispositivos de IoT (Internet of Things) a política de privacidade se faz necessária por conta de muitas vezes os dispositivos se utilizarem de dados como localização geográfica, acesso a câmera e dados biométricos, que são dados sensíveis e que demandam cuidado de tratamento e armazenamento adequado. Apesar do presente projeto não aparentar uma necessidade intrínseca do desenvolvimento de uma política de privacidade, dado que não estamos lidando com dados sensíveis ainda estamos lidando com um tema muito recente e um projeto até então restrito a empresa parceira —— Renault.
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
+&nbsp; &nbsp; &nbsp; &nbsp;Esta política de privacidade informa como o projeto X, desenvolvido pelo grupo X, trata os dados coletados durante o uso da solução IoT está em conformidade com a Lei nº 13.709/2018 – LGPD. Desta forma, entende-se que a empresa Renault do Brasil LTDA, pessoa jurídica de direito privado, com filial brasileira em São José dos Pinhais - Paraná, de CNPJ 00.913.443/0001-73, se faz ciente dos dados a serem coletados pelo grupo X por meio deste documento, bem como o desenvolvimento da solução IoT que sana o problema apresentado pela mesma. Os dados levantados serão utilizados unicamente para o desenvolvimento do Minimum Viable Product (MVP) da solução, sendo proibido o compartilhamento dos mesmos de maneira pública sem o consentimento da empresa parceira.
 
 #### 3.1.6.2 Informações sobre o tratamento de dados
 
