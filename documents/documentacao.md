@@ -196,7 +196,7 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 &nbsp; &nbsp; &nbsp; &nbsp;Atualmente o uso de cookies e/ou tecnologias semelhantes não se aplica ao desenvolvimento do projeto atual.
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
-
+&nbsp; &nbsp; &nbsp;Os dados coletados por meio da solução Barbegazi serão compartilhados apenas com o escritório de projetos da rede Inteli e os stakeholders do projeto. 
 
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
 
