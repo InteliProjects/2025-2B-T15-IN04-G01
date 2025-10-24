@@ -102,6 +102,16 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 Segundo Michael Porter (1986), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação.
 
+<div align="center">
+
+<sub>Figura x - Análise das 5 Forças de Porter </sub>
+
+   <img src="../assets/5forcas.png" width="80%">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
 
 
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
