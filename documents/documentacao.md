@@ -124,6 +124,10 @@ Segundo Michael Porter (1986), a análise setorial de uma empresa e a compreens�
 
 &emsp;O poder de barganha dos clientes é alto. O consumidor moderno está cada vez mais informado e sensível a preço, desempenho e sustentabilidade. A ampla variedade de marcas e modelos disponíveis no mercado, com semelhanças consideráveis entre si, aumenta a capacidade de comparação e escolha dos clientes usando o preço como fator principal para a decisão. Assim, a Renault precisa manter preços competitivos, investir em experiência de marca e oferecer inovações tecnológicas, como conectividade embarcada e eficiência energética, para manter sua base de clientes e evitar migrações para concorrentes diretos.
 
+**Ameaça de Produtos Substitutos:**
+
+&emsp;A ameaça de produtos substitutos é alta e crescente. O avanço de aplicativos de carona, serviços de car sharing, aluguel de curto prazo e transporte por assinatura reduz a necessidade de possuir um veículo próprio, principalmente entre consumidores urbanos e jovens adultos. Essa tendência força a Renault a repensar seu papel no ecossistema de mobilidade, buscando novas frentes de negócio, como desenvolvimento de soluções de mobilidade integrada.
+
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
 ### 3.1.2. Análise SWOT
