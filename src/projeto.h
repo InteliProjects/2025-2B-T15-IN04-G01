@@ -74,7 +74,6 @@ const unsigned long delay_debounce = 300;
 bool botao_antigo = HIGH; 
 
 void setup() {
-  // inicializa comunicação serial e I2C
   Serial.begin(115200);
   Wire.begin(21, 22);
   
