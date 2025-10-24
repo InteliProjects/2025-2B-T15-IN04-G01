@@ -116,6 +116,12 @@ Segundo Michael Porter (1986), a análise setorial de uma empresa e a compreens�
 
 &emsp;A ameaça de novos entrantes no setor automobilístico é alta, mesmo diante de barreiras significativas como altos investimentos em capital, tecnologia e regulamentações governamentais. Nos últimos anos, players de tecnologia e de veículos elétricos, como Tesla e BYD, vêm conquistando espaço no mercado global. Esse movimento pressiona montadoras tradicionais como a Renault a inovarem em eletrificação, conectividade e sustentabilidade, sob risco de perder participação de mercado. Além disso, a popularização da integração de tecnologias nos processos de produção e de novos modelos de negócio, como aluguel de carros, reduz gradualmente os obstáculos para novos competidores.
 
+**Poder de Barganha dos Fornecedores:**
+
+&emsp;O poder de barganha dos fornecedores da Renault é moderado. Embora a empresa trabalhe com uma ampla rede global de fornecedores, determinados componentes, como chips semicondutores e sensores eletrônicos, possuem alta demanda e disponibilidade limitada por conta o baixo número de fornecedores, o que aumenta o poder de negociação desses parceiros. Crises recentes na cadeia de suprimentos, como a escassez de semicondutores, evidenciaram a dependência da Renault de fornecedores estratégicos. Em contrapartida, a escala global da marca e sua capacidade de firmar contratos de longo prazo ajudam a equilibrar essa relação.
+
+
+
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
 ### 3.1.2. Análise SWOT
