@@ -300,7 +300,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ### 3.3.1. Requisitos Funcionais	
 
-Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada.
+Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas. 
 
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
@@ -313,6 +313,8 @@ Os requisitos funcionais falam sobre as especificações do que um sistema deve 
 |RF07|O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.|Disponibilização de relatório|
 |RF08|O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.|Captação de ruído mecânico|
 |RF09|A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.|Visualização do relatório|
+
+Desta forma, podemos observar que o entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
