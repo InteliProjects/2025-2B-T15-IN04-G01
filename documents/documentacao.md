@@ -254,7 +254,7 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 
 ### 3.2.1. Personas (sprint 1)	
 
-A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (COOPER, 1999). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica.
+A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (COOPER, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica.
 
 <div align="center">
 
@@ -425,4 +425,5 @@ RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinvent
 
 REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
 
+COOPER, Alan. The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity. 2. ed. Indianapolis: Sams Publishing, 2004.
 
