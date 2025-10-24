@@ -307,11 +307,35 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 
 ### 3.2.1. Personas (sprint 1)	
 
-_Coloque aqui suas Personas:_
-- _Representação fictícia do público-alvo._
-- _Baseada em dados reais e pesquisas._
-- _Humaniza o público, facilitando decisões centradas no usuário._
-- _Trabalhar na criação de pelo menos uma Persona_
+A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica.
+
+<div align="center">
+
+<sub>Figura x: Persona Marcos Marcondes</sub>
+
+<img src="../assets/Persona1.png" alt="Persona 01 - Marcos Marcondes" border="0">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa um perfil analítico, detalhista e com alto nível de letramento digital, cuja principal responsabilidade é realizar simulações de testes de Squeak and Rattle para prever ruídos e vibrações em novos projetos de veículos. Seu trabalho é essencial para antecipar problemas nos testes, antecipando a identificação de possíveis ruídos problemáticos. Marcos depende fortemente da qualidade e consistência dos dados obtidos em testes anteriores para alimentar seus modelos de simulação, o que faz dele um usuário estratégico para o novo sensor piezoelétrico.
+
+Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura x.
+
+<div align="center">
+
+<sub>Figura x: Persona Letícia Florian</sub>
+
+<img src="../assets/Persona2.png" alt="Persona 02 - Letícia Florian" border="0">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+Letícia Florian, 38 anos, é piloto de testes na Renault e atua na linha de frente dos ensaios de qualidade e durabilidade. Sua função consiste em conduzir os veículos durante os testes de squeak and rattle, identificando ruídos e vibrações que possam comprometer o conforto e a percepção de qualidade dos clientes. Letícia é uma profissional experiente, com bom letramento digital, meticulosa e comprometida em realizar testes eficientes, evitando repetições desnecessárias e reduzindo o tempo de desenvolvimento de novos modelos.
+
+Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura x.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
@@ -454,6 +478,7 @@ RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinvent
 
 OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. Value Proposition Design: como criar produtos e serviços que os clientes desejam. Rio de Janeiro: Alta Books, 2019. Tradução de Luís Fernando Tannous.
 
+COOPER, Alan. The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity. 2. ed. Indianapolis: Sams Publishing, 2004.
 REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
 
 CNN Brasil. 57% dos motoristas terão um carro elétrico nos próximos 10 anos. São Paulo: CNN Brasil, 2024. <br>
