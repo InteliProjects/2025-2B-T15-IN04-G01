@@ -100,41 +100,41 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 #### 3.1.1.4 Análise das 5 Forças de Porter
 
-Segundo Michael Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação.
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação. Desse modo, a aplicação dessa análise em relação ao setor do parceiro (Renault) pode ser observada na figura 1, com detalhamento textual logo abaixo dela.
 
 <div align="center">
 
-<sub>Figura x - Análise das 5 Forças de Porter </sub>
+<p>Figura 1 - Análise das 5 forças de Porter </p>
 
    <img src="../assets/5forcas.png" width="80%">
 
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025).</p>
 
 </div>
 
-**Ameaça de Novos Entrantes:**
+**Ameaça de novos entrantes:**
 
-&emsp;A ameaça de novos entrantes no setor automobilístico é alta, mesmo diante de barreiras significativas como altos investimentos em capital, tecnologia e regulamentações governamentais. Nos últimos anos, players de tecnologia e de veículos elétricos, como Tesla e BYD, vêm conquistando espaço no mercado global. Esse movimento pressiona montadoras tradicionais como a Renault a inovarem em eletrificação, conectividade e sustentabilidade, sob risco de perder participação de mercado. Além disso, a popularização da integração de tecnologias nos processos de produção e de novos modelos de negócio, como aluguel de carros, reduz gradualmente os obstáculos para novos competidores.
+&nbsp; &nbsp; &nbsp; &nbsp;A ameaça de novos entrantes no setor automobilístico é alta, mesmo diante de barreiras significativas como altos investimentos em capital, tecnologia e regulamentações governamentais. Nos últimos anos, players de tecnologia e de veículos elétricos, como Tesla e BYD, vêm conquistando espaço no mercado global. Esse movimento pressiona montadoras tradicionais como a Renault a inovarem em eletrificação, conectividade e sustentabilidade, sob risco de perder participação de mercado. Além disso, a popularização da integração de tecnologias nos processos de produção (a partir do conceito de indústria 4.0) e de novos modelos de negócio, como aluguel de carros, reduz gradualmente os obstáculos para novos competidores.
 
-**Poder de Barganha dos Fornecedores:**
+**Poder de barganha dos fornecedores:**
 
-&emsp;O poder de barganha dos fornecedores da Renault é moderado. Embora a empresa trabalhe com uma ampla rede global de fornecedores, determinados componentes, como chips semicondutores e sensores eletrônicos, possuem alta demanda e disponibilidade limitada por conta o baixo número de fornecedores, o que aumenta o poder de negociação desses parceiros. Crises recentes na cadeia de suprimentos, como a escassez de semicondutores, evidenciaram a dependência da Renault de fornecedores estratégicos. Em contrapartida, a escala global da marca e sua capacidade de firmar contratos de longo prazo ajudam a equilibrar essa relação.
+&nbsp; &nbsp; &nbsp; &nbsp;O poder de barganha dos fornecedores da Renault é moderado. Embora a empresa trabalhe com uma ampla rede global de fornecedores, determinados componentes, como chips semicondutores e sensores eletrônicos, possuem alta demanda e disponibilidade limitada por conta do baixo número de fornecedores, o que aumenta o poder de negociação desses parceiros. Crises recentes na cadeia de suprimentos, como a escassez de semicondutores, evidenciaram a dependência da Renault de fornecedores estratégicos. Em contrapartida, a escala global da marca e sua capacidade de firmar contratos de longo prazo ajudam a equilibrar essa relação.
 
-**Poder de Barganha dos Clientes:**
+**Poder de barganha dos clientes:**
 
-&emsp;O poder de barganha dos clientes é alto. O consumidor moderno está cada vez mais informado e sensível a preço, desempenho e sustentabilidade. A ampla variedade de marcas e modelos disponíveis no mercado, com semelhanças consideráveis entre si, aumenta a capacidade de comparação e escolha dos clientes usando o preço como fator principal para a decisão. Assim, a Renault precisa manter preços competitivos, investir em experiência de marca e oferecer inovações tecnológicas, como conectividade embarcada e eficiência energética, para manter sua base de clientes e evitar migrações para concorrentes diretos.
+&nbsp; &nbsp; &nbsp; &nbsp;O poder de barganha dos clientes é alto. O consumidor moderno está cada vez mais informado e sensível a preço, desempenho e sustentabilidade. A ampla variedade de marcas e modelos disponíveis no mercado, com semelhanças consideráveis entre si, aumenta a capacidade de comparação e escolha dos clientes usando o preço como fator principal para a decisão. Assim, a Renault precisa manter preços competitivos, investir em experiência de marca e oferecer inovações tecnológicas, como conectividade embarcada e eficiência energética, para manter sua base de clientes e evitar migrações para concorrentes diretos.
 
-**Ameaça de Produtos Substitutos:**
+**Ameaça de produtos substitutos:**
 
-&emsp;A ameaça de produtos substitutos é alta e crescente. O avanço de aplicativos de carona, serviços de car sharing, aluguel de curto prazo e transporte por assinatura reduz a necessidade de possuir um veículo próprio, principalmente entre consumidores urbanos e jovens adultos. Essa tendência força a Renault a repensar seu papel no ecossistema de mobilidade, buscando novas frentes de negócio, como desenvolvimento de soluções de mobilidade integrada.
+&nbsp; &nbsp; &nbsp; &nbsp;A ameaça de produtos substitutos é alta e crescente. O avanço de aplicativos de carona, serviços de car sharing, aluguel de curto prazo e transporte por assinatura reduz a necessidade de possuir um veículo próprio, principalmente entre consumidores urbanos e jovens adultos. Essa tendência força a Renault a repensar seu papel no ecossistema de mobilidade, buscando novas frentes de negócio, como desenvolvimento de soluções de mobilidade integrada.
 
-**Rivalidade entre Concorrentes:**
+**Rivalidade entre concorrentes:**
 
-&emsp;A rivalidade entre concorrentes é alta no setor automobilístico, que é um setor extremamente maduro. Empresas consolidadas como Volkswagen, Stellantis, Toyota, Hyundai, BYD e General Motors competem diretamente com a Renault por mais espaço de mercado, tecnologia e posicionamento em mobilidade elétrica. Essa competição é intensificada por um ritmo acelerado de inovação e pela necessidade de atender exigências ambientais e tecnológicas impostas por governos e consumidores. Para se manter competitiva, a Renault aposta em alianças estratégicas (como a parceria com Nissan e Mitsubishi) e em investimentos em P&D (principalmente eletrificação e tecnologias de simulação e teste), buscando eficiência operacional, diferenciação e liderança em veículos elétricos.
+&nbsp; &nbsp; &nbsp; &nbsp;A rivalidade entre concorrentes é alta no setor automobilístico, que é um setor extremamente maduro. Empresas consolidadas como Volkswagen, Stellantis, Toyota, Hyundai, BYD e General Motors competem diretamente com a Renault por mais espaço de mercado, tecnologia e posicionamento em mobilidade elétrica. Essa competição é intensificada por um ritmo acelerado de inovação e pela necessidade de atender exigências ambientais e tecnológicas impostas por governos e consumidores. Para se manter competitiva, a Renault aposta em alianças estratégicas (como a parceria com Nissan e Mitsubishi) e em investimentos em P&D (principalmente eletrificação e tecnologias de simulação e teste), buscando eficiência operacional, diferenciação e liderança em veículos elétricos.
 
-**Considerações Finais:**
+**Considerações finais sobre a análise das 5 forças de Porter do setor em que a Renault está inserida**
 
-&emsp;A análise das Cinco Forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
+&emsp;A análise das cinco forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
 
 ### 3.1.2. Análise SWOT
 &nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
