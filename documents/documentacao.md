@@ -184,7 +184,7 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes: 
 
 - Acelerômetro: dados de aceleração.
-- Sensor Piezoelétrico: dados de capta energia mecânica (como força e vibração) e a converte em energia elétrica.
+- Sensor Piezoelétrico: capta dados de energia mecânica (como força e vibração) e a converte em energia elétrica.
 - ESP32: conexão Wi-Fi. 
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
