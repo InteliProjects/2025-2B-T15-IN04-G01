@@ -270,6 +270,16 @@ Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa 
 
 Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos.
 
+<div align="center">
+
+<sub>Figura x: Persona Letícia Florian</sub>
+
+<img src="../assets/Persona2.png" alt="Persona 02 - Letícia Florian" border="0">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
 _Coloque aqui suas Personas:_
 - _Representação fictícia do público-alvo._
 - _Baseada em dados reais e pesquisas._
