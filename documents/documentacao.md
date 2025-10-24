@@ -100,7 +100,41 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 #### 3.1.1.4 Análise das 5 Forças de Porter
 
-A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação. Desse modo, a aplicação dessa análise em relação ao setor do parceiro (Renault) pode ser observada na figura 1, com detalhamento textual logo abaixo dela.
+
+<div align="center">
+
+<p>Figura 1 - Análise das 5 forças de Porter </p>
+
+   <img src="../assets/5forcas.png" width="80%">
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+
+</div>
+
+**Ameaça de novos entrantes:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A ameaça de novos entrantes no setor automobilístico é alta, mesmo diante de barreiras significativas como altos investimentos em capital, tecnologia e regulamentações governamentais. Nos últimos anos, players de tecnologia e de veículos elétricos, como Tesla e BYD, vêm conquistando espaço no mercado global. Esse movimento pressiona montadoras tradicionais como a Renault a inovarem em eletrificação, conectividade e sustentabilidade, sob risco de perder participação de mercado. Além disso, a popularização da integração de tecnologias nos processos de produção (a partir do conceito de indústria 4.0) e de novos modelos de negócio, como aluguel de carros, reduz gradualmente os obstáculos para novos competidores.
+
+**Poder de barganha dos fornecedores:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;O poder de barganha dos fornecedores da Renault é moderado. Embora a empresa trabalhe com uma ampla rede global de fornecedores, determinados componentes, como chips semicondutores e sensores eletrônicos, possuem alta demanda e disponibilidade limitada por conta do baixo número de fornecedores, o que aumenta o poder de negociação desses parceiros. Crises recentes na cadeia de suprimentos, como a escassez de semicondutores, evidenciaram a dependência da Renault de fornecedores estratégicos. Em contrapartida, a escala global da marca e sua capacidade de firmar contratos de longo prazo ajudam a equilibrar essa relação.
+
+**Poder de barganha dos clientes:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;O poder de barganha dos clientes é alto. O consumidor moderno está cada vez mais informado e sensível a preço, desempenho e sustentabilidade. A ampla variedade de marcas e modelos disponíveis no mercado, com semelhanças consideráveis entre si, aumenta a capacidade de comparação e escolha dos clientes usando o preço como fator principal para a decisão. Assim, a Renault precisa manter preços competitivos, investir em experiência de marca e oferecer inovações tecnológicas, como conectividade embarcada e eficiência energética, para manter sua base de clientes e evitar migrações para concorrentes diretos.
+
+**Ameaça de produtos substitutos:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A ameaça de produtos substitutos é alta e crescente. O avanço de aplicativos de carona, serviços de car sharing, aluguel de curto prazo e transporte por assinatura reduz a necessidade de possuir um veículo próprio, principalmente entre consumidores urbanos e jovens adultos. Essa tendência força a Renault a repensar seu papel no ecossistema de mobilidade, buscando novas frentes de negócio, como desenvolvimento de soluções de mobilidade integrada.
+
+**Rivalidade entre concorrentes:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A rivalidade entre concorrentes é alta no setor automobilístico, que é um setor extremamente maduro. Empresas consolidadas como Volkswagen, Stellantis, Toyota, Hyundai, BYD e General Motors competem diretamente com a Renault por mais espaço de mercado, tecnologia e posicionamento em mobilidade elétrica. Essa competição é intensificada por um ritmo acelerado de inovação e pela necessidade de atender exigências ambientais e tecnológicas impostas por governos e consumidores. Para se manter competitiva, a Renault aposta em alianças estratégicas (como a parceria com Nissan e Mitsubishi) e em investimentos em P&D (principalmente eletrificação e tecnologias de simulação e teste), buscando eficiência operacional, diferenciação e liderança em veículos elétricos.
+
+**Considerações finais sobre a análise das 5 forças de Porter do setor em que a Renault está inserida**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A análise das cinco forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
 
 ### 3.1.2. Análise SWOT
 &nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
@@ -483,5 +517,7 @@ REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. D
 
 CNN Brasil. 57% dos motoristas terão um carro elétrico nos próximos 10 anos. São Paulo: CNN Brasil, 2024. <br>
 Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/
+
+PORTER, Michael E. Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência. 7. ed. Rio de Janeiro: Elsevier, 2004.
  <br>
 Acesso em: 23 out. 2025.
