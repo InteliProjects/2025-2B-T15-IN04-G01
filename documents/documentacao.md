@@ -256,6 +256,18 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 
 A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (COOPER, 1999). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica.
 
+<div align="center">
+
+<sub>Figura x: Persona Marcos Marcondes</sub>
+
+<img src="../assets/Persona1.png" alt="Persona 01 - Marcos Marcondes" border="0">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa um perfil analítico e detalhista, cuja principal responsabilidade é realizar simulações de testes de Squeak and Rattle para prever ruídos e vibrações em novos projetos de veículos. Seu trabalho é essencial para antecipar problemas nos testes, antecipando a identificação de possíveis ruídos problemáticos. Marcos depende fortemente da qualidade e consistência dos dados obtidos em testes anteriores para alimentar seus modelos de simulação, o que faz dele um usuário estratégico para o novo sensor piezoelétrico.
+
 _Coloque aqui suas Personas:_
 - _Representação fictícia do público-alvo._
 - _Baseada em dados reais e pesquisas._
