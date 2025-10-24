@@ -64,7 +64,7 @@ class Leds{
 };
 
 // cria os objetos de LED para vibração e aceleração
-Leds led_vibracao(27, 26, 25, 7, 12, 0);
+Leds led_vibracao(27, 26, 25, 4, 8, 0);
 Leds led_aceleracao(18, 17, 16, 7, 12, 0);
 
 // variáveis de controle do botão de pausa
@@ -122,7 +122,7 @@ void loop() {
 
         //potenciometro
         int valor_potenciometro = analogRead(34);
-        float medida_vibracao = (valor_potenciometro / 4095.0) * 12.0;
-        led_vibracao.indicarIntensidade(medida_vibracao);
+        float medida_vibracao = (valor_potenciometro / 4095.0) * 10.0;
+        led_vibracao.indicarIntensidade(medida_vibracao);;
     }
 }
