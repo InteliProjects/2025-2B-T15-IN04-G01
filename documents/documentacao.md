@@ -254,6 +254,8 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 
 ### 3.2.1. Personas (sprint 1)	
 
+A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (COOPER, 1999). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica.
+
 _Coloque aqui suas Personas:_
 - _Representação fictícia do público-alvo._
 - _Baseada em dados reais e pesquisas._
