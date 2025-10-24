@@ -302,6 +302,9 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas. 
 
+<div align = "center">
+<p>Quadro x - Requisitos Funcionais</p>
+
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
 |RF01|O dispositivo da solução deve captar ruídos mecânicos por meio do sensor piezoelétrico.|Captação de ruídos mecânicos|
@@ -313,6 +316,9 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 |RF07|O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.|Disponibilização de relatório|
 |RF08|O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.|Captação de ruído mecânico|
 |RF09|A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.|Visualização do relatório|
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
 
 &nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que o entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
 
