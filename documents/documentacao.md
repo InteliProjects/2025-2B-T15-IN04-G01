@@ -100,7 +100,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 #### 3.1.1.4 Análise das 5 Forças de Porter
 
-Segundo Michael Porter (1986), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação.
+Segundo Michael Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação.
 
 <div align="center">
 
@@ -135,8 +135,6 @@ Segundo Michael Porter (1986), a análise setorial de uma empresa e a compreens�
 **Considerações Finais:**
 
 &emsp;A análise das Cinco Forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
-
-A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
 ### 3.1.2. Análise SWOT
 &nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
@@ -494,5 +492,7 @@ REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. D
 
 CNN Brasil. 57% dos motoristas terão um carro elétrico nos próximos 10 anos. São Paulo: CNN Brasil, 2024. <br>
 Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/
+
+PORTER, Michael E. Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência. 7. ed. Rio de Janeiro: Elsevier, 2004.
  <br>
 Acesso em: 23 out. 2025.
