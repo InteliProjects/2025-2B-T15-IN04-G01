@@ -280,11 +280,9 @@ Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e p
 
 </div>
 
-_Coloque aqui suas Personas:_
-- _Representação fictícia do público-alvo._
-- _Baseada em dados reais e pesquisas._
-- _Humaniza o público, facilitando decisões centradas no usuário._
-- _Trabalhar na criação de pelo menos uma Persona_
+Letícia Florian, 38 anos, é piloto de testes na Renault e atua na linha de frente dos ensaios de qualidade e durabilidade. Sua função consiste em conduzir os veículos durante os testes de squeak and rattle, identificando ruídos e vibrações que possam comprometer o conforto e a percepção de qualidade dos clientes. Letícia é uma profissional experiente, meticulosa e comprometida em realizar testes eficientes, evitando repetições desnecessárias e reduzindo o tempo de desenvolvimento de novos modelos.
+
+Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
