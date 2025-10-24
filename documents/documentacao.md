@@ -132,15 +132,15 @@ A análise de 5 forças deve ser feita considerando também o parceiro, o aluno 
 	
 ### 3.1.4. Value Proposition Canvas
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Canvas de Proposta de Valor é uma ferramenta estratégica crucial que define como o projeto se alinha às necessidades e expectativas dos clientes. O modelo estruturado, desenvolvido por Alexander Osterwalder, aborda os elementos que geram valor (Ganhos e Criadores de Ganho) e os desafios que são resolvidos (Dores e Analgésicos), garantindo que o desenvolvimento da solução seja centrado no cliente (OSTERWALDER et al., 2019).
+&nbsp;&nbsp;&nbsp;&nbsp;O Canvas de Proposta de Valor é uma ferramenta estratégica crucial que define como o projeto se alinha às necessidades e expectativas dos clientes. O modelo estruturado, desenvolvido por Alexander Osterwalder, aborda os elementos que geram valor (Ganhos e Criadores de Ganho) e os desafios que são resolvidos (Dores e Analgésicos), garantindo que o desenvolvimento da solução seja centrado no cliente (Osterwalder et al., 2019).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Frente ao desafio de identificar e eliminar barulhos (Squeak & Rattle) nos veículos antes do lançamento, processo marcado pela ineficiência e alto custo dos testes físicos, a solução proposta foca na implementação de um sistema IoT embarcado capaz de coletar dados dinâmicos reais (como aceleração e força) diretamente do veículo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa abordagem visa aumentar a confiabilidade e a precisão das simulações virtuais, substituindo parte dos testes físicos. O objetivo é reduzir custos e tempo de desenvolvimento, melhorar a percepção de qualidade da marca e posicionar a empresa (Renault) como pioneira na aplicação de IoT para validação de produtos.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa abordagem visa aumentar a confiabilidade e a precisão das simulações virtuais, substituindo parte dos testes físicos. O objetivo é reduzir custos e tempo de desenvolvimento, melhorar a percepção de qualidade da marca e posicionar a empresa (Renault) como pioneira na aplicação de IoT para detecção de ruídos em veículos e, consequentemente, validação de tais produtos.
 
 #### Estrutura da Proposta de Valor
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado na tabela x:
+&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado no quadro x:
 
 <div align = "center">
     <p>Quadro x - Proposta de Valor e Perfil do Cliente</p>
