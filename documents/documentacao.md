@@ -389,16 +389,29 @@ _Coloque aqui seu Storyboard:_
 
 _Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
 
-### 3.3.1. Requisitos Funcionais (sprint 1)	
+### 3.3.1. Requisitos Funcionais	
 
-_Descreva quais são os requisitos funcionais e sua relação com as demandas e problemas de negócios (visão de funcionalidades). Evolua estes requisitos conforme o desenvolvimento do projeto._
+&nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas. 
 
-_Atente-se as regras de negócios. Caso necessário, as aponte nos cenários dos requisitos funcionais._
+<div align = "center">
+<p>Quadro x - Requisitos Funcionais</p>
 
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
-|RF01|Ex. O dispositivo deve permitir acionamento por botão liga e desliga|Ex. A solução deve funcionar apenas durante seu uso por operadores|
-|RF02|Preencha aqui seus requisitos|Preencha aqui as regras de negócio relacionadas|
+|RF01|O dispositivo da solução deve captar ruídos mecânicos por meio do sensor piezoelétrico.|Captação de ruídos mecânicos|
+|RF02|O dispositivo da solução deve ser capaz de captar a aceleração do veículo por meio do acelerômetro.|Captação da aceleração do carro|
+|RF03|O dispositivo da solução deve ser capaz de identificar a força do atrito entre as peças mecânicas do veículo.|Monitoramento do desempenho mecânico das peças|
+|RF04|O dispositivo da solução deve funcionar em diferentes tipos de pista.|Monitoramento de peças |
+|RF05|O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT para uma plataforma de serviço de nuvem. |Envio de dados coletados |
+|RF06|Os dados coletados pela solução devem ser armazenados em nuvem para futuro processamento e assim futuramente possam ser utilizados para outros modelos de carro.|Armazenamento de dados |
+|RF07|O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.|Disponibilização de relatório|
+|RF08|O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.|Captação de ruído mecânico|
+|RF09|A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.|Visualização do relatório|
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que o entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
