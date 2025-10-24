@@ -132,6 +132,10 @@ Segundo Michael Porter (1986), a análise setorial de uma empresa e a compreens�
 
 &emsp;A rivalidade entre concorrentes é alta no setor automobilístico, que é um setor extremamente maduro. Empresas consolidadas como Volkswagen, Stellantis, Toyota, Hyundai, BYD e General Motors competem diretamente com a Renault por mais espaço de mercado, tecnologia e posicionamento em mobilidade elétrica. Essa competição é intensificada por um ritmo acelerado de inovação e pela necessidade de atender exigências ambientais e tecnológicas impostas por governos e consumidores. Para se manter competitiva, a Renault aposta em alianças estratégicas (como a parceria com Nissan e Mitsubishi) e em investimentos em P&D (principalmente eletrificação e tecnologias de simulação e teste), buscando eficiência operacional, diferenciação e liderança em veículos elétricos.
 
+**Considerações Finais:**
+
+&emsp;A análise das Cinco Forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
+
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
 ### 3.1.2. Análise SWOT
