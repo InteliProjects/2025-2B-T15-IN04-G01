@@ -527,16 +527,17 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <div align = "center">
 <p>Quadro 6 - Quadro de Testes</p>
+
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
-|---|---|---|---|---|---|---|
-01 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando o valor da aceleração está baixo o led verde acende
-02 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0.75 <= módulo da leitura | Led amarelo | Aceso constantemente | Quando o valor da aceleração está morado o led amarelo acende
-03 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | <= 1.25 módulo da leitura  | Led vermelho | Aceso constantemente | Quando o valor da aceleração está alto o led vermelho acende
-04 | Medição da vibração | Sensor de vibração (piezoelétrico) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando a medida da vibração é baixa o led verde acende
-05 | Medição da vibração | Sensor de vibração (piezoelétrico) | 4 <= módulo da leitura | Led amarelo | Aceso constantemente | Quando a medida da vibração é baixa o led amarelo acende
-06 | Medição da vibração | Sensor de vibração (piezoelétrico) | 8 < módulo da leitura | Led vermelho | Aceso constantemente | Quando a medida da vibração é baixa o led vermelho acende
-07 | Botão de pause | Button | Botão pressionado 1 vez (com o sistema funcionando) | Leds acesos | Para o funcionamento dos Leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava pausado todos os leds ligados desligam.
-08 | Botão de pause | Button | Botão pressionado uma segunda vez (com o sistema pausado) | Todos os Leds | Mantém o funcionamento dos leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava em funcionamento normal (não pausado), os leds que estão previstos para estarem ligados de acordo com o código.
+|-------------|-----------|---------|----------|-----------|----------|-----------|
+01 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando o valor da aceleração está baixo o led verde acende |
+02 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0.75 <= módulo da leitura | Led amarelo | Aceso constantemente | Quando o valor da aceleração está morado o led amarelo acende |
+03 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | <= 1.25 módulo da leitura  | Led vermelho | Aceso constantemente | Quando o valor da aceleração está alto o led vermelho acende |
+04 | Medição da vibração | Sensor de vibração (piezoelétrico) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando a medida da vibração é baixa o led verde acende |
+05 | Medição da vibração | Sensor de vibração (piezoelétrico) | 4 <= módulo da leitura | Led amarelo | Aceso constantemente | Quando a medida da vibração é baixa o led amarelo acende |
+06 | Medição da vibração | Sensor de vibração (piezoelétrico) | 8 < módulo da leitura | Led vermelho | Aceso constantemente | Quando a medida da vibração é baixa o led vermelho acende |
+07 | Botão de pause | Button | Botão pressionado 1 vez (com o sistema funcionando) | Leds acesos | Para o funcionamento dos Leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava pausado todos os leds ligados desligam.|
+08 | Botão de pause | Button | Botão pressionado uma segunda vez (com o sistema pausado) | Todos os Leds | Mantém o funcionamento dos leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava em funcionamento normal (não pausado), os leds que estão previstos para estarem ligados de acordo com o código.|
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
