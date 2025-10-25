@@ -526,7 +526,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 &nbsp;&nbsp;&nbsp;&nbsp;Para garantir o pleno funcionamento do projeto foram desenvolvidos casos de teste que simulam situações que poderiam acontecer, com o objetivo de detectar erros e corrigi-los.
 
 <div align = "center">
-<p>Quadro 6 - Requisitos Funcionais</p>
+<p>Quadro 6 - Quadro de Testes</p>
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |---|---|---|---|---|---|---|
 01 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando o valor da aceleração está baixo o led verde acende
@@ -544,7 +544,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 <div align="center">
-<p> Figura 7</p>
+<p> Figura 7 - Teste 1</p>
 <img src="../assets/casos-de-teste/led_verde_acel.png">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -553,44 +553,44 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 <div align="center">
-<p> Figura 8</p>
+<p> Figura 8 - Teste 2</p>
 <img src="../assets/casos-de-teste/led_amarelo_acel.png">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
 - Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.<br>
 
-<p align="center"> Figura 9</p>
+<p align="center"> Figura 9 - Teste 3</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.<br>
 
-<p align="center"> Figura 10</p>
+<p align="center"> Figura 10 - Teste 4</p>
 <img src="../assets/casos-de-teste/led_verde_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 5: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 4 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 4.<br>
 
-<p align="center"> Figura 11</p>
+<p align="center"> Figura 11 - Teste 5</p>
 <img src="../assets/casos-de-teste/led_amarelo_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 6: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 8 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 8.<br>
 
-<p align="center"> Figura 12</p>
+<p align="center"> Figura 12 - Teste 6</p>
 <img src="../assets/casos-de-teste/led_vermelho_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.<br>
 
-<p align="center"> Figura 13</p>
+<p align="center"> Figura 13 - Teste 7</p>
 <img src="../assets/casos-de-teste/sistema_pausado.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.<br>
 
-<p align="center"> Figura 14</p>
+<p align="center"> Figura 14 - Teste 8</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
