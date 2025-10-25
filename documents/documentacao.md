@@ -55,7 +55,7 @@
 
 
 ## 1.2 Proposta da solução
-&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão armazenados em um banco de dados e apresentados em uma plataforma as a service para a equipe de engenharia da Renault. 
+&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão apresentados em uma plataforma as a service para a equipe de engenharia da Renault, de modo que esta possa iniciar a criação de um banco de dados para melhoria no desenvolvimento de seus produtos. 
 
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o sistema será composto por três partes principais:
 
@@ -464,7 +464,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que o entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
+&nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
