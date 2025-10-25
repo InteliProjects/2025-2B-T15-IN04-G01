@@ -568,20 +568,18 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
 ## <a name="c5"></a>5. Referências
-NAPOLEÃO, Bianca Minetto. Matriz de Riscos (Matriz de Probabilidade e Impacto). [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
+CNN Brasil. **57% dos motoristas terão um carro elétrico nos próximos 10 anos**. São Paulo: CNN Brasil, 2024. Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/ . Acesso em: 23 out. 2025.
+
+COOPER, Alan. **The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity**. 2. ed. Indianapolis: Sams Publishing, 2004.
+
+NAPOLEÃO, Bianca Minetto. **Matriz de Riscos (Matriz de Probabilidade e Impacto)**. [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
+
+OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. **Value Proposition Design: como criar produtos e serviços que os clientes desejam**. Rio de Janeiro: Alta Books, 2019. Tradução de Luís Fernando Tannous.
+
+PORTER, Michael E. **Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência**. 7. ed. Rio de Janeiro: Elsevier, 2004. Acesso em: 23 out. 2025.
 
 RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil.** [S. l.], 15 abr. 2025. Disponível em: https://www.imprensa.renault.com.br/release/item/renault-kardian-atinge-50-mil-unidades-produzidas-no-brasil?utm_source=carro.blog.br. Acesso em: 21 out. 2025.
 
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
 
-OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. Value Proposition Design: como criar produtos e serviços que os clientes desejam. Rio de Janeiro: Alta Books, 2019. Tradução de Luís Fernando Tannous.
-
-COOPER, Alan. The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity. 2. ed. Indianapolis: Sams Publishing, 2004.
-REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
-
-CNN Brasil. 57% dos motoristas terão um carro elétrico nos próximos 10 anos. São Paulo: CNN Brasil, 2024. <br>
-Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/
-
-PORTER, Michael E. Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência. 7. ed. Rio de Janeiro: Elsevier, 2004.
- <br>
-Acesso em: 23 out. 2025.
+REUTERS. **Vendas de carros na Europa sobem 0,9% em 2024**. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
