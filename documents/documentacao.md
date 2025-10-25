@@ -1,10 +1,15 @@
 # Documentação IoTDoc - Módulo 4 - Inteli
 
-**_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
+## Barbegazi
 
-## Nome do Grupo
-
-#### Nomes dos integrantes do grupo
+#### Integrantes
+- <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Alessandra Nascimento Santos Sena</a>
+- <a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/">Isabela Rosati Peçanha</a>
+- <a href="https://www.linkedin.com/in/luana-de-jesus-lima/">Luana de Jesus Lima</a> 
+- <a href="https://www.linkedin.com/in/luizhinuy/">Luiz Felipe Paravatti Maciel Hinuy</a> 
+- <a href="https://www.linkedin.com/in/mariana-pereira-de-souza1/">Mariana Pereira de Souza</a>
+- <a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/">Paulo Vitor Barros de Almeida</a> 
+- <a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">Sarah Araujo Duarte</a>
 
 <img src="../assets/inteli.png">
 
@@ -23,7 +28,7 @@
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprint 1)
+# <a name="c1"></a>1. Introdução
 
 &nbsp; &nbsp; &nbsp; &nbsp;O Grupo Renault chegou ao Brasil em 1998 com a inauguração do Complexo Industrial Ayrton Senna, no Paraná, surgindo assim a divisão Renault Brasil uma empresa de grande porte, que se estabeleceu como uma marca de destaque no mercado nacional, tendo mais de 5,1 bilhões de reais em investimentos no Brasil entre 2021 e 2025, tendo o país como 2° maior mercado no mundo, perdendo apenas para França, segundo kick-off realizado com parceiro. 
 
@@ -33,13 +38,13 @@
 
 ## 1.1 Objetivos
 
-#### 1.1.1 Objetivos Gerais
+#### 1.1.1 Objetivos gerais
 
 &nbsp; &nbsp; &nbsp; &nbsp;A Renault Brasil possui como objetivo geral entregar qualidade e inovação mantendo o pioneirismo em conceitos, inovações em tecnologias e soluções para melhorar a dirigibilidade para seus clientes, investindo também em novas modalidades de vendas, créditos e garantias ampliadas beneficiando diretamente seus compradores. Além disso, a marca busca manter um compromisso com a sustentabilidade, reduzindo emissões no ciclo de vida dos veículos, preservando a flora local ao redor de suas fábricas e trabalhando na expansão da produção de carros elétricos. 
 
 &nbsp; &nbsp; &nbsp; &nbsp;Com o projeto, a empresa possui como principal objetivo geral melhorar os custos de produção no momento de realizar os testes para identificação de ruídos, buscando aprimorar a experiência de seus clientes e entregando carros com menos barulhos, mantendo seus índices de qualidade, reputação e fidelização de seu público. 
 
-#### 1.1.2 Objetivos Específicos com o projeto.
+#### 1.1.2 Objetivos específicos
 
 - **Diminuição dos ruídos presentes em seus veículos:**  a empresa busca uma solução capaz de auxiliar de forma efetiva no momento de identificação desses ruídos durante a produção, permitindo entregar produtos com menos barulhos conforme a demanda atual do mercado. 
 - **Agregar valor ao produto final e para o cliente:** visando manter a fidelidade de seus atuais clientes, identificar os ruídos no momento de produção permite entregar um produto final de maior qualidade de acordo com o esperado pelos clientes e o mercado do qual a empresa se encontra. 
@@ -48,8 +53,7 @@
 - **Otimizar o tempo de teste de ruídos no momento da produção:** diminuição dos custos de produção e manutenção de seus veículos em comparação a simulações já realizadas pela empresa, de modo que aproxime os testes virtuais se aproximem dos reais. 
 
 ## 1.2 Proposta da solução
-
-&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão armazenados em um banco de dados e apresentados em uma plataforma as a service para a equipe de engenharia da Renault. 
+&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão apresentados em uma plataforma as a service para a equipe de engenharia da Renault, de modo que esta possa iniciar a criação de um banco de dados para melhoria no desenvolvimento de seus produtos. 
 
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o sistema será composto por três partes principais:
 
@@ -72,9 +76,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
 
+## 3.1. Domínio de Fundamentos de Negócio
+
 ### 3.1.1. Contexto da Indústria
 
-&nbsp;&nbsp;&nbsp;&nbsp;Antes de desenvolver um projeto, é crucial traçar uma análise da indústria na qual o parceiro está inserido, a fim de garantir que o planejamento do produto se alinhe às expectativas e ao contexto vigente. Ao investigar fatores como ameaças ao modelo de negócio, tendências de crescimento e barreiras de entrada, é possível identificar riscos e oportunidades que moldam o cenário competitivo. Essa compreensão permite que o projeto se adapte melhor às mudanças externas e construa estratégias sólidas para manter uma posição relevante e sustentável, especialmente em setores cuja evolução ocorre de maneira veloz. Dessa forma, esta seção reúne análises que fundamentam o desenvolvimento das estratégias adotadas no projeto (nome do projeto).
+&nbsp;&nbsp;&nbsp;&nbsp;Antes de desenvolver um projeto, é crucial traçar uma análise da indústria na qual o parceiro está inserido, a fim de garantir que o planejamento do produto se alinhe às expectativas e ao contexto vigente. Ao investigar fatores como ameaças ao modelo de negócio, tendências de crescimento e barreiras de entrada, é possível identificar riscos e oportunidades que moldam o cenário competitivo. Essa compreensão permite que o projeto se adapte melhor às mudanças externas e construa estratégias sólidas para manter uma posição relevante e sustentável, especialmente em setores cuja evolução ocorre de maneira veloz. Dessa forma, esta seção reúne análises que fundamentam o desenvolvimento das estratégias adotadas no projeto Barbegazi.
 
 #### 3.1.1.1. Modelo de Negócio
 
@@ -128,10 +134,10 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp; &nbsp; &nbsp; &nbsp;A análise das cinco forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
 
 ### 3.1.2. Análise SWOT
-&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
+&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura 2.
 
 <div align = "center">
-    <p>Figura x - Análise SWOT</p>
+    <p>Figura 2 - Análise SWOT</p>
     <img src = "../assets/SWOT.png">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -157,10 +163,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 - Pressão por alternativas ambientalmente amigáveis -> A pressão por veículos ambientalmente amigáveis tem aumentado cada vez mais. Isso pode gerar custos adicionais à empresa de adaptação. Porém, ao mesmo tempo, se a Renault optar por ir contra esse fluxo, pode acabar perdendo parte de sua competitividade no mercado.
 - Tendência de aumento de preço no mercado de commodities -> A tendência de alta nos preços das matérias-primas como aço, alumínio e lítio ataca diretamente o custo na cadeia produtiva dos veículos, afetando o custo de produção e consequentemente as margens de lucro e competitividade dos preços.
 
-
-
-
-### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
+### 3.1.3. Descrição da Solução a ser Desenvolvida	
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
 &nbsp;&nbsp;&nbsp;&nbsp; Recentemente, carros elétricos vêm se tornando cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional tiveram problemas atrelados ao barulho que seus veículos faziam, já que o ruído se tornou um fator de desconforto perceptível ao consumidor. 
@@ -193,12 +196,12 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp;&nbsp;&nbsp;&nbsp;Essa abordagem visa aumentar a confiabilidade e a precisão das simulações virtuais, substituindo parte dos testes físicos. O objetivo é reduzir custos e tempo de desenvolvimento, melhorar a percepção de qualidade da marca e posicionar a empresa (Renault) como pioneira na aplicação de IoT para detecção de ruídos em veículos e, consequentemente, validação de tais produtos.
 
-#### Estrutura da Proposta de Valor
+#### Estrutura da proposta de valor
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado no quadro x:
+&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado no quadro 1:
 
 <div align = "center">
-    <p>Quadro x - Proposta de Valor e Perfil do Cliente</p>
+    <p>Quadro 1 - Proposta de Valor e Perfil do Cliente</p>
 </div>
 
 | Proposta de Valor (Solução) | Perfil do Cliente (Necessidade) |
@@ -216,29 +219,28 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 #### 3.1.4.3. Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa.
+&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa. Por fim, a síntese de todos elementos mencionados nessa seção do Canvas Proposta de Valor está na figura 3.
 
 <div align = "center">
-    <p>Figura x - Canvas Proposta de Valor</p>
+    <p>Figura 3 - Canvas Proposta de Valor</p>
     <img src = "../assets/canvas-proposta-de-valor-v2.png" width="800">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
-### 3.1.5. Matriz de Riscos (sprint 1)	
-
-&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura x.
+### 3.1.5. Matriz de Riscos
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura 4.
 
 <div align = "center">
-    <p>Figura x - Matriz de riscos</p>
+    <p>Figura 4 - Matriz de riscos</p>
     <img src = "../assets/matriz-de-riscos.png">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;A descrição detalhada dos riscos, bem como os planos de ação voltados a cada um deles estão explicitados no quadro x.
+&nbsp; &nbsp; &nbsp; &nbsp;A descrição detalhada das ameaças, bem como os planos de ação voltados a cada uma delas estão explicitados no quadro 2.
 
 <div align = "center">
-    <p>Quadro x - análise dos riscos - ameaças</p>
+    <p>Quadro 2 - análise dos riscos - ameaças</p>
 
 | **Número do risco** | **Ameaças** | **Descrição e análise do risco** | **Plano de ação** |
 |----------|----------|----------|----------|
@@ -255,10 +257,10 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 <br>
 
 
-&nbsp; &nbsp; &nbsp; &nbsp;Já descrição detalhada das oportunidades está no quadro x.
+&nbsp; &nbsp; &nbsp; &nbsp;Já descrição detalhada das oportunidades está no quadro 3.
 
 <div align = "center">
-    <p>Quadro x - análise dos riscos - oportunidades</p>
+    <p>Quadro 3 - análise dos riscos - oportunidades</p>
 
 | **Número da oportunidade** | **Oportunidade** | **Descrição e análise da oportunidade** |
 |----------|----------|----------|
@@ -352,7 +354,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp; &nbsp; &nbsp; &nbsp;De modo geral, Bill of Materials (BOM) é uma lista com todos os componentes necessários para a criação de um projeto. Com base nisso, realizou-se o quadro subsequente para mostrar os elementos utilizados neste projeto.
 
 <div align = "center">
-<p>Quadro x - bill of materials</p>
+<p>Quadro 4 - bill of materials</p>
 
 | **Nome** | **Quantidade** | **Descrição** | **Preço** |
 |----------|----------|----------|----------|
@@ -378,37 +380,41 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
-### 3.2.1. Personas (sprint 1)	
+### 3.2.1. Personas
 
-A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica.
+&nbsp; &nbsp; &nbsp; &nbsp;A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica. Nesse sentido, foram realizadas as personas referentes a este projeto, como mostram as figuras 5 e 6.
 
+#### Persona 1: Marcos Marcondes (engenheiro de simulação na Renault)
 <div align="center">
 
-<sub>Figura x: Persona Marcos Marcondes</sub>
+<p>Figura 5 - Persona Marcos Marcondes</p>
 
 <img src="../assets/Persona1.png" alt="Persona 01 - Marcos Marcondes" border="0">
 
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025).</p>
 
 </div>
 
-Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa um perfil analítico, detalhista e com alto nível de letramento digital, cuja principal responsabilidade é realizar simulações de testes de Squeak and Rattle para prever ruídos e vibrações em novos projetos de veículos. Seu trabalho é essencial para antecipar problemas nos testes, antecipando a identificação de possíveis ruídos problemáticos. Marcos depende fortemente da qualidade e consistência dos dados obtidos em testes anteriores para alimentar seus modelos de simulação, o que faz dele um usuário estratégico para o novo sensor piezoelétrico.
+&nbsp; &nbsp; &nbsp; &nbsp;Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa um perfil analítico, detalhista e com alto nível de letramento digital, cuja principal responsabilidade é realizar simulações de testes de Squeak and Rattle para prever ruídos e vibrações em novos projetos de veículos. Seu trabalho é essencial para antecipar problemas nos testes, antecipando a identificação de possíveis ruídos problemáticos. Marcos depende fortemente da qualidade e consistência dos dados obtidos em testes anteriores para alimentar seus modelos de simulação, o que faz dele um usuário estratégico para o novo sensor piezoelétrico.
 
-Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura x.
+&nbsp; &nbsp; &nbsp; &nbsp;Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura 5.
+<br>
+
+#### Persona 2: Letícia Florian (piloto de testes na Renault)
 
 <div align="center">
 
-<sub>Figura x: Persona Letícia Florian</sub>
+<p>Figura 6 - Persona Letícia Florian</p>
 
 <img src="../assets/Persona2.png" alt="Persona 02 - Letícia Florian" border="0">
 
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025).</p>
 
 </div>
 
-Letícia Florian, 38 anos, é piloto de testes na Renault e atua na linha de frente dos ensaios de qualidade e durabilidade. Sua função consiste em conduzir os veículos durante os testes de squeak and rattle, identificando ruídos e vibrações que possam comprometer o conforto e a percepção de qualidade dos clientes. Letícia é uma profissional experiente, com bom letramento digital, meticulosa e comprometida em realizar testes eficientes, evitando repetições desnecessárias e reduzindo o tempo de desenvolvimento de novos modelos.
+&nbsp; &nbsp; &nbsp; &nbsp;Letícia Florian, 38 anos, é piloto de testes na Renault e atua na linha de frente dos ensaios de qualidade e durabilidade. Sua função consiste em conduzir os veículos durante os testes de squeak and rattle, identificando ruídos e vibrações que possam comprometer o conforto e a percepção de qualidade dos clientes. Letícia é uma profissional experiente, com bom letramento digital, meticulosa e comprometida em realizar testes eficientes, evitando repetições desnecessárias e reduzindo o tempo de desenvolvimento de novos modelos.
 
-Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura x.
+&nbsp; &nbsp; &nbsp; &nbsp;Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura 6.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
@@ -433,7 +439,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 &nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas. 
 
 <div align = "center">
-<p>Quadro x - Requisitos Funcionais</p>
+<p>Quadro 5 - Requisitos Funcionais</p>
 
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
@@ -450,7 +456,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que o entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
+&nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
@@ -511,7 +517,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 _Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
 
-### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
+### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi
 
 &nbsp;&nbsp;&nbsp;&nbsp;De acordo com a documentação oficial do Wokwi, ele é um simulador de eletronica online onde se pode simular curcuitos com Arduino, ESP32 e muitas mais placas. Essa ferramenta auxilia na criação de circuitos hardware, já que é possivel se visualizar o funcionamento antes da montagem física do projeto. 
 &nbsp;&nbsp;&nbsp;&nbsp;Em nosso projeto utilizamos essa ferramenta para fazer um protótipo inicial do projeto. Foi utilizado um sensor mpu6050 6-Axis Accel & Gyro Sensor que mede a aceleração do sistema em 3 eixos: x, y e z, um potenciometro para simular o fucionamento de um piezoelétric (o Wokwi não possui como componente um piezoelétrico), leds que indicam a intensidade das medidadas desses sensores e um botão de pause.
@@ -597,21 +603,18 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
 ## <a name="c5"></a>5. Referências
-NAPOLEÃO, Bianca Minetto. Matriz de Riscos (Matriz de Probabilidade e Impacto). [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
+CNN Brasil. **57% dos motoristas terão um carro elétrico nos próximos 10 anos**. São Paulo: CNN Brasil, 2024. Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/ . Acesso em: 23 out. 2025.
+
+COOPER, Alan. **The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity**. 2. ed. Indianapolis: Sams Publishing, 2004.
+
+NAPOLEÃO, Bianca Minetto. **Matriz de Riscos (Matriz de Probabilidade e Impacto)**. [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
+
+OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. **Value Proposition Design: como criar produtos e serviços que os clientes desejam**. Rio de Janeiro: Alta Books, 2019. Tradução de Luís Fernando Tannous.
+
+PORTER, Michael E. **Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência**. 7. ed. Rio de Janeiro: Elsevier, 2004. Acesso em: 23 out. 2025.
 
 RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil.** [S. l.], 15 abr. 2025. Disponível em: https://www.imprensa.renault.com.br/release/item/renault-kardian-atinge-50-mil-unidades-produzidas-no-brasil?utm_source=carro.blog.br. Acesso em: 21 out. 2025.
 
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
 
-OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. Value Proposition Design: como criar produtos e serviços que os clientes desejam. Rio de Janeiro: Alta Books, 2019. Tradução de Luís Fernando Tannous.
-
-COOPER, Alan. The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity. 2. ed. Indianapolis: Sams Publishing, 2004.
-REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
-
-CNN Brasil. 57% dos motoristas terão um carro elétrico nos próximos 10 anos. São Paulo: CNN Brasil, 2024. <br>
-Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/
-
-PORTER, Michael E. Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência. 7. ed. Rio de Janeiro: Elsevier, 2004.
- <br>
-Acesso em: 23 out. 2025.
-
+REUTERS. **Vendas de carros na Europa sobem 0,9% em 2024**. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
