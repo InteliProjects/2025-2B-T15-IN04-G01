@@ -519,9 +519,6 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para garantir o pleno funcionamento do projeto foram desenvolvidos casos de teste que simulam situações que poderiam acontecer, com o objetivo de detectar erros e corrigi-los.
 
-_Abaixo você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema no simulador. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do simulador e descreva os testes realizados para ilustrar o funcionamento do protótipo simulado. A tabela a seguir serve como exemplo._
-
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |---|---|---|---|---|---|---|
 01 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando o valor da aceleração está baixo o led verde acende
@@ -541,7 +538,7 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <img src="../assets/casos-de-teste/led_amarelo_acel.png">
 - Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.<br>
 <p align="center"> Figura X</p>
-<img src="../assets/casos-de-teste/led_vermelho_acel.png">
+<img src="../assets/casos-de-teste/led_vermelho_acel.png">  
 - Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.<br>
 <p align="center"> Figura X</p>
 <img src="../assets/casos-de-teste/led_verde_piez.png">
