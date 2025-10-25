@@ -28,7 +28,7 @@
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprint 1)
+# <a name="c1"></a>1. Introdução
 
 &nbsp; &nbsp; &nbsp; &nbsp;O Grupo Renault chegou ao Brasil em 1998 com a inauguração do Complexo Industrial Ayrton Senna, no Paraná, surgindo assim a divisão Renault Brasil uma empresa de grande porte, que se estabeleceu como uma marca de destaque no mercado nacional, tendo mais de 5,1 bilhões de reais em investimentos no Brasil entre 2021 e 2025, tendo o país como 2° maior mercado no mundo, perdendo apenas para França, segundo kick-off realizado com parceiro. 
 
@@ -171,7 +171,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 - Pressão por alternativas ambientalmente amigáveis -> A pressão por veículos ambientalmente amigáveis tem aumentado cada vez mais. Isso pode gerar custos adicionais à empresa de adaptação. Porém, ao mesmo tempo, se a Renault optar por ir contra esse fluxo, pode acabar perdendo parte de sua competitividade no mercado.
 - Tendência de aumento de preço no mercado de commodities -> A tendência de alta nos preços das matérias-primas como aço, alumínio e lítio ataca diretamente o custo na cadeia produtiva dos veículos, afetando o custo de produção e consequentemente as margens de lucro e competitividade dos preços.
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
+### 3.1.3. Descrição da Solução a ser Desenvolvida	
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
 
@@ -209,7 +209,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 &nbsp;&nbsp;&nbsp;&nbsp;Essa abordagem visa aumentar a confiabilidade e a precisão das simulações virtuais, substituindo parte dos testes físicos. O objetivo é reduzir custos e tempo de desenvolvimento, melhorar a percepção de qualidade da marca e posicionar a empresa (Renault) como pioneira na aplicação de IoT para detecção de ruídos em veículos e, consequentemente, validação de tais produtos.
 
-#### Estrutura da Proposta de Valor
+#### Estrutura da proposta de valor
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado no quadro x:
 
@@ -240,7 +240,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
-### 3.1.5. Matriz de Riscos (sprint 1)	
+### 3.1.5. Matriz de Riscos
 &nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura x.
 
 <div align = "center">
@@ -390,7 +390,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
-### 3.2.1. Personas (sprint 1)	
+### 3.2.1. Personas
 
 A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica.
 
@@ -523,7 +523,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 _Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
 
-### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
+### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi
 
 _Preencha aqui o link para o protótipo inicial no Wokwi_
 
