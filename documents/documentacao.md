@@ -525,9 +525,8 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para garantir o pleno funcionamento do projeto foram desenvolvidos casos de teste que simulam situações que poderiam acontecer, com o objetivo de detectar erros e corrigi-los.
 
-_Abaixo você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema no simulador. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do simulador e descreva os testes realizados para ilustrar o funcionamento do protótipo simulado. A tabela a seguir serve como exemplo._
-
+<div align = "center">
+<p>Quadro 6 - Requisitos Funcionais</p>
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |---|---|---|---|---|---|---|
 01 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando o valor da aceleração está baixo o led verde acende
@@ -538,36 +537,70 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 06 | Medição da vibração | Sensor de vibração (piezoelétrico) | 8 < módulo da leitura | Led vermelho | Aceso constantemente | Quando a medida da vibração é baixa o led vermelho acende
 07 | Botão de pause | Button | Botão pressionado 1 vez (com o sistema funcionando) | Leds acesos | Para o funcionamento dos Leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava pausado todos os leds ligados desligam.
 08 | Botão de pause | Button | Botão pressionado uma segunda vez (com o sistema pausado) | Todos os Leds | Mantém o funcionamento dos leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava em funcionamento normal (não pausado), os leds que estão previstos para estarem ligados de acordo com o código.
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
 
-- Teste 1: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.<br>
-<p align="center"> Figura X</p>
+- Teste 1: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.
+
+<br>
+<div align="center">
+<p> Figura 7</p>
 <img src="../assets/casos-de-teste/led_verde_acel.png">
-- Teste 2: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 0.75 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 0.75.<br>
-<p align="center"> Figura X</p>
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+
+- Teste 2: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 0.75 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 0.75.
+
+<br>
+<div align="center">
+<p> Figura 8</p>
 <img src="../assets/casos-de-teste/led_amarelo_acel.png">
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+
 - Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.<br>
-<p align="center"> Figura X</p>
+
+<p align="center"> Figura 9</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+
 - Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.<br>
-<p align="center"> Figura X</p>
+
+<p align="center"> Figura 10</p>
 <img src="../assets/casos-de-teste/led_verde_piez.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+
 - Teste 5: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 4 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 4.<br>
-<p align="center"> Figura X</p>
+
+<p align="center"> Figura 11</p>
 <img src="../assets/casos-de-teste/led_amarelo_piez.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+
 - Teste 6: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 8 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 8.<br>
-<p align="center"> Figura X</p>
+
+<p align="center"> Figura 12</p>
 <img src="../assets/casos-de-teste/led_vermelho_piez.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+
 - Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.<br>
-<p align="center"> Figura X</p>
+
+<p align="center"> Figura 13</p>
 <img src="../assets/casos-de-teste/sistema_pausado.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+
 - Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.<br>
-<p align="center"> Figura X</p>
+
+<p align="center"> Figura 14</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento:<br>
+
+<p align="center"> Vídeo demonstrativo 1</p>
 <video controls preload="metadata" width="640" poster="../assets/casos-de-teste/sistema-pausado.png">
   <source src="../assets/video-demonstracao.mp4" type="video/mp4">
 </video>
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
 
