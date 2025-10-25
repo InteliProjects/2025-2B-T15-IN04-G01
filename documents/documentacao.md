@@ -25,48 +25,90 @@
 
 # <a name="c1"></a>1. Introdução (sprint 1)
 
-_Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de atuação e posicionamento no mercado. Maiores detalhes deverão ser descritos na seção 4. Descreva resumidamente o problema a ser resolvido (sem ainda mencionar a solução)._
+&nbsp; &nbsp; &nbsp; &nbsp;O Grupo Renault chegou ao Brasil em 1998 com a inauguração do Complexo Industrial Ayrton Senna, no Paraná, surgindo assim a divisão Renault Brasil uma empresa de grande porte, que se estabeleceu como uma marca de destaque no mercado nacional, tendo mais de 5,1 bilhões de reais em investimentos no Brasil entre 2021 e 2025, tendo o país como 2° maior mercado no mundo, perdendo apenas para França, segundo kick-off realizado com parceiro. 
+
+&nbsp; &nbsp; &nbsp; &nbsp;A empresa com atuação na indústria automotiva conta com uma gama completa de veículos, destacando-se pela inovação e o pioneirismo em mobilidade elétrica no país. A mesma inclui em sua fabricação desde os carros híbridos aos manuais até sua divisão de veículos E-Tech (carros 100% elétricos), como Kwid E-Tech. Além disso, a companhia também conta com os serviços Renault On Demand,voltado ao aluguel de veículos a longo prazo e o Instituto Renault, voltado para ações socioambientais, colaborando com o desenvolvimento da sociedade, impactando mais de 940 mil pessoas ao longo de seus 14 anos de atuação nos eixos de inclusão e segurança (RENAULT DO BRASIL, 2025).
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, no presente projeto, o desafio proposto vem do interesse da empresa em oferecer aos seus clientes carros com menos ruídos, melhorando a experiência e a percepção de ruídos aos usuários. A demanda neste segmento vem sendo crescente após a vinda dos carros elétricos, desta forma, buscando antecipar-se dentro do mercado, a empresa busca aprimorar as métricas no momento do desenvolvimento de seus veículos, oferecendo mais qualidade ao seu cliente final. 
 
 ## 1.1 Objetivos
 
-_Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem entrar em méritos técnicos ou especificações de tecnologia. Aqui importa o objetivo em si, não os meios para se chegar até lá._
+#### 1.1.1 Objetivos Gerais
+
+&nbsp; &nbsp; &nbsp; &nbsp;A Renault Brasil possui como objetivo geral entregar qualidade e inovação mantendo o pioneirismo em conceitos, inovações em tecnologias e soluções para melhorar a dirigibilidade para seus clientes, investindo também em novas modalidades de vendas, créditos e garantias ampliadas beneficiando diretamente seus compradores. Além disso, a marca busca manter um compromisso com a sustentabilidade, reduzindo emissões no ciclo de vida dos veículos, preservando a flora local ao redor de suas fábricas e trabalhando na expansão da produção de carros elétricos. 
+
+&nbsp; &nbsp; &nbsp; &nbsp;Com o projeto, a empresa possui como principal objetivo geral melhorar os custos de produção no momento de realizar os testes para identificação de ruídos, buscando aprimorar a experiência de seus clientes e entregando carros com menos barulhos, mantendo seus índices de qualidade, reputação e fidelização de seu público. 
+
+#### 1.1.2 Objetivos Específicos com o projeto.
+
+- **Diminuição dos ruídos presentes em seus veículos:**  a empresa busca uma solução capaz de auxiliar de forma efetiva no momento de identificação desses ruídos durante a produção, permitindo entregar produtos com menos barulhos conforme a demanda atual do mercado. 
+- **Agregar valor ao produto final e para o cliente:** visando manter a fidelidade de seus atuais clientes, identificar os ruídos no momento de produção permite entregar um produto final de maior qualidade de acordo com o esperado pelos clientes e o mercado do qual a empresa se encontra. 
+- **Manter-se competitivo no mercado em relação a outras marcas:** a empresa busca manter-se relevante no mercado, competindo diretamente com outras marcas em relação ao tratamento de ruídos em veículos. 
+
+- **Otimizar o tempo de teste de ruídos no momento da produção:** diminuição dos custos de produção e manutenção de seus veículos em comparação a simulações já realizadas pela empresa, de modo que aproxime os testes virtuais se aproximem dos reais. 
 
 ## 1.2 Proposta da solução
 
-_Descreva resumidamente sua proposta de solução (em alto nível) e como essa solução pretende resolver o problema, atendendo os objetivos listados na seção anterior._
+&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão armazenados em um banco de dados e apresentados em uma plataforma as a service para a equipe de engenharia da Renault. 
+
+&nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o sistema será composto por três partes principais:
+
+- camada de sensoriamento: composta por acelerômetros e sensores piezoelétricos para capturar os sinais dinâmicos durante os testes em diferentes pistas; 
+- camada do microcontrolador ESP32: responsável por enviar os dados obtidos pelos sensores à plataforma via protocolo MQTT;
+- camada de armazenamento e monitoramento: receberá, organizará e disponibilizará tais dados para análises posteriores.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Nesse sentido, a ferramenta supracitada gerará sinais de relação entre força, aceleração e ruídos entre os veículos da Renault e diversos tipos de pista (asfaltada, rural etc). A partir de tais dados, poder-se-á comparar a simulação (já realizada e praticada pela Renault) com os resultados desta solução, averiguando o quanto os modelos virtuais usados pela marca reproduzem com precisão o comportamento físico que será observado nos testes deste projeto. Portanto, a proposta mencionada preconiza aproximar simulação dos dados da realidade, como explicitado pelo parceiro durante o kick-off.
 
 ## 1.3 Justificativa
 
-_Faça uma breve defesa de sua proposta de solução, escreva sobre seus potenciais, seus benefícios e como ela se diferencia._
+&nbsp; &nbsp; &nbsp; &nbsp;De modo geral, a solução proposta e explicitada na seção 1.2 assegura à Renault uma averiguação precisa no que se refere a causadores de ruído no contexto de seus testes de Squeak and Rattle, com base em dados dinâmicos já mencionados previamente. Tal ponto acarreta a possibilidade de identificar padrões específicos de vibração e força que geram os ruídos indesejados, permitindo que a equipe de engenharia da Renault compreenda as condições exatas em que Squeak e Rattle ocorrem.
 
+&nbsp; &nbsp; &nbsp; &nbsp;Ademais, tal análise auxilia significativamente na comparação entre simulações e realidade, enfatizando divergências e possibilitando ajustes nos modelos virtuais utilizados nos projetos da empresa automotiva mencionada. Com isso, a solução proposta atenua os riscos de falhas no que diz respeito a ruídos nos veículos da Renault antes da produção em larga escala, o que gera menores custos de manutenção à companhia.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Por fim, menciona-se que os principais diferenciais desta solução são a capacidade de reduzir consideravelmente os ruídos nos veículos antes mesmo destes serem comercializados em larga escala por meio de sua identificação precoce; melhoria da experiência do usuário final, uma vez que a detecção prévia e atenuação antecipada de ruídos indesejáveis gera conforto e confiabilidade aos clientes Renault; e a otimização do ciclo de desenvolvimento na engenharia da empresa, a qual terá informações objetivas que, de fato, orientarão ajustes de componentes e de testes, montagem e materiais ainda na fase de protótipo dos veículos.
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
 _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
 
-## 3.1. Domínio de Fundamentos de Negócio
+### 3.1.1. Contexto da Indústria
 
-_Link para os templates de negócios: https://drive.google.com/drive/folders/1lTqisJ_gxxtc5J5aXM8ula2kQ4MsII_M?usp=sharing_
+&nbsp;&nbsp;&nbsp;&nbsp;Antes de desenvolver um projeto, é crucial traçar uma análise da indústria na qual o parceiro está inserido, a fim de garantir que o planejamento do produto se alinhe às expectativas e ao contexto vigente. Ao investigar fatores como ameaças ao modelo de negócio, tendências de crescimento e barreiras de entrada, é possível identificar riscos e oportunidades que moldam o cenário competitivo. Essa compreensão permite que o projeto se adapte melhor às mudanças externas e construa estratégias sólidas para manter uma posição relevante e sustentável, especialmente em setores cuja evolução ocorre de maneira veloz. Dessa forma, esta seção reúne análises que fundamentam o desenvolvimento das estratégias adotadas no projeto (nome do projeto).
 
-### 3.1.1. Contexto da Indústria (sprint 1)	
+#### 3.1.1.1. Modelo de Negócio
 
-_O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidores - 1 parágrafo; modelo de negócio - 1 parágrafo, e tendências - 1 parágrafo). Considere o setor do parceiro. Por exemplo, se o parceiro for a Rede Gazeta, o setor de Televisão.<br>
-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;O modelo de negócios da Renault Brasil é fundamentado na inovação, sustentabilidade e adaptação às tendências globais de mobilidade. A companhia opera com foco em rentabilidade, priorizando o lançamento de veículos utilitários, SUVs e elétricos, como o Kardian e o Kwid E-Tech, apostando em tecnologias limpas para responder à crescente demanda por soluções descarbonizadas. Desde 2021, a empresa aplica o plano estratégico chamado “Renaulution”, que conta com as etapas de "Ressureição", "Renovação" e "Revolução", a fim de ampliar a margem de lucro, fortalecer a atuação em segmentos de alto valor e consolidar práticas ESG, incluindo ações de inclusão e projetos ambientais, como energia limpa e redução de resíduos nas operações. Ademais, o plano também expandiu a presença da Renault Brasil e do Grupo Renault ao reforçar marcas como Alpine, voltada a esportivos elétricos e inovação tecnológica, e Mobilize, dedicada a novos modelos de negócio em mobilidade, energia e dados. Essa estratégia busca agregar valor por meio da eficiência operacional, redução de custos e adoção de tecnologias limpas, estabelecendo metas ambiciosas de lucro, eletrificação e neutralidade de carbono. Com cada unidade - Renault, Alpine, Mobilize, Dacia e LADA - assumindo uma identidade própria e missão específica, o grupo consolida um ecossistema global que coloca a inovação, a sustentabilidade e a mobilidade do futuro no centro de sua atuação.
+
+
+#### 3.1.1.2. Competidores 
+
+&nbsp;&nbsp;&nbsp;&nbsp;A Renault Brasil atua no setor da indústria automotiva, competindo com empresas como Fiat (Stellantis), Volkswagen e Chevrolet (GM). A Fiat se destaca com seu modelo de negócios focado na liderança de mercado em segmentos de alto volume. Ela compete diretamente com o Renault Kwid através do seu modelo de entrada, o Mobi, e posiciona seus SUVs compactos, Pulse e Fastback, contra o novo Renault Kardian e o Duster. No segmento de picapes, a Fiat domina com a Strada (compacta) e a Toro (intermediária), esta última concorrendo diretamente com a Renault Oroch. A Volkswagen, por sua vez, concentra seus esforços em plataformas globais robustas (MQB). Seu principal hatchback, o Polo, compete na mesma categoria do Renault Stepway, enquanto seus SUVs T-Cross e Nivus são concorrentes diretos do Renault Duster e do Kardian, respectivamente. Por fim, a Chevrolet (GM) se especializa em conectividade avançada (como o sistema OnStar). Seus campeões de venda, Onix (hatch) e Onix Plus (sedan), concorrem com as linhas Stepway e Logan da Renault. No segmento de SUVs, o Chevrolet Tracker disputa o mesmo público do Renault Duster, e sua picape intermediária, a Montana, é uma rival direta da Renault Oroch.
+
+#### 3.1.1.3. Tendências
+
+&nbsp;&nbsp;&nbsp;&nbsp;As principais tendências do setor automotivo relacionadas à Renault Brasil incluem o aumento da demanda por mobilidade eficiente, impulsionada pela eletrificação, e a crescente importância da descarbonização na indústria global, além da popularização do modelo "As a Service". Regulamentações governamentais, como o Programa Mover e as normas de emissões Proconve L8, pressionam as montadoras a investir em eficiência energética, reduzir drasticamente as emissões de CO₂ e atender a novos padrões de segurança veicular. Paralelamente, os consumidores buscam veículos cada vez mais conectados, seguros e sustentáveis. Nesse contexto, a eletrificação, tanto híbrida quanto 100% elétrica, destaca-se como a principal tendência tecnológica, impulsionando a transição para uma mobilidade de baixo carbono. A Renault Brasil acompanha esse movimento com sua linha E-Tech, que inclui modelos como Kwid, Megane e Kangoo. Além disso, novos modelos de uso, como a “Mobilidade como Serviço” (MaaS), ganham espaço ao transformar a relação entre posse e uso do veículo. Essa mudança estimula soluções mais flexíveis para o cliente e promove formas mais eficientes de gestão de ativos de mobilidade, como os planos de assinatura “Renault on Demand”, operados pela marca Mobilize.
+
+#### 3.1.1.4 Análise das 5 Forças de Porter
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
-### 3.1.2. Análise SWOT (sprint 1)	
-<img src="../assets/SWOT.png" alt="Análise SWOT">
+### 3.1.2. Análise SWOT
+&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto.
+<div align = "center">
+    <p>Figura x - Análise SWOT</p>
+    <img src = "../assets/SWOT.png">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
 
 #### Forças:
-- Presença global -> A Renault é uma empresa com uma forte presença internacional, ocupando mercados automotivos importantes, especialmente o europeu, onde ela possui um market share de 11,9%. Dessa forma, sua consolidação no mercado internacional garante visibilidade e estabilidade para a marca.
+- Presença global -> A Renault é uma empresa com uma forte presença internacional, ocupando mercados automotivos importantes, especialmente o europeu, onde ela possui um market share de 11,9% (REUTERS, 2025). Dessa forma, sua consolidação no mercado internacional garante visibilidade e estabilidade para a marca.
 - Parcerias significativas -> Desde 1999, a aliança Renault-Nissan fortaleceu a posição das empresas no mercado, beneficiando fortemente as duas. 
 - Boa reputação e credibilidade -> A empresa está em funcionamento há 126 anos, tendo construído ao longo dos anos uma marca sólida e confiável.
 
 #### Fraquezas:
-- Dependência do mercado europeu -> A maior parte das vendas da Renault está concentrada em países da Europa (11 dos 15 principais países com mais vendas da empresa). Isso a torna vulnerável às crises e oscilações econômicas europeias.
+- Dependência do mercado europeu -> A maior parte das vendas da Renault está concentrada em países da Europa (REUTERS, 2025). Isso a torna vulnerável às crises e oscilações econômicas europeias.
 - Recalls abalando a imagem da empresa -> A ocorrência de diversos recalls nos últimos anos tem abalado a boa imagem da empresa quanto à qualidade. Além disso, esse acontecimento gera custos adicionais de correção para a empresa que devem ser evitados.
 - Ausência de presença relevante no mercado da Ásia e América do Norte -> A empresa possui presença baixa em países das Américas e Ásia, tendo destaque somente no Brasil, Índia e Coreia do Sul (únicos países das Américas e Ásia dentro dos 15 maiores mercados da Renault). Países com importantes mercados dentro dessas regiões não estão sendo aproveitados. A ausência de atuação significativa em países como Estados Unidos e China, por exemplo, pode ser uma fragilidade competitiva, já que esses países representam os dois maiores mercados automotivos do mundo.
 
@@ -79,7 +121,6 @@ A análise de 5 forças deve ser feita considerando também o parceiro, o aluno 
 - Mercado com muitos competidores -> O setor automotivo atualmente é bastante saturado, com diversas grandes marcas oferecendo produtos semelhantes. Assim, com a competição voraz, a busca pela diferenciação por inovação é essencial.
 - Pressão por alternativas ambientalmente amigáveis -> A pressão por veículos ambientalmente amigáveis tem aumentado cada vez mais. Isso pode gerar custos adicionais à empresa de adaptação. Porém, ao mesmo tempo, se a Renault optar por ir contra esse fluxo, pode acabar perdendo parte de sua competitividade no mercado.
 - Tendência de aumento de preço no mercado de commodities -> A tendência de alta nos preços das matérias-primas como aço, alumínio e lítio ataca diretamente o custo na cadeia produtiva dos veículos, afetando o custo de produção e consequentemente as margens de lucro e competitividade dos preços.
-_A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
 
 
 
@@ -87,14 +128,29 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
+&nbsp;&nbsp;&nbsp;&nbsp; Recentemente, carros elétricos vêm se tornando cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional tiveram problemas atrelados ao barulho que seus veículos faziam, já que o ruído se tornou um fator de desconforto perceptível ao consumidor. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; O problema a ser resolvido para a Renault se relaciona ao conceito de Squeak and Rattle, que seria a forma que objetos se chocam ou se atritam, gerando ruído, ruído esse presente na forma como os materiais se comportam em conjunto quando o carro se movimenta em diferentes pistas, impactando diretamente a experiência do usuário final e a percepção de qualidade do produto.
+
 
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
+&nbsp;&nbsp;&nbsp;&nbsp; A solução proposta seria o desenvolvimento de um dispositivo IoT,  capaz de auxiliar os engenheiros de simulação e pilotos de teste, nos testes de Squeak and Rattle. O objetivo dessa solução é estar no carro durante os testes, e conseguir captar vibrações durante a realização do mesmo,com auxílio de diversos sensores, para a detecção de possíveis ruídos que possam contribuir negativamente para a experiência do usuário.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Esses objetos visam garantir melhorias no produto final entregue ao cliente, e a valorização do insumo conquistado, permitindo os carros da Renault mesmo com motor híbrido ou convencional, se assimilarem a carros que não emitem ou emitem pouco barulho.
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
+&nbsp;&nbsp;&nbsp;&nbsp; A proposta da solução deve ser utilizada de algumas formas distintas para atingir o resultado esperado. Durante os testes de Squeak and Rattle pelos pilotos de teste, deve se utilizar a solução física o hardware para a coleta de informações relevantes para o banco de dados, permitindo ao engenheiro de simulação ter acesso a essas informações a partir de uma referência gráfica, para a implementação de melhorias nos testes e feedbacks referentes a possíveis barulhos identificados facilitando a melhora do produto final.
+
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
+&nbsp;&nbsp;&nbsp;&nbsp; Como já elucidado nos textos acima, esse problema tem como cerne a grande popularização dos carros elétricos no Brasil,por isso, carros que fazem muito barulho, principalmente os incômodos, têm sido deixados de lado como escolha de compra da população.Portanto, os benefícios finais estão diretamente relacionados a duas personas principais: a Renault e o cliente final. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; A Renault é beneficiada ao oferecer um produto cujo desempenho sonoro causa pouco ou nenhum incômodo ao consumidor, agregando valor à marca e aprimorando a experiência de uso. Além disso, há redução de custos com eventuais defeitos crônicos de montagem, que poderiam gerar recolhimentos e retrabalhos, bem como economia nos testes finais de homologação, realizados por órgãos reguladores e que demandam investimentos significativos por parte da empresa.Já o cliente final usufrui de um produto que atende plenamente às suas expectativas, oferecendo maior conforto, qualidade e satisfação.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
+&nbsp;&nbsp;&nbsp;&nbsp; O critério de sucesso da solução será a identificação precisa de ruídos no interior e exterior do veículo, proporcionando à Renault a possibilidade de intervenção e aprimoramento do produto final. Ou seja, o dispositivo deve captar com sucesso as vibrações presentes nos testes de Squeak and Rattle, que se caracterizam como ruídos-problema, auxiliando no mapeamento desses empecilhos ou possíveis falhas que possam gerar desconforto ao usuário final, além de retrabalhos e custos adicionais para a Renault.
+
+&nbsp;&nbsp;&nbsp;&nbsp; As métricas utilizadas para avaliação serão baseadas em parâmetros físicos coletados durante os testes, conforme descrito no TAPI, como aceleração (A × t) e força (F × t). Esses dados permitirão quantificar a intensidade e a frequência das vibrações, tornando possível identificar de forma mais precisa a origem dos ruídos. A partir dessas medições, será possível avaliar a eficiência na identificação dos ruídos, a redução de custos de retrabalho, a otimização do tempo de produção e o mapeamento detalhado dos pontos críticos. Assim, o projeto possibilita o uso mais eficiente dos recursos e contribui para o aprimoramento contínuo dos processos da Renault.
 	
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
@@ -102,8 +158,50 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
-_A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estão criando. Deve ser entregue no template disponível no drive da turma. Os alunos devem enumerar os riscos, distribuí-los na matriz e justificar suas decisões._     
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura x.
 
+<div align = "center">
+    <p>Figura x - Matriz de riscos</p>
+    <img src = "../assets/matriz-de-riscos.png">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;A descrição detalhada dos riscos, bem como os planos de ação voltados a cada um deles estão explicitados no quadro x.
+
+<div align = "center">
+    <p>Quadro x - análise dos riscos - ameaças</p>
+
+| **Número do risco** | **Ameaças** | **Descrição e análise do risco** | **Plano de ação** |
+|----------|----------|----------|----------|
+|1|Dificuldade de alinhamento entre equipe e parceiro (no caso, a Renault)|Como o projeto envolve dois segmentos distintos (acadêmico e automotivo), há diferenças de ritmo e linguagem. Nesse sentido, falhas de comunicação ou desalinhamento de expectativas podem causar atrasos ou retrabalho.| Anotar dúvidas e questões que surgem ao longo das sprints para que elas sejam sanadas pelo parceiro, a fim de que haja constante alinhamento de comunicação entre os stakeholders.|
+|2|Atraso na entrega do projeto final|Como o projeto envolve dois segmentos distintos (acadêmico e automotivo), há diferenças de ritmo e linguagem. Nesse sentido, falhas de comunicação ou desalinhamento de expectativas podem causar atrasos ou retrabalho.| Reavaliar os prazos e tamanhos das tarefas, ajustando-os com margens de contingência e priorização de atividades que demandam maior esforço, assegurando acompanhamento contínuo e comunicação assertiva entre a equipe.|
+|3|Sobrecarga ou subdimensionamento das tarefas por parte da equipe|Basicamente, o alto acúmulo de tarefas por parte de membros específicos da equipe pode gerar atrasos e baixa produtividade no contexto do projeto.| Criar um volume de tasks a cada sprint planning para que seja claro e transparente o quanto de horas estimadas cada membro da equipe irá trabalhar, a fim de evitar concentração de trabalho em poucas pessoas.|
+|4|Falta de dados suficientes para a análise final dos testes de Squeak and Rattle|Neste caso, há dependência de fatores externos como o uso de um veículo para teste e de pistas com diferentes relevos. Desse modo, caso os testes do projeto não produzam a quantidade deseja pelo parceiro para as análises entre simulações já feitas pela Renault e testes reais (objetos deste projeto), a análise final pode ser inconclusiva, não atendendo às expectativas da Renault| Planejar testes em múltiplas datas, monitorando aquisição de dados em tempo real, validando sensores antes do teste.|
+|5|Problemas de conectividade e transmissão de dados|Interrupções no WI-FI ou falhas na transmissão MQTT podem acarretar perdas de dados durante os testes do projeto, de modo a não gerar o objetivo final esperado pela equipe e pela Renault| Validar previamente a força da rede e o monitoramento em tempo real dos dados, além de garantir a redundância do armazenamento dos dados (salvar localmente) em caso de falhas.|
+|6|Alterações de requisitos pelo parceiro|Mudanças inesperadas no que tange aos requisitos funcionais e não funcionais do projeto por parte da Renault podem gerar ajustes adicionais no protótipo, na coleta e no armazenamento de dados, o que impactaria diretamente no cronograma de trabalho.| Estabelecer requisitos claros desde a primeira sprint com base no Termo de Abertura de Projeto Inteli (TAPI) e validação constante com a Renault durante as sprint reviews, além de priorizar tarefas críticas e realocar recursos e energia para atender a novos critérios que, de fato, sejam relevantes e dentro do escopo do projeto.|
+
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+
+&nbsp; &nbsp; &nbsp; &nbsp;Já descrição detalhada das oportunidades está no quadro x.
+
+<div align = "center">
+    <p>Quadro x - análise dos riscos - oportunidades</p>
+
+| **Número da oportunidade** | **Oportunidade** | **Descrição e análise da oportunidade** |
+|----------|----------|----------|
+|1|Parceria direta com a Renault, uma das maiores montadoras de carros presentes no Brasil|O envolvimento direto e participativo da Renault no projeto assegura maior suporte técnico e validação industrial referente conhecimento de domínio do setor automotivo. Tal aspecto pode possibilitar continuidade ao projeto (com iterações) e fortalecimento institucional entre equipe, Inteli e Renault.|
+|2|Expansão do projeto para outros segmentos de veículos|Com o vigente projeto, há a possibilidade de aprimorá-lo para inserção em outros mercados de veículos, como por exemplo o de motocicletas.
+|3|Tornar-se referência nacional no processo de detecção de ruídos no setor automotivo |Projetos como este são novos no mercado, ou seja, representam um oceano azul nesse sentido.|
+|4|Capacidade de integração com outras tecnologias|Além de IoT, o vigente projeto pode utilizar outras tecnologias emergentes da indústria 4.0, como machine learning para previsão de ruídos|
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
 ### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
 _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita considerando o projeto que os alunos estão criando. Os pontos a seguir precisam ser apresentados. O aluno pode utilizar  o Gerador de Política de Privacidade (https://www.nuvemshop.com.br/ferramentas/gerador-politica-de-privacidade), criado pela Nuvemshop e, de acordo com a empresa, já adaptado a LGPD para ter uma prévia e ajustar de acordo com o seu projeto._
@@ -135,8 +233,30 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
 
-### 3.1.7. Bill of Material (BOM) (sprint 1)
-_BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
+### 3.1.7. Bill of Material (BOM)
+&nbsp; &nbsp; &nbsp; &nbsp;De modo geral, Bill of Materials (BOM) é uma lista com todos os componentes necessários para a criação de um projeto. Com base nisso, realizou-se o quadro subsequente para mostrar os elementos utilizados neste projeto.
+
+<div align = "center">
+<p>Quadro x - bill of materials</p>
+
+| **Nome** | **Quantidade** | **Descrição** | **Preço** |
+|----------|----------|----------|----------|
+|ESP32|1|Microcontrolador com conexões WI-FI e Bluetooth, adequado para a transmissão de dados dos sensores usados neste projeto|R$ 48,40, segundo [Robocore](https://www.robocore.net/wifi/esp32-wifi-bluetooth?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEVAKjjMlH95I-St1_aG8UkLbG2Q3EhJMWZm3OB4HGBZotll6OyHJphoCiYYQAvD_BwE)
+|Protoboard|1|Placa de plástico com 400 pinos para montagem de circuitos eletrônicos|R$ 6,90, segundo [Robocore](https://www.robocore.net/protoboard/protoboard-400-pontos?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNES8IG_zpmREk8lRqiHIQSXfB5JkyUrRlvDtjWcUzDKhyjAvUbGT0ERoCvfkQAvD_BwE)
+|Sensor piezoelétrico|1|Sensor que converte sinais de vibração em sinais elétricos|R$ 19,00, segundo [Mercado Livre](https://www.mercadolivre.com.br/sensor-piezoeletrico-disco-20mm-sensores-e-robotica-kit-3-un/up/MLBU3366122791?pdp_filters=item_id:MLB4167048581&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=494502565&matt_product_id=MLB4167048581&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEbaY76R0p7HMbTh78vNiZx2XqA6NTsA9ubWssHVQCmsgTkYU5Mft6RoCIbwQAvD_BwE)
+|Acelerômetro|1|Sensor para detectar a variação de velocidade de um objeto|R$ 23,99, segundo [Casa da Robótica](https://www.casadarobotica.com/sensores-modulos/sensores/movimento-proximidade/modulo-acelerometro-3-eixos-gy-291-adxl345-sensor-aceleracao-da-gravidade?parceiro=3259&srsltid=AfmBOoqpEDZ7S3WS877XadaflC9RMHj5TNRy3bHUsHxDD0vuMxjxnoP7XOU)
+|Jumper|40 (foi pesquisado um conjunto com jumpers macho-macho, macho-fêmea e fêmea-fêmea)|Componente para expandir ou fechar circuitos elétricos|R$ R$ 32,75, segundo [Mercado Livre](https://www.mercadolivre.com.br/kit-cabo-jumper-120pcs-20cm-m-x-m--f-x-f--macho-x-femea/up/MLBU731327902?pdp_filters=item_id:MLB1406918293&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=139590642&matt_product_id=MLB1406918293&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESIN7f_6flW8RrfGZcvrsiAmQaA_g5xkXD4C8_APO1SJjTuGH8S8eRoCfJ8QAvD_BwE)
+|LCD|1|Componente para mostrar dados de maneira visual|R$ 14,90, segundo [Robocore](https://www.robocore.net/display/lcd-16x2-5v-branco-no-azul?gad_source=4&gad_campaignid=16517456855&gbraid=0AAAAADzrkI5K04kz7ZVlmoaT3J35gU4Lz&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESUdsRjisiaY_IXTl3u4QMM8ITNBxpgNkOw7yRtVY_5plaae6Q1rJxoCEHsQAvD_BwE)
+|Resistores 1 KΩ|10|Componentes para controlar a corrente elétrica|R$ 0,71, segundo [Robocore](https://www.robocore.net/resistor-potenciometro/resistor-1k-pacote-com-10-unidades?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEUHMMRxw8DvnBh-eqJvRcWFalXqTWTvri0_E_Y-gkpbO9AyeCUR5XBoCQJoQAvD_BwE )
+|Capacitor de 10uF e 25V|1|Componente de carga e descarga para atenuar os ruídos nos sensores piezoelétricos|R$ 0,15, segundo [Baú da Eletrônica](https://www.baudaeletronica.com.br/produto/capacitor-eletrolitico-10uf-25v-105c.html?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&gad_source=1&gad_campaignid=20292490697&gbraid=0AAAAADonfB1oW_gyCiLelP0wva7AZsAq_&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEjtpklCOhrYRaeZVC87QUE8s9LfLxbvZBMxgPFd2W_cJYdmmupPVRRoCMkIQAvD_BwE)
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, tais materiais serão os norteadores para a execução do protótipo deste projeto. 
+
+<br>
 
 
 
@@ -325,9 +445,17 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
 ## <a name="c5"></a>5. Referências
+NAPOLEÃO, Bianca Minetto. Matriz de Riscos (Matriz de Probabilidade e Impacto). [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
-Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
+RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil.** [S. l.], 15 abr. 2025. Disponível em: https://www.imprensa.renault.com.br/release/item/renault-kardian-atinge-50-mil-unidades-produzidas-no-brasil?utm_source=carro.blog.br. Acesso em: 21 out. 2025.
+
+RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
+
+REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
+
+
+CNN Brasil. 57% dos motoristas terão um carro elétrico nos próximos 10 anos. São Paulo: CNN Brasil, 2024. <br>
+Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/
+ <br>
+Acesso em: 23 out. 2025.
+
