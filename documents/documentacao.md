@@ -596,13 +596,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento:<br>
-
-<p align="center"> Vídeo demonstrativo 1</p>
-<video controls preload="metadata" width="640" poster="../assets/casos-de-teste/sistema-pausado.png">
-  <source src="../assets/video-demonstracao.mp4" type="video/mp4">
-</video>
-<p align="center">Fonte: material produzido pelos autores (2025).</p>
+Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. <br>
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
 
