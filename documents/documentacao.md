@@ -31,7 +31,6 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Desse modo, no presente projeto, o desafio proposto vem do interesse da empresa em oferecer aos seus clientes carros com menos ruídos, melhorando a experiência e a percepção de ruídos aos usuários. A demanda neste segmento vem sendo crescente após a vinda dos carros elétricos, desta forma, buscando antecipar-se dentro do mercado, a empresa busca aprimorar as métricas no momento do desenvolvimento de seus veículos, oferecendo mais qualidade ao seu cliente final. 
 
-
 ## 1.1 Objetivos
 
 #### 1.1.1 Objetivos Gerais
@@ -48,8 +47,8 @@
 
 - **Otimizar o tempo de teste de ruídos no momento da produção:** diminuição dos custos de produção e manutenção de seus veículos em comparação a simulações já realizadas pela empresa, de modo que aproxime os testes virtuais se aproximem dos reais. 
 
-
 ## 1.2 Proposta da solução
+
 &nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão armazenados em um banco de dados e apresentados em uma plataforma as a service para a equipe de engenharia da Renault. 
 
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o sistema será composto por três partes principais:
@@ -60,8 +59,6 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Nesse sentido, a ferramenta supracitada gerará sinais de relação entre força, aceleração e ruídos entre os veículos da Renault e diversos tipos de pista (asfaltada, rural etc). A partir de tais dados, poder-se-á comparar a simulação (já realizada e praticada pela Renault) com os resultados desta solução, averiguando o quanto os modelos virtuais usados pela marca reproduzem com precisão o comportamento físico que será observado nos testes deste projeto. Portanto, a proposta mencionada preconiza aproximar simulação dos dados da realidade, como explicitado pelo parceiro durante o kick-off.
 
-
-
 ## 1.3 Justificativa
 
 &nbsp; &nbsp; &nbsp; &nbsp;De modo geral, a solução proposta e explicitada na seção 1.2 assegura à Renault uma averiguação precisa no que se refere a causadores de ruído no contexto de seus testes de Squeak and Rattle, com base em dados dinâmicos já mencionados previamente. Tal ponto acarreta a possibilidade de identificar padrões específicos de vibração e força que geram os ruídos indesejados, permitindo que a equipe de engenharia da Renault compreenda as condições exatas em que Squeak e Rattle ocorrem.
@@ -69,17 +66,11 @@
 &nbsp; &nbsp; &nbsp; &nbsp;Ademais, tal análise auxilia significativamente na comparação entre simulações e realidade, enfatizando divergências e possibilitando ajustes nos modelos virtuais utilizados nos projetos da empresa automotiva mencionada. Com isso, a solução proposta atenua os riscos de falhas no que diz respeito a ruídos nos veículos da Renault antes da produção em larga escala, o que gera menores custos de manutenção à companhia.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Por fim, menciona-se que os principais diferenciais desta solução são a capacidade de reduzir consideravelmente os ruídos nos veículos antes mesmo destes serem comercializados em larga escala por meio de sua identificação precoce; melhoria da experiência do usuário final, uma vez que a detecção prévia e atenuação antecipada de ruídos indesejáveis gera conforto e confiabilidade aos clientes Renault; e a otimização do ciclo de desenvolvimento na engenharia da empresa, a qual terá informações objetivas que, de fato, orientarão ajustes de componentes e de testes, montagem e materiais ainda na fase de protótipo dos veículos.
-
-
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
 _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
-
-## 3.1. Domínio de Fundamentos de Negócio
-
-_Link para os templates de negócios: https://drive.google.com/drive/folders/1lTqisJ_gxxtc5J5aXM8ula2kQ4MsII_M?usp=sharing_
 
 ### 3.1.1. Contexto da Indústria
 
@@ -166,32 +157,30 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 - Pressão por alternativas ambientalmente amigáveis -> A pressão por veículos ambientalmente amigáveis tem aumentado cada vez mais. Isso pode gerar custos adicionais à empresa de adaptação. Porém, ao mesmo tempo, se a Renault optar por ir contra esse fluxo, pode acabar perdendo parte de sua competitividade no mercado.
 - Tendência de aumento de preço no mercado de commodities -> A tendência de alta nos preços das matérias-primas como aço, alumínio e lítio ataca diretamente o custo na cadeia produtiva dos veículos, afetando o custo de produção e consequentemente as margens de lucro e competitividade dos preços.
 
+
+
+
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
-
 &nbsp;&nbsp;&nbsp;&nbsp; Recentemente, carros elétricos vêm se tornando cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional tiveram problemas atrelados ao barulho que seus veículos faziam, já que o ruído se tornou um fator de desconforto perceptível ao consumidor. 
 
 &nbsp;&nbsp;&nbsp;&nbsp; O problema a ser resolvido para a Renault se relaciona ao conceito de Squeak and Rattle, que seria a forma que objetos se chocam ou se atritam, gerando ruído, ruído esse presente na forma como os materiais se comportam em conjunto quando o carro se movimenta em diferentes pistas, impactando diretamente a experiência do usuário final e a percepção de qualidade do produto.
 
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
-
 &nbsp;&nbsp;&nbsp;&nbsp; A solução proposta seria o desenvolvimento de um dispositivo IoT,  capaz de auxiliar os engenheiros de simulação e pilotos de teste, nos testes de Squeak and Rattle. O objetivo dessa solução é estar no carro durante os testes, e conseguir captar vibrações durante a realização do mesmo,com auxílio de diversos sensores, para a detecção de possíveis ruídos que possam contribuir negativamente para a experiência do usuário.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Esses objetos visam garantir melhorias no produto final entregue ao cliente, e a valorização do insumo conquistado, permitindo os carros da Renault mesmo com motor híbrido ou convencional, se assimilarem a carros que não emitem ou emitem pouco barulho.
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
-
 &nbsp;&nbsp;&nbsp;&nbsp; A proposta da solução deve ser utilizada de algumas formas distintas para atingir o resultado esperado. Durante os testes de Squeak and Rattle pelos pilotos de teste, deve se utilizar a solução física o hardware para a coleta de informações relevantes para o banco de dados, permitindo ao engenheiro de simulação ter acesso a essas informações a partir de uma referência gráfica, para a implementação de melhorias nos testes e feedbacks referentes a possíveis barulhos identificados facilitando a melhora do produto final.
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
-
 &nbsp;&nbsp;&nbsp;&nbsp; Como já elucidado nos textos acima, esse problema tem como cerne a grande popularização dos carros elétricos no Brasil,por isso, carros que fazem muito barulho, principalmente os incômodos, têm sido deixados de lado como escolha de compra da população.Portanto, os benefícios finais estão diretamente relacionados a duas personas principais: a Renault e o cliente final. 
 
 &nbsp;&nbsp;&nbsp;&nbsp; A Renault é beneficiada ao oferecer um produto cujo desempenho sonoro causa pouco ou nenhum incômodo ao consumidor, agregando valor à marca e aprimorando a experiência de uso. Além disso, há redução de custos com eventuais defeitos crônicos de montagem, que poderiam gerar recolhimentos e retrabalhos, bem como economia nos testes finais de homologação, realizados por órgãos reguladores e que demandam investimentos significativos por parte da empresa.Já o cliente final usufrui de um produto que atende plenamente às suas expectativas, oferecendo maior conforto, qualidade e satisfação.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
-
 &nbsp;&nbsp;&nbsp;&nbsp; O critério de sucesso da solução será a identificação precisa de ruídos no interior e exterior do veículo, proporcionando à Renault a possibilidade de intervenção e aprimoramento do produto final. Ou seja, o dispositivo deve captar com sucesso as vibrações presentes nos testes de Squeak and Rattle, que se caracterizam como ruídos-problema, auxiliando no mapeamento desses empecilhos ou possíveis falhas que possam gerar desconforto ao usuário final, além de retrabalhos e custos adicionais para a Renault.
 
 &nbsp;&nbsp;&nbsp;&nbsp; As métricas utilizadas para avaliação serão baseadas em parâmetros físicos coletados durante os testes, conforme descrito no TAPI, como aceleração (A × t) e força (F × t). Esses dados permitirão quantificar a intensidade e a frequência das vibrações, tornando possível identificar de forma mais precisa a origem dos ruídos. A partir dessas medições, será possível avaliar a eficiência na identificação dos ruídos, a redução de custos de retrabalho, a otimização do tempo de produção e o mapeamento detalhado dos pontos críticos. Assim, o projeto possibilita o uso mais eficiente dos recursos e contribui para o aprimoramento contínuo dos processos da Renault.
@@ -236,6 +225,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 </div>
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
+
 &nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura x.
 
 <div align = "center">
@@ -383,6 +373,9 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 <br>
 
+
+
+
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
 ### 3.2.1. Personas (sprint 1)	
@@ -520,14 +513,55 @@ _Nesta seção, detalhe os resultados obtidos com a implementação, de acordo c
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
 
-_Preencha aqui o link para o protótipo inicial no Wokwi_
+&nbsp;&nbsp;&nbsp;&nbsp;De acordo com a documentação oficial do Wokwi, ele é um simulador de eletronica online onde se pode simular curcuitos com Arduino, ESP32 e muitas mais placas. Essa ferramenta auxilia na criação de circuitos hardware, já que é possivel se visualizar o funcionamento antes da montagem física do projeto. 
+&nbsp;&nbsp;&nbsp;&nbsp;Em nosso projeto utilizamos essa ferramenta para fazer um protótipo inicial do projeto. Foi utilizado um sensor mpu6050 6-Axis Accel & Gyro Sensor que mede a aceleração do sistema em 3 eixos: x, y e z, um potenciometro para simular o fucionamento de um piezoelétric (o Wokwi não possui como componente um piezoelétrico), leds que indicam a intensidade das medidadas desses sensores e um botão de pause.
+link do protótipo: https://wokwi.com/projects/445701023299408897
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para garantir o pleno funcionamento do projeto foram desenvolvidos casos de teste que simulam situações que poderiam acontecer, com o objetivo de detectar erros e corrigi-los.
 
 _Abaixo você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema no simulador. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do simulador e descreva os testes realizados para ilustrar o funcionamento do protótipo simulado. A tabela a seguir serve como exemplo._
 
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
-|----------|----------|----------|----------|----------|----------|----------|
-|01|ex. medidor de umidade relativa do ar|ex. “sensor de umidade XPTO”| < 100 | ex. led amarelo | piscante em intervalo de 1s | quando a umidade está baixa, o led amarelo pisca
+|---|---|---|---|---|---|---|
+01 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando o valor da aceleração está baixo o led verde acende
+02 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0.75 <= módulo da leitura | Led amarelo | Aceso constantemente | Quando o valor da aceleração está morado o led amarelo acende
+03 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | <= 1.25 módulo da leitura  | Led vermelho | Aceso constantemente | Quando o valor da aceleração está alto o led vermelho acende
+04 | Medição da vibração | Sensor de vibração (piezoelétrico) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando a medida da vibração é baixa o led verde acende
+05 | Medição da vibração | Sensor de vibração (piezoelétrico) | 4 <= módulo da leitura | Led amarelo | Aceso constantemente | Quando a medida da vibração é baixa o led amarelo acende
+06 | Medição da vibração | Sensor de vibração (piezoelétrico) | 8 < módulo da leitura | Led vermelho | Aceso constantemente | Quando a medida da vibração é baixa o led vermelho acende
+07 | Botão de pause | Button | Botão pressionado 1 vez (com o sistema funcionando) | Leds acesos | Para o funcionamento dos Leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava pausado todos os leds ligados desligam.
+08 | Botão de pause | Button | Botão pressionado uma segunda vez (com o sistema pausado) | Todos os Leds | Mantém o funcionamento dos leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava em funcionamento normal (não pausado), os leds que estão previstos para estarem ligados de acordo com o código.
+
+- Teste 1: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.<br>
+<p align="center"> Figura X</p>
+<img src="../assets/casos-de-teste/led_verde_acel.png">
+- Teste 2: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 0.75 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 0.75.<br>
+<p align="center"> Figura X</p>
+<img src="../assets/casos-de-teste/led_amarelo_acel.png">
+- Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.<br>
+<p align="center"> Figura X</p>
+<img src="../assets/casos-de-teste/led_vermelho_acel.png">
+- Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.<br>
+<p align="center"> Figura X</p>
+<img src="../assets/casos-de-teste/led_verde_piez.png">
+- Teste 5: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 4 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 4.<br>
+<p align="center"> Figura X</p>
+<img src="../assets/casos-de-teste/led_amarelo_piez.png">
+- Teste 6: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 8 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 8.<br>
+<p align="center"> Figura X</p>
+<img src="../assets/casos-de-teste/led_vermelho_piez.png">
+- Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.<br>
+<p align="center"> Figura X</p>
+<img src="../assets/casos-de-teste/sistema_pausado.png">
+- Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.<br>
+<p align="center"> Figura X</p>
+<img src="../assets/casos-de-teste/led_vermelho_acel.png">
+
+Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento:<br>
+<video controls preload="metadata" width="640" poster="../assets/casos-de-teste/sistema-pausado.png">
+  <source src="../assets/video-demonstracao.mp4" type="video/mp4">
+</video>
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
 
@@ -580,3 +614,4 @@ Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-car
 PORTER, Michael E. Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência. 7. ed. Rio de Janeiro: Elsevier, 2004.
  <br>
 Acesso em: 23 out. 2025.
+
