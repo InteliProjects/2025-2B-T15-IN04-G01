@@ -538,6 +538,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 06 | Medição da vibração | Sensor de vibração (piezoelétrico) | 8 < módulo da leitura | Led vermelho | Aceso constantemente | Quando a medida da vibração é baixa o led vermelho acende |
 07 | Botão de pause | Button | Botão pressionado 1 vez (com o sistema funcionando) | Leds acesos | Para o funcionamento dos Leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava pausado todos os leds ligados desligam.|
 08 | Botão de pause | Button | Botão pressionado uma segunda vez (com o sistema pausado) | Todos os Leds | Mantém o funcionamento dos leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava em funcionamento normal (não pausado), os leds que estão previstos para estarem ligados de acordo com o código.|
+
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
