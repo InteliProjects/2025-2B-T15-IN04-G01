@@ -90,7 +90,42 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp;&nbsp;&nbsp;&nbsp;As principais tendências do setor automotivo relacionadas à Renault Brasil incluem o aumento da demanda por mobilidade eficiente, impulsionada pela eletrificação, e a crescente importância da descarbonização na indústria global, além da popularização do modelo "As a Service". Regulamentações governamentais, como o Programa Mover e as normas de emissões Proconve L8, pressionam as montadoras a investir em eficiência energética, reduzir drasticamente as emissões de CO₂ e atender a novos padrões de segurança veicular. Paralelamente, os consumidores buscam veículos cada vez mais conectados, seguros e sustentáveis. Nesse contexto, a eletrificação, tanto híbrida quanto 100% elétrica, destaca-se como a principal tendência tecnológica, impulsionando a transição para uma mobilidade de baixo carbono. A Renault Brasil acompanha esse movimento com sua linha E-Tech, que inclui modelos como Kwid, Megane e Kangoo. Além disso, novos modelos de uso, como a “Mobilidade como Serviço” (MaaS), ganham espaço ao transformar a relação entre posse e uso do veículo. Essa mudança estimula soluções mais flexíveis para o cliente e promove formas mais eficientes de gestão de ativos de mobilidade, como os planos de assinatura “Renault on Demand”, operados pela marca Mobilize.
 
 #### 3.1.1.4 Análise das 5 Forças de Porter
-A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
+
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação. Desse modo, a aplicação dessa análise em relação ao setor do parceiro (Renault) pode ser observada na figura 1, com detalhamento textual logo abaixo dela.
+
+<div align="center">
+
+<p>Figura 1 - Análise das 5 forças de Porter </p>
+
+   <img src="../assets/5forcas.png" width="80%">
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+
+</div>
+
+**Ameaça de novos entrantes:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A ameaça de novos entrantes no setor automobilístico é alta, mesmo diante de barreiras significativas como altos investimentos em capital, tecnologia e regulamentações governamentais. Nos últimos anos, players de tecnologia e de veículos elétricos, como Tesla e BYD, vêm conquistando espaço no mercado global. Esse movimento pressiona montadoras tradicionais como a Renault a inovarem em eletrificação, conectividade e sustentabilidade, sob risco de perder participação de mercado. Além disso, a popularização da integração de tecnologias nos processos de produção (a partir do conceito de indústria 4.0) e de novos modelos de negócio, como aluguel de carros, reduz gradualmente os obstáculos para novos competidores.
+
+**Poder de barganha dos fornecedores:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;O poder de barganha dos fornecedores da Renault é moderado. Embora a empresa trabalhe com uma ampla rede global de fornecedores, determinados componentes, como chips semicondutores e sensores eletrônicos, possuem alta demanda e disponibilidade limitada por conta do baixo número de fornecedores, o que aumenta o poder de negociação desses parceiros. Crises recentes na cadeia de suprimentos, como a escassez de semicondutores, evidenciaram a dependência da Renault de fornecedores estratégicos. Em contrapartida, a escala global da marca e sua capacidade de firmar contratos de longo prazo ajudam a equilibrar essa relação.
+
+**Poder de barganha dos clientes:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;O poder de barganha dos clientes é alto. O consumidor moderno está cada vez mais informado e sensível a preço, desempenho e sustentabilidade. A ampla variedade de marcas e modelos disponíveis no mercado, com semelhanças consideráveis entre si, aumenta a capacidade de comparação e escolha dos clientes usando o preço como fator principal para a decisão. Assim, a Renault precisa manter preços competitivos, investir em experiência de marca e oferecer inovações tecnológicas, como conectividade embarcada e eficiência energética, para manter sua base de clientes e evitar migrações para concorrentes diretos.
+
+**Ameaça de produtos substitutos:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A ameaça de produtos substitutos é alta e crescente. O avanço de aplicativos de carona, serviços de car sharing, aluguel de curto prazo e transporte por assinatura reduz a necessidade de possuir um veículo próprio, principalmente entre consumidores urbanos e jovens adultos. Essa tendência força a Renault a repensar seu papel no ecossistema de mobilidade, buscando novas frentes de negócio, como desenvolvimento de soluções de mobilidade integrada.
+
+**Rivalidade entre concorrentes:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A rivalidade entre concorrentes é alta no setor automobilístico, que é um setor extremamente maduro. Empresas consolidadas como Volkswagen, Stellantis, Toyota, Hyundai, BYD e General Motors competem diretamente com a Renault por mais espaço de mercado, tecnologia e posicionamento em mobilidade elétrica. Essa competição é intensificada por um ritmo acelerado de inovação e pela necessidade de atender exigências ambientais e tecnológicas impostas por governos e consumidores. Para se manter competitiva, a Renault aposta em alianças estratégicas (como a parceria com Nissan e Mitsubishi) e em investimentos em P&D (principalmente eletrificação e tecnologias de simulação e teste), buscando eficiência operacional, diferenciação e liderança em veículos elétricos.
+
+**Considerações finais sobre a análise das 5 forças de Porter do setor em que a Renault está inserida**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A análise das cinco forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
 
 ### 3.1.2. Análise SWOT
 &nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
@@ -132,7 +167,6 @@ A análise de 5 forças deve ser feita considerando também o parceiro, o aluno 
 
 &nbsp;&nbsp;&nbsp;&nbsp; O problema a ser resolvido para a Renault se relaciona ao conceito de Squeak and Rattle, que seria a forma que objetos se chocam ou se atritam, gerando ruído, ruído esse presente na forma como os materiais se comportam em conjunto quando o carro se movimenta em diferentes pistas, impactando diretamente a experiência do usuário final e a percepção de qualidade do produto.
 
-
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
 &nbsp;&nbsp;&nbsp;&nbsp; A solução proposta seria o desenvolvimento de um dispositivo IoT,  capaz de auxiliar os engenheiros de simulação e pilotos de teste, nos testes de Squeak and Rattle. O objetivo dessa solução é estar no carro durante os testes, e conseguir captar vibrações durante a realização do mesmo,com auxílio de diversos sensores, para a detecção de possíveis ruídos que possam contribuir negativamente para a experiência do usuário.
 
@@ -140,7 +174,6 @@ A análise de 5 forças deve ser feita considerando também o parceiro, o aluno 
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
 &nbsp;&nbsp;&nbsp;&nbsp; A proposta da solução deve ser utilizada de algumas formas distintas para atingir o resultado esperado. Durante os testes de Squeak and Rattle pelos pilotos de teste, deve se utilizar a solução física o hardware para a coleta de informações relevantes para o banco de dados, permitindo ao engenheiro de simulação ter acesso a essas informações a partir de uma referência gráfica, para a implementação de melhorias nos testes e feedbacks referentes a possíveis barulhos identificados facilitando a melhora do produto final.
-
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
 &nbsp;&nbsp;&nbsp;&nbsp; Como já elucidado nos textos acima, esse problema tem como cerne a grande popularização dos carros elétricos no Brasil,por isso, carros que fazem muito barulho, principalmente os incômodos, têm sido deixados de lado como escolha de compra da população.Portanto, os benefícios finais estão diretamente relacionados a duas personas principais: a Renault e o cliente final. 
@@ -151,10 +184,45 @@ A análise de 5 forças deve ser feita considerando também o parceiro, o aluno 
 &nbsp;&nbsp;&nbsp;&nbsp; O critério de sucesso da solução será a identificação precisa de ruídos no interior e exterior do veículo, proporcionando à Renault a possibilidade de intervenção e aprimoramento do produto final. Ou seja, o dispositivo deve captar com sucesso as vibrações presentes nos testes de Squeak and Rattle, que se caracterizam como ruídos-problema, auxiliando no mapeamento desses empecilhos ou possíveis falhas que possam gerar desconforto ao usuário final, além de retrabalhos e custos adicionais para a Renault.
 
 &nbsp;&nbsp;&nbsp;&nbsp; As métricas utilizadas para avaliação serão baseadas em parâmetros físicos coletados durante os testes, conforme descrito no TAPI, como aceleração (A × t) e força (F × t). Esses dados permitirão quantificar a intensidade e a frequência das vibrações, tornando possível identificar de forma mais precisa a origem dos ruídos. A partir dessas medições, será possível avaliar a eficiência na identificação dos ruídos, a redução de custos de retrabalho, a otimização do tempo de produção e o mapeamento detalhado dos pontos críticos. Assim, o projeto possibilita o uso mais eficiente dos recursos e contribui para o aprimoramento contínuo dos processos da Renault.
-	
-### 3.1.4. Value Proposition Canvas (sprint 1)	
 
-_O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
+### 3.1.4. Value Proposition Canvas
+
+&nbsp;&nbsp;&nbsp;&nbsp;O Canvas de Proposta de Valor é uma ferramenta estratégica crucial que define como o projeto se alinha às necessidades e expectativas dos clientes. O modelo estruturado, desenvolvido por Alexander Osterwalder, aborda os elementos que geram valor (Ganhos e Criadores de Ganho) e os desafios que são resolvidos (Dores e Analgésicos), garantindo que o desenvolvimento da solução seja centrado no cliente (Osterwalder et al., 2019).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Frente ao desafio de identificar e eliminar barulhos (Squeak & Rattle) nos veículos antes do lançamento, processo marcado pela ineficiência e alto custo dos testes físicos, a solução proposta foca na implementação de um sistema IoT embarcado capaz de coletar dados dinâmicos reais (como aceleração e força) diretamente do veículo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa abordagem visa aumentar a confiabilidade e a precisão das simulações virtuais, substituindo parte dos testes físicos. O objetivo é reduzir custos e tempo de desenvolvimento, melhorar a percepção de qualidade da marca e posicionar a empresa (Renault) como pioneira na aplicação de IoT para detecção de ruídos em veículos e, consequentemente, validação de tais produtos.
+
+#### Estrutura da Proposta de Valor
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado no quadro x:
+
+<div align = "center">
+    <p>Quadro x - Proposta de Valor e Perfil do Cliente</p>
+</div>
+
+| Proposta de Valor (Solução) | Perfil do Cliente (Necessidade) |
+| :--- | :--- |
+| **1. Criadores de Ganho** | **1. Ganhos (Benefícios Desejados)** |
+| - Aumenta a velocidade de lançamento de novos modelos sem comprometer a qualidade.<br>- Gera aprendizado contínuo com base em dados reais.<br>- Posiciona a Renault como pioneira na aplicação de IoT. | - Veículos mais silenciosos e refinados.<br>- Aumento da precisão e confiabilidade das simulações virtuais.<br>- Redução de custos e tempo ao substituir testes físicos por virtuais. |
+| **2. Produtos e Serviços** | **2. Tarefas do Cliente (Jobs)** |
+| - Sistema IoT embarcado capaz de coletar dados dinâmicos (aceleração e força). | - Identificar e eliminar barulhos S&R (Squeak & Rattle) nos veículos antes do lançamento.<br>- Integrar dados reais às simulações virtuais ("e-line").<br>- Substituir parte dos testes físicos por simulações digitais. |
+| **3. Analgésicos (Aliviadores de Dor)** | **3. Dores (Pontos de Frustração)** |
+| - Redução de custos e tempo de desenvolvimento ao substituir testes físicos.<br>- Aumento da confiabilidade e previsibilidade de testes virtuais.<br>- Melhoria na percepção de qualidade ao realizar testes mais precisos e eficazes. | - Ineficiência e alto custo dos testes físicos.<br>- Falta de dados reais para realizar simulações virtuais.<br>- Prejuízos à marca devido a ruídos não identificados. |
+
+<div align = "center">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+
+#### 3.1.4.3. Conclusão
+
+&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa.
+
+<div align = "center">
+    <p>Figura x - Canvas Proposta de Valor</p>
+    <img src = "../assets/canvas-proposta-de-valor-v2.png" width="800">
+    <p>Fonte: material produzido pelos autores (2025).</p>
+</div>
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
@@ -202,35 +270,82 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
-### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
-_A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita considerando o projeto que os alunos estão criando. Os pontos a seguir precisam ser apresentados. O aluno pode utilizar  o Gerador de Política de Privacidade (https://www.nuvemshop.com.br/ferramentas/gerador-politica-de-privacidade), criado pela Nuvemshop e, de acordo com a empresa, já adaptado a LGPD para ter uma prévia e ajustar de acordo com o seu projeto._
+### 3.1.6. Política de Privacidade de acordo com a LGPD 	
+
+&nbsp; &nbsp; &nbsp; &nbsp;A elaboração de uma política de privacidade fundamenta-se na necessidade de assegurar a proteção de dados pessoais de usuários, especialmente diante dos riscos associados ao uso indevido ou inadequado das informações obtidas por meios digitais, uma vez que o meio tecnológico se faz dinâmico e apresenta frequentes transformações no ambiente digital, torna-se indeclinável a adoção de diretrizes que asseverem a segurança e a transparência no tratamento de dados. No contexto brasileiro, a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), sancionada em agosto de 2018 estabelece princípios, obrigações e direitos relacionados ao tratamento de dados pessoais, disciplinando assim sua coleta, armazenamento e compartilhamento, sobretudo em cenários quais o titular das informações não possui plena ciência sobre o uso dos seus dados.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Para os dispositivos de IoT (Internet of Things) a política de privacidade se faz necessária por conta de muitas vezes os dispositivos se utilizarem de dados como localização geográfica, acesso a câmera e dados biométricos, que são dados sensíveis e que demandam cuidado de tratamento e armazenamento adequado. Apesar do presente projeto não aparentar uma necessidade intrínseca do desenvolvimento de uma política de privacidade, dado que não estamos lidando com dados sensíveis ainda estamos lidando com um tema muito recente e um projeto até então restrito a empresa parceira —— Renault.
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
 
+&nbsp; &nbsp; &nbsp; &nbsp;Esta política de privacidade informa como o projeto Barbegazi, desenvolvido pelo grupo OS++, trata os dados coletados durante o uso da solução IoT está em conformidade com a Lei nº 13.709/2018 – LGPD. Desta forma, entende-se que a empresa Renault do Brasil LTDA, pessoa jurídica de direito privado, com filial brasileira em São José dos Pinhais - Paraná, de CNPJ 00.913.443/0001-73, se faz ciente dos dados a serem coletados pelo grupo OS++ por meio deste documento, bem como o desenvolvimento da solução IoT que sana o problema apresentado pela mesma. Os dados levantados serão utilizados unicamente para o desenvolvimento do Minimum Viable Product (MVP) da solução, sendo proibido o compartilhamento dos mesmos de maneira pública sem o consentimento da empresa parceira.
+
 #### 3.1.6.2 Informações sobre o tratamento de dados
+
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados a partir dos componentes informados na [seção 3.1.6.4](#c7) e transmitidos para a plataforma de armazenamento em nuvem via protocolo MQTT. 
 
 #### 3.1.6.3 Quais são os dados coletados
 
-#### 3.1.6.4 Onde os dados são coletados 
+&nbsp; &nbsp; &nbsp; &nbsp;Dentre os dados a serem coletados automaticamente se encontram:
+
+- Aceleração do veículo.
+- Força da fricção mecânica identificada.
+- Ruído mecânico.
+- Tempo de execução do teste.
+- Data de execução do teste.
+- Conexão com rede Wi-Fi.
+
+#### <a name="c7"></a>3.1.6.4 Onde os dados são coletados
+
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes: 
+
+- Acelerômetro: dados de aceleração.
+- Sensor Piezoelétrico: capta dados de energia mecânica (como força e vibração) e a converte em energia elétrica.
+- ESP32: conexão Wi-Fi. 
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
 
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão utilizados unicamente para a análise do desempenho das peças do veículo escolhido para teste, não tendo assim outra finalidade a não ser esta.
+
 #### 3.1.6.6 Onde os dados ficam armazenados 
+
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados em uma plataforma de armazenamento em nuvem.
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
 
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados de outubro à dezembro de 2025, enquanto a solução ainda estiver em desenvolvimento. 
+
 #### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
+
+&nbsp; &nbsp; &nbsp; &nbsp;Atualmente o uso de cookies e/ou tecnologias semelhantes não se aplica ao desenvolvimento do projeto atual.
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
 
+&nbsp; &nbsp; &nbsp;Os dados coletados por meio da solução Barbegazi serão compartilhados apenas com o escritório de projetos da rede Inteli e os stakeholders do projeto. 
+
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+
+&nbsp; &nbsp; &nbsp;Para a realização das medidas de segurança do projeto Barbegazi, adotamos as técnicas organizacionais necessárias ao caso atual. Dentre essas medidas está o método de transmissão de dados (Protocolo MQTT), além de estarem armazenados em uma plataforma em nuvem. Garantindo assim a segurança dos dados coletados por meio da solução desenvolvida.  
 
 #### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
 
+&nbsp; &nbsp; &nbsp;O grupo OS++ se orgulha em seguir as normas definidas pela Lei Geral de Proteção de Dados consolidada em agosto de 2018. Deixando-se disponível para quaisquer dúvidas ou demais requerimentos em quentão do uso de dados durante a utilização da solução Barbegazi. 
+
 #### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
 
+&nbsp; &nbsp; &nbsp;Em caso de uso indevído dos dados, titular pode requerer a qualquer momento: 
+
+- A confirmação de que seus dados pessoais estão sendo tratados pela empresa. 
+- O acesso aos seus dados pessoais, bem como a realização de correções de dados inexatos, incompletos ou desatualizados
+- O bloqueio, anonimação ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade de acordo com o previsto na lei. 
+- A revogação do consentimento. 
+
+&nbsp; &nbsp; &nbsp;Os seus pedidos serão tratados como prioridade, assegurando assim o cumprimento dos seus direitos. Porém, qualquer dos pedidos acima ao serem realizados é necessário ter em mente que se o pedido tiver relação com o previstoo dentro dos requesitos do projeto, a aprovação do mesmo pode demorar mais. 
+
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
+
+&nbsp; &nbsp; &nbsp;Em caso de requerimento a qualquer um dos direitos previstos nesta Política de Privacidade e/ou nas Lei de Proteção de Dados, ou em necessidade de resposta para quaisquer dúvidas relacionadas ao tratamento de seus dados pessoais, favor contatar-nos através do e-mail dpo@barbegazi.com.
 
 
 ### 3.1.7. Bill of Material (BOM)
@@ -265,11 +380,35 @@ _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita
 
 ### 3.2.1. Personas (sprint 1)	
 
-_Coloque aqui suas Personas:_
-- _Representação fictícia do público-alvo._
-- _Baseada em dados reais e pesquisas._
-- _Humaniza o público, facilitando decisões centradas no usuário._
-- _Trabalhar na criação de pelo menos uma Persona_
+A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica.
+
+<div align="center">
+
+<sub>Figura x: Persona Marcos Marcondes</sub>
+
+<img src="../assets/Persona1.png" alt="Persona 01 - Marcos Marcondes" border="0">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa um perfil analítico, detalhista e com alto nível de letramento digital, cuja principal responsabilidade é realizar simulações de testes de Squeak and Rattle para prever ruídos e vibrações em novos projetos de veículos. Seu trabalho é essencial para antecipar problemas nos testes, antecipando a identificação de possíveis ruídos problemáticos. Marcos depende fortemente da qualidade e consistência dos dados obtidos em testes anteriores para alimentar seus modelos de simulação, o que faz dele um usuário estratégico para o novo sensor piezoelétrico.
+
+Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura x.
+
+<div align="center">
+
+<sub>Figura x: Persona Letícia Florian</sub>
+
+<img src="../assets/Persona2.png" alt="Persona 02 - Letícia Florian" border="0">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+Letícia Florian, 38 anos, é piloto de testes na Renault e atua na linha de frente dos ensaios de qualidade e durabilidade. Sua função consiste em conduzir os veículos durante os testes de squeak and rattle, identificando ruídos e vibrações que possam comprometer o conforto e a percepção de qualidade dos clientes. Letícia é uma profissional experiente, com bom letramento digital, meticulosa e comprometida em realizar testes eficientes, evitando repetições desnecessárias e reduzindo o tempo de desenvolvimento de novos modelos.
+
+Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura x.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
@@ -289,16 +428,29 @@ _Coloque aqui seu Storyboard:_
 
 _Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
 
-### 3.3.1. Requisitos Funcionais (sprint 1)	
+### 3.3.1. Requisitos Funcionais	
 
-_Descreva quais são os requisitos funcionais e sua relação com as demandas e problemas de negócios (visão de funcionalidades). Evolua estes requisitos conforme o desenvolvimento do projeto._
+&nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas. 
 
-_Atente-se as regras de negócios. Caso necessário, as aponte nos cenários dos requisitos funcionais._
+<div align = "center">
+<p>Quadro x - Requisitos Funcionais</p>
 
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
-|RF01|Ex. O dispositivo deve permitir acionamento por botão liga e desliga|Ex. A solução deve funcionar apenas durante seu uso por operadores|
-|RF02|Preencha aqui seus requisitos|Preencha aqui as regras de negócio relacionadas|
+|RF01|O dispositivo da solução deve captar ruídos mecânicos por meio do sensor piezoelétrico.|Captação de ruídos mecânicos|
+|RF02|O dispositivo da solução deve ser capaz de captar a aceleração do veículo por meio do acelerômetro.|Captação da aceleração do carro|
+|RF03|O dispositivo da solução deve ser capaz de identificar a força do atrito entre as peças mecânicas do veículo.|Monitoramento do desempenho mecânico das peças|
+|RF04|O dispositivo da solução deve funcionar em diferentes tipos de pista.|Monitoramento de peças |
+|RF05|O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT para uma plataforma de serviço de nuvem. |Envio de dados coletados |
+|RF06|Os dados coletados pela solução devem ser armazenados em nuvem para futuro processamento e assim futuramente possam ser utilizados para outros modelos de carro.|Armazenamento de dados |
+|RF07|O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.|Disponibilização de relatório|
+|RF08|O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.|Captação de ruído mecânico|
+|RF09|A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.|Visualização do relatório|
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que o entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
@@ -451,11 +603,15 @@ RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil
 
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
 
-REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
+OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. Value Proposition Design: como criar produtos e serviços que os clientes desejam. Rio de Janeiro: Alta Books, 2019. Tradução de Luís Fernando Tannous.
 
+COOPER, Alan. The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity. 2. ed. Indianapolis: Sams Publishing, 2004.
+REUTERS. Vendas de carros na Europa sobem 0,9% em 2024. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
 
 CNN Brasil. 57% dos motoristas terão um carro elétrico nos próximos 10 anos. São Paulo: CNN Brasil, 2024. <br>
 Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/
+
+PORTER, Michael E. Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência. 7. ed. Rio de Janeiro: Elsevier, 2004.
  <br>
 Acesso em: 23 out. 2025.
 
