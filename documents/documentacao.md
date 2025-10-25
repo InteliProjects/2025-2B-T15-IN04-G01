@@ -39,13 +39,13 @@
 
 ## 1.1 Objetivos
 
-#### 1.1.1 Objetivos Gerais
+#### 1.1.1 Objetivos gerais
 
 &nbsp; &nbsp; &nbsp; &nbsp;A Renault Brasil possui como objetivo geral entregar qualidade e inovação mantendo o pioneirismo em conceitos, inovações em tecnologias e soluções para melhorar a dirigibilidade para seus clientes, investindo também em novas modalidades de vendas, créditos e garantias ampliadas beneficiando diretamente seus compradores. Além disso, a marca busca manter um compromisso com a sustentabilidade, reduzindo emissões no ciclo de vida dos veículos, preservando a flora local ao redor de suas fábricas e trabalhando na expansão da produção de carros elétricos. 
 
 &nbsp; &nbsp; &nbsp; &nbsp;Com o projeto, a empresa possui como principal objetivo geral melhorar os custos de produção no momento de realizar os testes para identificação de ruídos, buscando aprimorar a experiência de seus clientes e entregando carros com menos barulhos, mantendo seus índices de qualidade, reputação e fidelização de seu público. 
 
-#### 1.1.2 Objetivos Específicos com o projeto.
+#### 1.1.2 Objetivos específicos
 
 - **Diminuição dos ruídos presentes em seus veículos:**  a empresa busca uma solução capaz de auxiliar de forma efetiva no momento de identificação desses ruídos durante a produção, permitindo entregar produtos com menos barulhos conforme a demanda atual do mercado. 
 - **Agregar valor ao produto final e para o cliente:** visando manter a fidelidade de seus atuais clientes, identificar os ruídos no momento de produção permite entregar um produto final de maior qualidade de acordo com o esperado pelos clientes e o mercado do qual a empresa se encontra. 
@@ -142,10 +142,10 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 &nbsp; &nbsp; &nbsp; &nbsp;A análise das cinco forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
 
 ### 3.1.2. Análise SWOT
-&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura x.
+&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura 2.
 
 <div align = "center">
-    <p>Figura x - Análise SWOT</p>
+    <p>Figura 2 - Análise SWOT</p>
     <img src = "../assets/SWOT.png">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -211,10 +211,10 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 #### Estrutura da proposta de valor
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado no quadro x:
+&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar a visualização e o alinhamento, os elementos do Canvas de Proposta de Valor (a solução) e do Perfil do Cliente (a necessidade) são apresentados lado a lado no quadro 1:
 
 <div align = "center">
-    <p>Quadro x - Proposta de Valor e Perfil do Cliente</p>
+    <p>Quadro 1 - Proposta de Valor e Perfil do Cliente</p>
 </div>
 
 | Proposta de Valor (Solução) | Perfil do Cliente (Necessidade) |
@@ -232,28 +232,28 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 #### 3.1.4.3. Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa.
+&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa. Por fim, a síntese de todos elementos mencionados nessa seção do Canvas Proposta de Valor está na figura 3.
 
 <div align = "center">
-    <p>Figura x - Canvas Proposta de Valor</p>
+    <p>Figura 3 - Canvas Proposta de Valor</p>
     <img src = "../assets/canvas-proposta-de-valor-v2.png" width="800">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
 ### 3.1.5. Matriz de Riscos
-&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura x.
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura 4.
 
 <div align = "center">
-    <p>Figura x - Matriz de riscos</p>
+    <p>Figura 4 - Matriz de riscos</p>
     <img src = "../assets/matriz-de-riscos.png">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;A descrição detalhada dos riscos, bem como os planos de ação voltados a cada um deles estão explicitados no quadro x.
+&nbsp; &nbsp; &nbsp; &nbsp;A descrição detalhada das ameaças, bem como os planos de ação voltados a cada uma delas estão explicitados no quadro 2.
 
 <div align = "center">
-    <p>Quadro x - análise dos riscos - ameaças</p>
+    <p>Quadro 2 - análise dos riscos - ameaças</p>
 
 | **Número do risco** | **Ameaças** | **Descrição e análise do risco** | **Plano de ação** |
 |----------|----------|----------|----------|
@@ -270,10 +270,10 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 <br>
 
 
-&nbsp; &nbsp; &nbsp; &nbsp;Já descrição detalhada das oportunidades está no quadro x.
+&nbsp; &nbsp; &nbsp; &nbsp;Já descrição detalhada das oportunidades está no quadro 3.
 
 <div align = "center">
-    <p>Quadro x - análise dos riscos - oportunidades</p>
+    <p>Quadro 3 - análise dos riscos - oportunidades</p>
 
 | **Número da oportunidade** | **Oportunidade** | **Descrição e análise da oportunidade** |
 |----------|----------|----------|
@@ -367,7 +367,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 &nbsp; &nbsp; &nbsp; &nbsp;De modo geral, Bill of Materials (BOM) é uma lista com todos os componentes necessários para a criação de um projeto. Com base nisso, realizou-se o quadro subsequente para mostrar os elementos utilizados neste projeto.
 
 <div align = "center">
-<p>Quadro x - bill of materials</p>
+<p>Quadro 4 - bill of materials</p>
 
 | **Nome** | **Quantidade** | **Descrição** | **Preço** |
 |----------|----------|----------|----------|
@@ -396,7 +396,7 @@ A análise e criação de personas é uma etapa fundamental no processo de desen
 
 <div align="center">
 
-<sub>Figura x: Persona Marcos Marcondes</sub>
+<p>Figura 5 - Persona Marcos Marcondes</p>
 
 <img src="../assets/Persona1.png" alt="Persona 01 - Marcos Marcondes" border="0">
 
@@ -410,11 +410,11 @@ Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e p
 
 <div align="center">
 
-<sub>Figura x: Persona Letícia Florian</sub>
+<p>Figura 6 - Persona Letícia Florian</p>
 
 <img src="../assets/Persona2.png" alt="Persona 02 - Letícia Florian" border="0">
 
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025)</p>
 
 </div>
 
@@ -445,7 +445,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 &nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas. 
 
 <div align = "center">
-<p>Quadro x - Requisitos Funcionais</p>
+<p>Quadro 5 - Requisitos Funcionais</p>
 
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
