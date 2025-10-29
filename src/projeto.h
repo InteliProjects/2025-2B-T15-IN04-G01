@@ -2,76 +2,42 @@
 #include <Adafruit_MPU6050.h> 
 #include <Adafruit_Sensor.h> 
 #include <math.h>
+#include <LiquidCrystal_I2C.h>
 
 Adafruit_MPU6050 acelerometro;
+#define SDA_PIN 12
+#define SCL_PIN 14
+
+LiquidCrystal_I2C lcd(0x27, 16, 2);
 
 // classe controlar os leds LEDs 
 class Leds{
   private:
-    int _led_vermelho;
-    int _led_amarelo;
-    int _led_verde;
-    float _ponto_medio;
-    float _ponto_forte;
-    float _medicao;
+    int _led;
   public:
-    Leds(int ledVerm, int ledAmar, int ledVerd, float pontoM, float pontoF, float medida){
-      _led_vermelho = ledVerm;
-      _led_amarelo = ledAmar;
-      _led_verde = ledVerd;
-      _ponto_medio = pontoM;
-      _ponto_forte = pontoF;
-      _medicao = medida;
+    Leds(int luzled){
+      _led = luzled;
       // configura os pinos
-      pinMode(_led_vermelho, OUTPUT);
-      pinMode(_led_amarelo, OUTPUT);
-      pinMode(_led_verde, OUTPUT);
-      digitalWrite(_led_vermelho, LOW);
-      digitalWrite(_led_amarelo,  LOW);
-      digitalWrite(_led_verde,    LOW);
+      pinMode(_led, OUTPUT);
     }
     // função que desabilita os leds
-    void desabilitarLeds(){
-      digitalWrite(_led_vermelho, LOW);
-      digitalWrite(_led_amarelo, LOW);
-      digitalWrite(_led_verde, LOW);
+    void desabilitarLed(){
+      digitalWrite(_led, LOW);
     }
     // função que define a intensidade do LED com base na medida 
-    void indicarIntensidade(float medida){
-      bool fraco = (medida < _ponto_medio);
-      bool medio = (medida < _ponto_forte && medida >= _ponto_medio);
-      bool forte = (medida >= _ponto_forte);
-
-      // acende os leds conforme a intensidade
-      if (medida == 0){
-        digitalWrite(_led_verde, LOW);
-        digitalWrite(_led_amarelo, LOW);
-        digitalWrite(_led_vermelho, LOW);
-      } else if (fraco == true){
-        digitalWrite(_led_verde, HIGH);
-        digitalWrite(_led_amarelo, LOW);
-        digitalWrite(_led_vermelho, LOW);
-      } else if (medio == true){
-        digitalWrite(_led_verde, HIGH);
-        digitalWrite(_led_amarelo, HIGH);
-        digitalWrite(_led_vermelho, LOW);
-      } else if (forte == true){
-        digitalWrite(_led_verde, HIGH);
-        digitalWrite(_led_amarelo, HIGH);
-        digitalWrite(_led_vermelho, HIGH);
-      }
+    void ligaLed(){
+      digitalWrite(_led, HIGH);
     }
 };
 
-// cria os objetos de LED para vibração e aceleração
-Leds led_vibracao(27, 26, 25, 4, 8, 0);
-Leds led_aceleracao(18, 17, 16, 7, 12, 0);
+Leds led(18);
 
 // variáveis de controle do botão de pausa
+bool tipo_escolhido = false;
+int tipo_pista = 0;
 bool sistema_pausado = false;
 unsigned long ultimo_tempo = 0;
 const unsigned long delay_debounce = 300; 
-bool botao_antigo = HIGH; 
 
 void setup() {
   Serial.begin(115200);
@@ -79,9 +45,7 @@ void setup() {
   
   // configura o botão de pausa
   pinMode(13, INPUT_PULLUP);
-
-  // lê o estado inicial do botão
-  botao_antigo = digitalRead(13);
+  pinMode(12, INPUT_PULLUP);
 
   // inicializa o acelerômetro 
   if (!acelerometro.begin(0x68, &Wire)) {
@@ -89,40 +53,71 @@ void setup() {
     while (true) { delay(10); }
   }
   Serial.println("MPU6050 encontrado"); 
-}
 
+  // Inicializa LCD
+  lcd.init();       
+  lcd.backlight();   
+
+  // Loop de seleção do tipo de pista
+  while (!tipo_escolhido) {
+    // Atualiza display LCD
+    lcd.clear();
+    lcd.setCursor(0, 0);
+    lcd.print("Escolha pista:");
+    lcd.setCursor(0, 1);
+    
+    if (tipo_pista == 0) {
+      lcd.print("0-Pista lisa");
+      Serial.println("0 - Pista lisa");
+    } else if (tipo_pista == 1) {
+      lcd.print("1-Paralelepipedo");
+      Serial.println("1 - Pista de paralelepípedos");
+    }
+
+    // Botão alterna tipo de pista
+    if (digitalRead(13) == LOW) {
+      unsigned long tempo_atual = millis();
+      if (tempo_atual - ultimo_tempo > delay_debounce) {
+        tipo_pista = tipo_pista ^ 1; 
+        ultimo_tempo = tempo_atual;
+      }
+    }
+
+    // Botão  confirma seleção
+    if (digitalRead(12) == LOW) {
+      unsigned long tempo_atual = millis();
+      if (tempo_atual - ultimo_tempo > delay_debounce) {
+        lcd.clear();
+        lcd.setCursor(0, 0);
+        lcd.print("Pista confirmada");
+        Serial.println("Tipo de pista confirmado!");
+        ultimo_tempo = tempo_atual;
+        tipo_escolhido = true;
+      }
+    }
+  }
+
+  lcd.clear();
+}
 
 void loop() {
-  // lê o estado atual do botão de pausa
-    bool botao_ativo = digitalRead(13);
+  //acelerometro
+  sensors_event_t a, g, temp;
+  acelerometro.getEvent(&a, &g, &temp);
+  float ac = abs(a.acceleration.x);
 
-    // verifica mudança de estado do botão com debounce
-    if (botao_ativo == LOW && botao_antigo == HIGH && (millis() - ultimo_tempo > delay_debounce)) {
-        sistema_pausado = !sistema_pausado;
-        ultimo_tempo = millis();
+  //potenciometro
+  int valor_potenciometro = analogRead(34);
+  float medida_vibracao = (valor_potenciometro / 4095.0) * 10.0;
 
-        // define o que acontece quando o sistema é pausado
-        if (sistema_pausado) {
-            Serial.println("Sistema pausado");
-            led_aceleracao.desabilitarLeds();
-            led_vibracao.desabilitarLeds();
-        } else {
-            Serial.println("Sistema funcionando novamente");
-        }
-    }
+  //config LCD
+  lcd.setCursor(0, 0);
+  lcd.print("Acel: ");
+  lcd.print(ac, 2);
+  lcd.print(" m/s2");
 
-    botao_antigo = botao_ativo;
-    
-    if (!sistema_pausado) {
-        //acelerometro
-        sensors_event_t a, g, temp;
-        acelerometro.getEvent(&a, &g, &temp);
-        float ac = abs(a.acceleration.x);
-        led_aceleracao.indicarIntensidade(ac);
-
-        //potenciometro
-        int valor_potenciometro = analogRead(34);
-        float medida_vibracao = (valor_potenciometro / 4095.0) * 10.0;
-        led_vibracao.indicarIntensidade(medida_vibracao);;
-    }
+  lcd.setCursor(0, 1);
+  lcd.print("Vibr: ");
+  lcd.print(medida_vibracao, 2);
 }
+
