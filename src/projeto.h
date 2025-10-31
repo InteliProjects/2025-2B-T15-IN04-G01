@@ -43,7 +43,7 @@ void setup() {
   Serial.begin(115200);
   Wire.begin(21, 22);
   
-  // configura o botão de pausa
+  // configura o botão 
   pinMode(13, INPUT_PULLUP);
   pinMode(12, INPUT_PULLUP);
 
@@ -57,21 +57,22 @@ void setup() {
   // Inicializa LCD
   lcd.init();       
   lcd.backlight();   
+  lcd.clear();
+}
 
-  // Loop de seleção do tipo de pista
-  while (!tipo_escolhido) {
+void loop() {
+  while (!tipo_escolhido){
     // Atualiza display LCD
-    lcd.clear();
     lcd.setCursor(0, 0);
     lcd.print("Escolha pista:");
     lcd.setCursor(0, 1);
     
     if (tipo_pista == 0) {
-      lcd.print("0-Pista lisa");
-      Serial.println("0 - Pista lisa");
+      lcd.print("Pista lisa    ");
+      Serial.println("Pista lisa");
     } else if (tipo_pista == 1) {
-      lcd.print("1-Paralelepipedo");
-      Serial.println("1 - Pista de paralelepípedos");
+      lcd.print("Paralelepipedo");
+      Serial.println("Pista de paralelepípedos");
     }
 
     // Botão alterna tipo de pista
@@ -90,17 +91,12 @@ void setup() {
         lcd.clear();
         lcd.setCursor(0, 0);
         lcd.print("Pista confirmada");
-        Serial.println("Tipo de pista confirmado!");
+        Serial.println("Tipo de pista confirmado");
         ultimo_tempo = tempo_atual;
         tipo_escolhido = true;
       }
     }
   }
-
-  lcd.clear();
-}
-
-void loop() {
   //acelerometro
   sensors_event_t a, g, temp;
   acelerometro.getEvent(&a, &g, &temp);
