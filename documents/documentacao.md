@@ -458,9 +458,11 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
 
-### 3.3.2. Requisitos Não Funcionais (sprint 2)	
+### 3.3.2. Requisitos Não Funcionais	
 
-_Descreva quais são os requisitos não funcionais e sua relação com aspectos de qualidade seguindo a norma ISO25010 (visão de aspectos de qualidade). Evolua estes requisitos conforme o desenvolvimento do projeto._
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo a ISO/IEC 25010, os requisitos não funcionais falam sobre a qualidade de atuação do sistema desenvolvido. Específicamente, a documentação da ISO nos traz um total de oito carecterísticas de qualidade. Entre estas características estão: adequação funcional, eficiência de desempenho, compatibilidade, capacidade de interação, confiabilidade, segurança, manutenibilidade e flexibilidade. 
+
+&nbsp; &nbsp; &nbsp; &nbsp;Voltado para o projeto atual, fa
 
 | **RNF#** | **Descrição** | **Aspecto de qualidade** | 
 |----------|----------|----------|
