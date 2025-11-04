@@ -430,7 +430,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
    
 <sub>Figura X - Mapa da Jornada da persona Letícia Florian</sub>
 
-   <img src="../assets/ADICIONAR" alt="Jornada de Usuário 1 - Letícia Florian" border="0">
+   <img src="../assets/jornada-leticia.jpg" alt="Jornada de Usuário 1 - Letícia Florian" border="0">
    
 <sup>Fonte: Material produzido pelos autores (2025)</sup>
 
@@ -442,7 +442,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
    
 <sub>Figura X - Mapa da Jornada da persona Marcos Marcondes</sub>
 
-   <img src="../assets/ADICIONAR" alt="Jornada de Usuário 2 - Marcos Marcondes" border="0">
+   <img src="../assets/jornada-marcos.jpg" alt="Jornada de Usuário 2 - Marcos Marcondes" border="0">
    
 <sup>Fonte: Material produzido pelos autores (2025)</sup>
 
@@ -460,11 +460,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Análise dos Resultados: Marcos analisa os resultados apontados pela nova simulação, compara com os dados históricos e identifica padrões de melhoria. Os resultados apresentam maior precisão que as simulações anteriores. Seu pensamento expressa confiança e visão de futuro: "Os resultados foram mais precisos que antes! Nos tornaremos referência em simulações realistas." Sente-se orgulhoso pelo resultado satisfatório e motivado para próximas etapas.
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
+&nbsp; &nbsp; &nbsp; &nbsp;**Responsabilidades:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Qualidade de Dados: Encarregada de garantir que o novo dispositivo de coleta transmita os dados com qualidade, respeitando o Teorema da Amostragem de Nyquist-Shannon para captura adequada dos dados. Deve implementar validações de integridade e procedimentos de calibração do dispositivo para assegurar a confiabilidade das informações coletadas.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Documentação e Suporte: Encarregada de criar guias, tutoriais e documentação que auxiliem Marcos e outros usuários a compreender rapidamente as características dos dados coletados, reduzindo a curva de aprendizado.
 
 _Coloque aqui seu Storyboard:_
 - _Ilustração sequencial da interação do usuário com a solução._
