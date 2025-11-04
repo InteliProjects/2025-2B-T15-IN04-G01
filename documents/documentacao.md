@@ -448,6 +448,18 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 </div>
 
+&nbsp; &nbsp; &nbsp; &nbsp;A jornada do usuário da persona Marcos Marcondes tem o objetivo de mapear e compreender os momentos em que ele interage com os dados capturados pelo dispositivo IoT. Como especialista em simulações e análise de dados, Marcos busca utilizar o novo dispositivo de coleta de dados para otimizar as simulações e identificar fontes de ruído com precisão. A jornada destaca os pontos de contato de Marcos com o sistema, incluindo suas expectativas e sentimentos ao longo do processo, desde o recebimento dos dados coletados até a análise dos resultados das simulações e a identificação de padrões para melhorar a fidelidade dos modelos de simulação.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Descrição das fases da jornada do Marcos:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 1 - Recebimento dos Dados: Marcos recebe os dados provenientes do novo dispositivo de coleta em testes. Nesta fase inicial, ele está animado para utilizar esses novos dados em suas simulações. Espera que os dados tornem as simulações mais fiéis aos cenários reais. Seus pensamentos refletem otimismo: "Esses dados vão me ajudar no trabalho!". Ele recebe as informações com expectativa de qualidade e confiabilidade.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 2 - Treinamento dos Modelos: Marcos realiza o tratamento dos dados necessário para alimentar as simulações e, em seguida, alimenta os modelos de simulação com os novos dados coletados. Nesta fase, ele está ansioso para verificar se a qualidade das simulações melhorou. Seus pensamentos mostram preocupação construtiva: "Espero que os dados aumentem a efetividade das simulações." A confiança no processo cresce, mas a ansiedade ainda permeia suas ações.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 3 - Simulações: Marcos configura as simulações para diferentes cenários e executa as simulações virtuais com os novos dados. Comparando a simulação atual com as antigas, ele fica impressionado com a fidelidade das simulações para com a realidade. Seus pensamentos refletem satisfação: "A simulação parece mais realista agora!". O sentimento dominante é de impressão positiva e reconhecimento da melhoria na qualidade.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Análise dos Resultados: Marcos analisa os resultados apontados pela nova simulação, compara com os dados históricos e identifica padrões de melhoria. Os resultados apresentam maior precisão que as simulações anteriores. Seu pensamento expressa confiança e visão de futuro: "Os resultados foram mais precisos que antes! Nos tornaremos referência em simulações realistas." Sente-se orgulhoso pelo resultado satisfatório e motivado para próximas etapas.
+
 _Coloque aqui seu Mapa de Jornada do Usuário:_
 - _Ferramenta visual da sequência de interações do usuário._
 - _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
