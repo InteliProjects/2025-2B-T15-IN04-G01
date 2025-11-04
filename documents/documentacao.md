@@ -422,6 +422,32 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;A Jornada do Usuário constitui-se como um instrumento de planejamento essencial que traça o percurso completo de um usuário ao interagir com uma solução (produto ou serviço), iniciando-se no primeiro ponto de contato e estendendo-se até a conclusão dessa vivência. Fundamentada em personas previamente definidas, essa abordagem fornece clareza sobre os drivers motivacionais, as necessidades latentes e os obstáculos críticos que cada perfil de usuário enfrenta durante sua progressão pelo processo. Por meio dessa análise estruturada, torna-se viável detectar lacunas de otimização na experiência ofertada, garantindo que a solução apresente maior grau de usabilidade, operacionalidade e consonância estratégica com as expectativas dos diversos segmentos de usuários, culminando em elevados níveis de satisfação, retenção e rentabilidade organizacional.
 
+&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Jornada do usuário da persona Letícia Florian:**
+
+<div align="center">
+   
+<sub>Figura X - Mapa da Jornada da persona Letícia Florian</sub>
+
+   <img src="../assets/ADICIONAR" alt="Jornada de Usuário 1 - Letícia Florian" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Jornada do usuário da persona Marcos Marcondes:**
+
+<div align="center">
+   
+<sub>Figura X - Mapa da Jornada da persona Marcos Marcondes</sub>
+
+   <img src="../assets/ADICIONAR" alt="Jornada de Usuário 2 - Marcos Marcondes" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
 _Coloque aqui seu Mapa de Jornada do Usuário:_
 - _Ferramenta visual da sequência de interações do usuário._
 - _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
