@@ -424,7 +424,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
 
-&nbsp; &nbsp; &nbsp; &nbsp;**Jornada do usuário da persona Letícia Florian:**
+**Jornada do usuário da persona Letícia Florian:**
 
 <div align="center">
    
@@ -436,7 +436,27 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 </div>
 
-&nbsp; &nbsp; &nbsp; &nbsp;**Jornada do usuário da persona Marcos Marcondes:**
+&nbsp; &nbsp; &nbsp; &nbsp;A jornada do usuário da persona Letícia Florian tem o objetivo de mapear e compreender os momentos em que ela interage com o novo dispositivo IoT instalado em um veículo durante testes. Como testadora de dispositivos, Letícia busca preparar adequadamente o veículo, executar os testes conforme protocolado e validar se os dados coletados pelo dispositivo estão corretos e confiáveis. A jornada destaca os pontos de contato de Letícia com o sistema, incluindo suas expectativas e sentimentos ao longo do processo, desde a preparação do teste até a validação final dos dados coletados.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Descrição das fases da jornada da Letícia:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 1 - Preparação do Teste: Letícia prepara o veículo e verifica as condições necessárias para iniciar o teste com o novo dispositivo IoT. Nesta fase inicial, ela está confiante e pronta para começar. Espera que tudo funcione conforme o planejado. Seus pensamentos refletem segurança: "Tudo está pronto para o teste!". Ela realiza os preparativos com expectativa de que o dispositivo capture os dados adequadamente.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 2 - Execução do Teste: Letícia clica no botão 'iniciar teste' e acompanha a execução do teste em tempo real. Nesta fase, ela está atenta aos procedimentos. Seus pensamentos mostram preocupação construtiva: "Espero que os dados sejam capturados corretamente." A concentração permeia suas ações, monitorando cada etapa do processo de coleta de dados.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 3 - Conclusão do Teste: Letícia finaliza o teste quando as condições estabelecidas são atingidas e obtém os dados coletados pelo dispositivo. Nesta fase, ela fica aliviada por ter completado o teste com sucesso. Seus pensamentos refletem satisfação: "O teste foi concluído com sucesso!". O sentimento dominante é de alívio e reconhecimento de que o processo correu conforme esperado.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Validação dos Dados: Letícia valida os dados coletados, verificando se estão completos e íntegros. Compara os resultados com os padrões esperados e confirma a qualidade da captura. Seu pensamento expressa confiança e satisfação: "Os dados foram capturados corretamente! O dispositivo está funcionando perfeitamente." Sente-se satisfeita e confiante na qualidade dos dados fornecidos para as próximas análises.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Responsabilidades:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Desenvolvimento de Hardware: Encarregada de garantir que o novo dispositivo IoT funcione corretamente durante os testes, mantendo a integridade da coleta de dados. Deve implementar mecanismos de sincronização temporal e validações em tempo real para assegurar a confiabilidade das informações coletadas.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Suporte e Monitoramento: Encarregada de auxiliar Letícia durante todas as fases do teste, fornecendo orientação clara sobre os procedimentos e protocolos a serem seguidos. Deve estar disponível para resolver qualquer dúvida ou problema técnico que possa surgir durante a execução.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Análise de Dados: Encarregada de receber os dados validados coletados por Letícia e realizar análises detalhadas. Deve processar e interpretar os dados para identificar padrões e insights que contribuam para melhorias futuras no dispositivo e nos processos de coleta.
+
+**Jornada do usuário da persona Marcos Marcondes:**
 
 <div align="center">
    
