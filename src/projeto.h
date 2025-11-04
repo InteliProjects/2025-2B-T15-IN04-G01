@@ -5,8 +5,6 @@
 #include <LiquidCrystal_I2C.h>
 
 Adafruit_MPU6050 acelerometro;
-#define SDA_PIN 12
-#define SCL_PIN 14
 
 LiquidCrystal_I2C lcd(0x27, 16, 2);
 
@@ -33,7 +31,7 @@ class Leds{
 Leds led(18);
 
 // variáveis de controle do botão de pausa
-bool tipo_escolhido = false;
+bool tipo_escolhido = true;
 int tipo_pista = 0;
 bool sistema_pausado = false;
 unsigned long ultimo_tempo = 0;
@@ -45,7 +43,7 @@ void setup() {
   
   // configura o botão 
   pinMode(13, INPUT_PULLUP);
-  pinMode(12, INPUT_PULLUP);
+  pinMode(14, INPUT_PULLUP);
 
   // inicializa o acelerômetro 
   if (!acelerometro.begin(0x68, &Wire)) {
@@ -85,7 +83,7 @@ void loop() {
     }
 
     // Botão  confirma seleção
-    if (digitalRead(12) == LOW) {
+    if (digitalRead(14) == LOW) {
       unsigned long tempo_atual = millis();
       if (tempo_atual - ultimo_tempo > delay_debounce) {
         lcd.clear();
