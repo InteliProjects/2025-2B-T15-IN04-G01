@@ -489,6 +489,13 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 - ISO 25010: Eficiência de desempenho. 
 
+###### RNF02
+
+&nbsp; &nbsp; &nbsp; &nbsp;A seleção do tipo de pista deve ser confirmado em um tempo de até 5 segundos após a seleção do usuário.
+
+- ISO 25010: Eficiência de performance.
+
+###### RNF03
 
 ### 3.3.3. Arquitetura da Solução (sprint 3)
 
