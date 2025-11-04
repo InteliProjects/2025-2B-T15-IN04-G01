@@ -487,6 +487,9 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp;A conexão entre o protótipo e a plataforma de armazenamento de dados deve apresentar baixo tempo de interferência de sinal durante a utilização da solução. 
 
+- ISO 25010: Eficiência de desempenho. 
+
+
 ### 3.3.3. Arquitetura da Solução (sprint 3)
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
