@@ -416,13 +416,71 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura 6.
 
-### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
+### 3.2.2. Jornada do Usuário e Storyboard 	
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
+#### 3.2.2.1 Jornada do Usuário
+
+&nbsp; &nbsp; &nbsp; &nbsp;A Jornada do Usuário constitui-se como um instrumento de planejamento essencial que traça o percurso completo de um usuário ao interagir com uma solução (produto ou serviço), iniciando-se no primeiro ponto de contato e estendendo-se até a conclusão dessa vivência. Fundamentada em personas previamente definidas, essa abordagem fornece clareza sobre os drivers motivacionais, as necessidades latentes e os obstáculos críticos que cada perfil de usuário enfrenta durante sua progressão pelo processo. Por meio dessa análise estruturada, torna-se viável detectar lacunas de otimização na experiência ofertada, garantindo que a solução apresente maior grau de usabilidade, operacionalidade e consonância estratégica com as expectativas dos diversos segmentos de usuários, culminando em elevados níveis de satisfação, retenção e rentabilidade organizacional.
+
+&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
+
+**Jornada do usuário da persona Letícia Florian:**
+
+<div align="center">
+   
+<sub>Figura X - Mapa da Jornada da persona Letícia Florian</sub>
+
+   <img src="../assets/jornada-leticia.jpg" alt="Jornada de Usuário 1 - Letícia Florian" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+&nbsp; &nbsp; &nbsp; &nbsp;A jornada do usuário da persona Letícia Florian tem o objetivo de mapear e compreender os momentos em que ela interage com o novo dispositivo IoT instalado em um veículo durante testes. Como testadora de dispositivos, Letícia busca preparar adequadamente o veículo, executar os testes conforme protocolado e validar se os dados coletados pelo dispositivo estão corretos e confiáveis. A jornada destaca os pontos de contato de Letícia com o sistema, incluindo suas expectativas e sentimentos ao longo do processo, desde a preparação do teste até a validação final dos dados coletados.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Descrição das fases da jornada da Letícia:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 1 - Preparação do Teste: Letícia prepara o veículo e verifica as condições necessárias para iniciar o teste com o novo dispositivo IoT. Nesta fase inicial, ela está levemente cética em relação ao novo dispositivo, mas espera que tudo funcione conforme o planejado, realizando os preparativos com expectativa de que o dispositivo capture os dados adequadamente.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 2 - Execução do Teste: Letícia clica no botão 'iniciar teste' e acompanha a execução do teste em tempo real. Nesta fase, ela está atenta aos procedimentos. Seus pensamentos mostram confiança: "posso focar 100% na qualidade do meu teste." A concentração permeia suas ações, monitorando cada etapa do processo de execução efetiva do teste.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 3 - Conclusão do Teste: Letícia finaliza o teste quando as condições estabelecidas são atingidas e obtém os dados coletados pelo dispositivo. Nesta fase, ela fica aliviada por ter completado o teste com sucesso. Seus pensamentos refletem satisfação. O sentimento dominante é de alívio e reconhecimento de que o processo correu conforme esperado.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Validação dos Dados: Letícia valida os dados coletados, verificando se estão completos e íntegros. Compara os resultados com os padrões esperados e confirma a qualidade da captura. Seus pensamentos expressam confiança e satisfação com a qualidade do teste realizado e dos dados coletados 
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Responsabilidades:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A equipe de desenvolvedores tem a responsabilidade de garantir a responsividade e intuitividade da aplicação para que os pilotos de teste tenham o mínimo de trabalho possível ao iniciar a a coleta de dados pelo dispositivo durante qualquer teste.
+
+**Jornada do usuário da persona Marcos Marcondes:**
+
+<div align="center">
+   
+<sub>Figura X - Mapa da Jornada da persona Marcos Marcondes</sub>
+
+   <img src="../assets/jornada-marcos.jpg" alt="Jornada de Usuário 2 - Marcos Marcondes" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+&nbsp; &nbsp; &nbsp; &nbsp;A jornada do usuário da persona Marcos Marcondes tem o objetivo de mapear e compreender os momentos em que ele interage com os dados capturados pelo dispositivo IoT. Como especialista em simulações e análise de dados, Marcos busca utilizar o novo dispositivo de coleta de dados para otimizar as simulações e identificar fontes de ruído com precisão. A jornada destaca os pontos de contato de Marcos com o sistema, incluindo suas expectativas e sentimentos ao longo do processo, desde o recebimento dos dados coletados até a análise dos resultados das simulações e a identificação de padrões para melhorar a fidelidade dos modelos de simulação.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Descrição das fases da jornada do Marcos:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 1 - Recebimento dos Dados: Marcos recebe os dados provenientes do novo dispositivo de coleta em testes. Nesta fase inicial, ele está animado para utilizar esses novos dados em suas simulações. Espera que os dados tornem as simulações mais fiéis aos cenários reais. Seus pensamentos refletem otimismo: "Esses dados vão me ajudar no trabalho!". Ele recebe as informações com expectativa de qualidade e confiabilidade.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 2 - Treinamento dos Modelos: Marcos realiza o tratamento dos dados necessário para alimentar as simulações e, em seguida, alimenta os modelos de simulação com os novos dados coletados. Nesta fase, ele está ansioso para verificar se a qualidade das simulações melhorou. Seus pensamentos mostram preocupação construtiva: "Espero que os dados aumentem a efetividade das simulações." A confiança no processo cresce, mas a ansiedade ainda permeia suas ações.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 3 - Simulações: Marcos configura as simulações para diferentes cenários e executa as simulações virtuais com os novos dados. Comparando a simulação atual com as antigas, ele fica impressionado com a fidelidade das simulações para com a realidade. Seus pensamentos refletem satisfação: "A simulação parece mais realista agora!". O sentimento dominante é de impressão positiva e reconhecimento da melhoria na qualidade.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Análise dos Resultados: Marcos analisa os resultados apontados pela nova simulação, compara com os dados históricos e identifica padrões de melhoria. Os resultados apresentam maior precisão que as simulações anteriores. Seu pensamento expressa confiança e visão de futuro: "Os resultados foram mais precisos que antes! Nos tornaremos referência em simulações realistas." Sente-se orgulhoso pelo resultado satisfatório e motivado para próximas etapas.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Responsabilidades:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Qualidade de Dados: Encarregada de garantir que o novo dispositivo de coleta transmita os dados com qualidade, respeitando o Teorema da Amostragem de Nyquist-Shannon para captura adequada dos dados. Deve implementar validações de integridade e procedimentos de calibração do dispositivo para assegurar a confiabilidade das informações coletadas.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Documentação e Suporte: Encarregada de criar guias, tutoriais e documentação que auxiliem Marcos e outros usuários a compreender rapidamente as características dos dados coletados, reduzindo a curva de aprendizado.
 
 _Coloque aqui seu Storyboard:_
 - _Ilustração sequencial da interação do usuário com a solução._
