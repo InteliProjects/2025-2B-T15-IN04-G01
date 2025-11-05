@@ -440,21 +440,17 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;**Descrição das fases da jornada da Letícia:**
 
-&nbsp; &nbsp; &nbsp; &nbsp;Fase 1 - Preparação do Teste: Letícia prepara o veículo e verifica as condições necessárias para iniciar o teste com o novo dispositivo IoT. Nesta fase inicial, ela está confiante e pronta para começar. Espera que tudo funcione conforme o planejado. Seus pensamentos refletem segurança: "Tudo está pronto para o teste!". Ela realiza os preparativos com expectativa de que o dispositivo capture os dados adequadamente.
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 1 - Preparação do Teste: Letícia prepara o veículo e verifica as condições necessárias para iniciar o teste com o novo dispositivo IoT. Nesta fase inicial, ela está levemente cética em relação ao novo dispositivo, mas espera que tudo funcione conforme o planejado, realizando os preparativos com expectativa de que o dispositivo capture os dados adequadamente.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Fase 2 - Execução do Teste: Letícia clica no botão 'iniciar teste' e acompanha a execução do teste em tempo real. Nesta fase, ela está atenta aos procedimentos. Seus pensamentos mostram preocupação construtiva: "Espero que os dados sejam capturados corretamente." A concentração permeia suas ações, monitorando cada etapa do processo de coleta de dados.
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 2 - Execução do Teste: Letícia clica no botão 'iniciar teste' e acompanha a execução do teste em tempo real. Nesta fase, ela está atenta aos procedimentos. Seus pensamentos mostram confiança: "posso focar 100% na qualidade do meu teste." A concentração permeia suas ações, monitorando cada etapa do processo de execução efetiva do teste.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Fase 3 - Conclusão do Teste: Letícia finaliza o teste quando as condições estabelecidas são atingidas e obtém os dados coletados pelo dispositivo. Nesta fase, ela fica aliviada por ter completado o teste com sucesso. Seus pensamentos refletem satisfação: "O teste foi concluído com sucesso!". O sentimento dominante é de alívio e reconhecimento de que o processo correu conforme esperado.
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 3 - Conclusão do Teste: Letícia finaliza o teste quando as condições estabelecidas são atingidas e obtém os dados coletados pelo dispositivo. Nesta fase, ela fica aliviada por ter completado o teste com sucesso. Seus pensamentos refletem satisfação. O sentimento dominante é de alívio e reconhecimento de que o processo correu conforme esperado.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Validação dos Dados: Letícia valida os dados coletados, verificando se estão completos e íntegros. Compara os resultados com os padrões esperados e confirma a qualidade da captura. Seu pensamento expressa confiança e satisfação: "Os dados foram capturados corretamente! O dispositivo está funcionando perfeitamente." Sente-se satisfeita e confiante na qualidade dos dados fornecidos para as próximas análises.
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Validação dos Dados: Letícia valida os dados coletados, verificando se estão completos e íntegros. Compara os resultados com os padrões esperados e confirma a qualidade da captura. Seus pensamentos expressam confiança e satisfação com a qualidade do teste realizado e dos dados coletados 
 
 &nbsp; &nbsp; &nbsp; &nbsp;**Responsabilidades:**
 
-&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Desenvolvimento de Hardware: Encarregada de garantir que o novo dispositivo IoT funcione corretamente durante os testes, mantendo a integridade da coleta de dados. Deve implementar mecanismos de sincronização temporal e validações em tempo real para assegurar a confiabilidade das informações coletadas.
-
-&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Suporte e Monitoramento: Encarregada de auxiliar Letícia durante todas as fases do teste, fornecendo orientação clara sobre os procedimentos e protocolos a serem seguidos. Deve estar disponível para resolver qualquer dúvida ou problema técnico que possa surgir durante a execução.
-
-&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Análise de Dados: Encarregada de receber os dados validados coletados por Letícia e realizar análises detalhadas. Deve processar e interpretar os dados para identificar padrões e insights que contribuam para melhorias futuras no dispositivo e nos processos de coleta.
+&nbsp; &nbsp; &nbsp; &nbsp;A equipe de desenvolvedores tem a responsabilidade de garantir a responsividade e intuitividade da aplicação para que os pilotos de teste tenham o mínimo de trabalho possível ao iniciar a a coleta de dados pelo dispositivo durante qualquer teste.
 
 **Jornada do usuário da persona Marcos Marcondes:**
 
