@@ -678,7 +678,93 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 |12|Teste de reinicialização|Sistema ativo e exibindo leituras normais|Desligar e religar o protótipo rapidamente|Sistema inicializa normalmente, LCD exibe tela inicial e sensores retomam leituras consistentes|Teste bem sucedido|
 
 <p>Fonte: material produzido pelos autores (2025).</p>
-</div>
+</div> <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Logo abaixo, estão registradas as imagens para cada caso de teste efetuado, com suas respectivas descrições:
+
+- Teste 1: nesse teste, verifica-se se há inicialização correta do sistema, o que é materializado no acender do LED.<br>
+
+<p align="center"> Figura x - Teste 1</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 2: nesse teste, averigua-se se há debounce do botão de trocar pista. O LCD alterna o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas.<br>
+
+<p align="center"> Figura x - Teste 2</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 3: nesse teste, averigua-se se há debounce do botão de confirmar pista. O LCD mostra “Tipo de pista confirmado”<br>
+
+<p align="center"> Figura x - Teste 3</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 4: nesse teste, é verificado se, quando o botão de alterar pista for clicado, o LCD muda de “pista lisa” para “pista de paralelepípedos”.<br>
+
+<p align="center"> Figura x - Teste 4</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 5: nesse teste, verifica-se a leitura do acelerômetro com aceleração em repouso.<br>
+<p align="center"> Figura x - Teste 5</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0.<br>
+
+<p align="center"> Figura x - Teste 6</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 7: nesse teste, é verificado se a leitura do sensor piezoelétrico está ocorrendo normalmente. <br>
+
+<p align="center"> Figura x - Teste 7</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 8: nesse teste, verifica-se estabilidade de funcionamento do protótipo ao longo do tempo, a fim de checar se leituras de aceleração e vibração estão estáveis, sem travamentos ou variações bruscas.<br>
+
+<p align="center"> Figura x - Teste 8</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+
+- Teste 9: nesse teste, verifica-se o cenário de desconexão do acelerômetro.<br>
+
+<p align="center"> Figura x - Teste 9</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 10: nesse teste, verifica-se o cenário de desconexão do piezoelétrico.<br>
+
+<p align="center"> Figura x - Teste 10</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 11: nesse teste, verifica-se o comportamento do protótipo quando está ligado próximo a fontes de ruído.<br>
+
+<p align="center"> Figura x - Teste 11</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 12: nesse teste, verifica-se o comportamento do sistema ao ser reiniciado.<br>
+
+<p align="center"> Figura x - Teste 12</p>
+<img src="">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
 
