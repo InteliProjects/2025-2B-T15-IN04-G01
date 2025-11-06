@@ -1,14 +1,19 @@
-#include <Wire.h> 
-#include <Adafruit_MPU6050.h> 
-#include <Adafruit_Sensor.h> 
+#include <Wire.h>
+#include <Adafruit_MPU6050.h>
+#include <Adafruit_Sensor.h>
 #include <math.h>
 #include <LiquidCrystal_I2C.h>
 
 Adafruit_MPU6050 acelerometro;
+LiquidCrystal_I2C lcd(0x27, 20, 4); 
 
-LiquidCrystal_I2C lcd(0x27, 16, 2);
+bool tipo_escolhido =  false;
+int tipo_pista = 0;
+bool sistema_pausado = false;
+unsigned long ultimo_tempo = 0;
+const unsigned long delay_debounce = 300; 
+unsigned long tempo_atual = millis();
 
-// classe controlar os leds LEDs 
 class Leds{
   private:
     int _led;
@@ -29,38 +34,23 @@ class Leds{
 };
 
 Leds led(18);
-
-// variáveis de controle do botão de pausa
-bool tipo_escolhido = true;
-int tipo_pista = 0;
-bool sistema_pausado = false;
-unsigned long ultimo_tempo = 0;
-const unsigned long delay_debounce = 300; 
-
 void setup() {
   Serial.begin(115200);
   Wire.begin(21, 22);
+
+  acelerometro.begin();
   
-  // configura o botão 
   pinMode(13, INPUT_PULLUP);
   pinMode(14, INPUT_PULLUP);
 
-  // inicializa o acelerômetro 
-  if (!acelerometro.begin(0x68, &Wire)) {
-    Serial.println("MPU6050 não encontrado");
-    while (true) { delay(10); }
-  }
-  Serial.println("MPU6050 encontrado"); 
-
-  // Inicializa LCD
   lcd.init();       
   lcd.backlight();   
   lcd.clear();
 }
 
 void loop() {
-  while (!tipo_escolhido){
-    // Atualiza display LCD
+  led.ligaLed();
+  while (tipo_escolhido == false) {
     lcd.setCursor(0, 0);
     lcd.print("Escolha pista:");
     lcd.setCursor(0, 1);
@@ -73,7 +63,6 @@ void loop() {
       Serial.println("Pista de paralelepípedos");
     }
 
-    // Botão alterna tipo de pista
     if (digitalRead(13) == LOW) {
       unsigned long tempo_atual = millis();
       if (tempo_atual - ultimo_tempo > delay_debounce) {
@@ -82,7 +71,6 @@ void loop() {
       }
     }
 
-    // Botão  confirma seleção
     if (digitalRead(14) == LOW) {
       unsigned long tempo_atual = millis();
       if (tempo_atual - ultimo_tempo > delay_debounce) {
@@ -95,23 +83,25 @@ void loop() {
       }
     }
   }
-  //acelerometro
-  sensors_event_t a, g, temp;
-  acelerometro.getEvent(&a, &g, &temp);
-  float ac = abs(a.acceleration.x);
 
-  //potenciometro
-  int valor_potenciometro = analogRead(34);
-  float medida_vibracao = (valor_potenciometro / 4095.0) * 10.0;
+  if (tipo_escolhido == true){
+    Serial.println("teste");
 
-  //config LCD
-  lcd.setCursor(0, 0);
-  lcd.print("Acel: ");
-  lcd.print(ac, 2);
-  lcd.print(" m/s2");
+    sensors_event_t a, g, temp;
+    acelerometro.getEvent(&a, &g, &temp);
+    float ac = fabs(a.acceleration.x);  
 
-  lcd.setCursor(0, 1);
-  lcd.print("Vibr: ");
-  lcd.print(medida_vibracao, 2);
+    int valor_potenciometro = analogRead(34);
+    float medida_vibracao = (valor_potenciometro/4096.0)*100.0;
+
+    lcd.setCursor(0, 0);
+    lcd.print("Acel: ");
+    lcd.print(ac, 2);
+    lcd.print(" m/  s^2");
+
+    lcd.setCursor(0, 1);
+    lcd.print("Vibr: ");
+    lcd.print(medida_vibracao, 2);
+    delay(500);
+  }
 }
-
