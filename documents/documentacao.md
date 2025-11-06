@@ -670,7 +670,7 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 |04|Alternar tipo de pista (botão)|Sistema ativo, botão configurado corretamente|Pressionar o botão uma vez|LCD muda de “pista lisa” para “pista de paralelepípedos”|Teste bem sucedido|
 |05|Leitura de aceleração em repouso|Protótipo está em superfície plana e imóvel (ex.: uma mesa)|Observar leitura no LCD|LCD mostra aceleração próxima de 0 m/s²|Teste bem sucedido|
 |06|Leitura de aceleração moderada|Sistema em funcionamento normal e devidamente ligado|Mover o protótipo de modo lento para capturar variações em comparação ao caso de teste 5|LCD mostra aumento proporcional nos valores de aceleração|Teste bem sucedido|
-|07|Leitura de vibração|Protótipo ligado|Dar leves toques no piezoelétrico|LCD exibe valores de vibração adequados|Teste bem sucedido|
+|07|Leitura de vibração|Protótipo ligado|Exercer pressão no piezoelétrico (falando próximo a ele, por exemplo)|LCD exibe valores de vibração adequados|Teste bem sucedido|
 |08|Verificar estabilidade de funcionamento ao longo do tempo|Protótipo ligado, sensores e LCD funcionando normalmente, em superfície estável e sem movimentação|Deixar o protótipo ligado e operando por 3 a 5 minutos, observando leituras no LCD|Leituras de aceleração e vibração estáveis, sem travamentos ou variações bruscas|Teste bem sucedido|
 |09|Cenário de falha – desconexão do acelerômetro|Sistema em funcionamento|Desconectar momentaneamente o acelerômetro|LCD exibe mensagem de erro de não conexão do acelerômetro|Teste com cenário de falha|
 |10|Cenário de falha – desconexão do piezoelétrico|Sistema em funcionamento|Desconectar momentaneamente o sensor piezoelétrico|LCD exibe mensagem de erro de não conexão do piezoelétrico|Teste com cenário de falha|
