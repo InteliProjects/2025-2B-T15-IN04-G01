@@ -32,25 +32,34 @@ class Leds{
       digitalWrite(_led, HIGH);
     }
 };
-
+//define o objeto led
 Leds led(18);
+
 void setup() {
+  // inicializa a comunicação serial e o I2C
   Serial.begin(115200);
   Wire.begin(21, 22);
 
+  // inicializa o acelerômetro
   acelerometro.begin();
   
+  // configura os botões 
   pinMode(13, INPUT_PULLUP);
   pinMode(14, INPUT_PULLUP);
 
+  // inicializa o  LCD
   lcd.init();       
   lcd.backlight();   
   lcd.clear();
 }
 
 void loop() {
+  // Liga o LED para indicar que o sistema está ativo
   led.ligaLed();
+
+  // aguarda a escolha do tipo de pista
   while (tipo_escolhido == false) {
+    // mostra a opção de pista no LCD
     lcd.setCursor(0, 0);
     lcd.print("Escolha pista:");
     lcd.setCursor(0, 1);
@@ -63,6 +72,7 @@ void loop() {
       Serial.println("Pista de paralelepípedos");
     }
 
+    // Verifica se o botão de seleção foi pressionado
     if (digitalRead(13) == LOW) {
       unsigned long tempo_atual = millis();
       if (tempo_atual - ultimo_tempo > delay_debounce) {
@@ -71,6 +81,7 @@ void loop() {
       }
     }
 
+    // Verifica se o botão de confirmação foi pressionado
     if (digitalRead(14) == LOW) {
       unsigned long tempo_atual = millis();
       if (tempo_atual - ultimo_tempo > delay_debounce) {
@@ -84,24 +95,26 @@ void loop() {
     }
   }
 
+  // lê os dados do acelerômetro e do piezoelétrico
   if (tipo_escolhido == true){
-    Serial.println("teste");
-
     sensors_event_t a, g, temp;
     acelerometro.getEvent(&a, &g, &temp);
     float ac = fabs(a.acceleration.x);  
 
-    int valor_potenciometro = analogRead(34);
-    float medida_vibracao = (valor_potenciometro/4096.0)*100.0;
+    int valor_piezo = analogRead(34);
+    float medida_piezo = (valor_piezo / 4095.0) * 100.0;
 
+    // exibe os valores no LCD
     lcd.setCursor(0, 0);
     lcd.print("Acel: ");
     lcd.print(ac, 2);
-    lcd.print(" m/  s^2");
+    lcd.print(" m/s^2   ");
 
     lcd.setCursor(0, 1);
     lcd.print("Vibr: ");
-    lcd.print(medida_vibracao, 2);
-    delay(500);
+    lcd.print(medida_piezo, 2);
+    lcd.print("/100    ");
+    
+    delay(500); 
   }
 }
