@@ -659,8 +659,26 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 ### 3.4.2. Protótipo Físico do Projeto (offline)
 &nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro x), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
 
+<div align = "center">
+    <p>Quadro x - casos de teste do protótipo físico (offline)</p>
 
+| **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** |
+|------|---------------|-----------------|----------------------------|-------------------------------------|----------------|
+|01|Verificar inicialização do sistema|Protótipo ligado corretamente a uma fonte de energia, sensores, LED e LCD conectados corretamente|Ligar o protótipo e observar a sequência de boot inicial|O LED deve acender|Teste bem sucedido|
+|02|Teste de debounce do botão de trocar pista|Protótipo em funcionamento, botão conectado e configurado para alternar o tipo de pista|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve alternar o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas|Teste bem sucedido|
+|03|Teste de debounce do botão de confirmar pista|Protótipo em funcionamento normal, botão conectado e configurado para confirmar o tipo de pista selecionado|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve mostrar “Tipo de pista confirmado”|Teste bem sucedido|
+|04|Alternar tipo de pista (botão)|Sistema ativo, botão configurado corretamente|Pressionar o botão uma vez|LCD muda de “pista lisa” para “pista de paralelepípedos”|Teste bem sucedido|
+|05|Leitura de aceleração em repouso|Protótipo está em superfície plana e imóvel (ex.: uma mesa)|Observar leitura no LCD|LCD mostra aceleração próxima de 0 m/s²|Teste bem sucedido|
+|06|Leitura de aceleração moderada|Sistema em funcionamento normal e devidamente ligado|Mover o protótipo de modo lento para capturar variações em comparação ao caso de teste 5|LCD mostra aumento proporcional nos valores de aceleração|Teste bem sucedido|
+|07|Leitura de vibração|Protótipo ligado|Dar leves toques no piezoelétrico|LCD exibe valores de vibração adequados|Teste bem sucedido|
+|08|Verificar estabilidade de funcionamento ao longo do tempo|Protótipo ligado, sensores e LCD funcionando normalmente, em superfície estável e sem movimentação|Deixar o protótipo ligado e operando por 3 a 5 minutos, observando leituras no LCD|Leituras de aceleração e vibração estáveis, sem travamentos ou variações bruscas|Teste bem sucedido|
+|09|Cenário de falha – desconexão do acelerômetro|Sistema em funcionamento|Desconectar momentaneamente o acelerômetro|LCD exibe mensagem de erro de não conexão do acelerômetro|Teste com cenário de falha|
+|10|Cenário de falha – desconexão do piezoelétrico|Sistema em funcionamento|Desconectar momentaneamente o sensor piezoelétrico|LCD exibe mensagem de erro de não conexão do piezoelétrico|Teste com cenário de falha|
+|11|Cenário de falha – ruído elétrico (interferência)|Protótipo ligado próximo a fonte de ruído (ex.: fonte de computador)|Observar leituras no LCD durante interferência|Leituras não devem apresentar picos irreais ou travamentos; pequenas variações são aceitáveis|Teste com cenário de falha|
+|12|Teste de reinicialização|Sistema ativo e exibindo leituras normais|Desligar e religar o protótipo rapidamente|Sistema inicializa normalmente, LCD exibe tela inicial e sensores retomam leituras consistentes|Teste bem sucedido|
 
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
 
