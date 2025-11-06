@@ -656,14 +656,11 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. <br>
 
-### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
+### 3.4.2. Protótipo Físico do Projeto (offline)
+&nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro x), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
 
-_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
-**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** (opcional)
-|----------|----------|----------|----------|----------|----------|
-|01|ex. Verificação de conexão de rede bem-sucedida. | ex. O dispositivo está desligado.| ex. Ligue o dispositivo, aguarde alguns segundos e verifique se ele estabelece uma conexão bem-sucedida com a rede Wi-Fi. | ex. O LED verde indicador de conexão acende de forma contínua, sinalizando uma conexão bem-sucedida à rede. |
+
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
 
