@@ -702,12 +702,7 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 
 - Teste 5: nesse teste, verifica-se a leitura do acelerômetro com aceleração em repouso, com valores próximos a 0 m/s². Para ver o vídeo do teste 5, <a href ="https://drive.google.com/file/d/1sMWi5RLgRfV3uovfUGcQQbps9eaZZDwI/view?usp=sharing">clique aqui</a><br><br>
 
-- Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0.<br>
-
-<p align="center"> Figura x - Teste 6</p>
-<img src="">
-<p align="center">Fonte: material produzido pelos autores (2025).</p>
-<br>
+- Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0 m/s². Para ver o vídeo do teste 6, <a href ="https://drive.google.com/file/d/1y5tvqkG6vmqDjsZnMZdmrbbRGaLRRJa2/view?usp=sharing">clique aqui</a><br><br><br>
 
 - Teste 7: nesse teste, é verificado se a leitura do sensor piezoelétrico está ocorrendo normalmente. <br>
 
