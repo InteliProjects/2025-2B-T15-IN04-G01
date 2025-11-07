@@ -666,19 +666,60 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 |------|---------------|-----------------|----------------------------|-------------------------------------|----------------|
 |01|Verificar inicialização do sistema|Protótipo ligado corretamente a uma fonte de energia, sensores, LED e LCD conectados corretamente|Ligar o protótipo e observar a sequência de boot inicial|O LED deve acender|Teste bem sucedido|
 |02|Teste de debounce do botão de trocar pista|Protótipo em funcionamento, botão conectado e configurado para alternar o tipo de pista|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve alternar o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas|Teste bem sucedido|
-|03|Teste de debounce do botão de confirmar pista|Protótipo em funcionamento normal, botão conectado e configurado para confirmar o tipo de pista selecionado|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve mostrar “Tipo de pista confirmado”|Teste bem sucedido|
-|04|Alternar tipo de pista (botão)|Sistema ativo, botão configurado corretamente|Pressionar o botão uma vez|LCD muda de “pista lisa” para “pista de paralelepípedos”|Teste bem sucedido|
+|03|Teste de debounce do botão de confirmar pista|Protótipo em funcionamento normal, botão conectado e configurado para confirmar o tipo de pista selecionado|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve mostrar “Pista confirmada”|Teste bem sucedido|
+|04|Alternar tipo de pista (botão)|Sistema ativo, botão configurado corretamente|Pressionar o botão uma vez|LCD muda de “Paralelepípedos” para “pista lisa”|Teste bem sucedido|
 |05|Leitura de aceleração em repouso|Protótipo está em superfície plana e imóvel (ex.: uma mesa)|Observar leitura no LCD|LCD mostra aceleração próxima de 0 m/s²|Teste bem sucedido|
 |06|Leitura de aceleração moderada|Sistema em funcionamento normal e devidamente ligado|Mover o protótipo de modo lento para capturar variações em comparação ao caso de teste 5|LCD mostra aumento proporcional nos valores de aceleração|Teste bem sucedido|
 |07|Leitura de vibração|Protótipo ligado|Exercer pressão no piezoelétrico (falando próximo a ele, por exemplo)|LCD exibe valores de vibração adequados|Teste bem sucedido|
-|08|Verificar estabilidade de funcionamento ao longo do tempo|Protótipo ligado, sensores e LCD funcionando normalmente, em superfície estável e sem movimentação|Deixar o protótipo ligado e operando por 3 a 5 minutos, observando leituras no LCD|Leituras de aceleração e vibração estáveis, sem travamentos ou variações bruscas|Teste bem sucedido|
-|09|Cenário de falha – desconexão do acelerômetro|Sistema em funcionamento|Desconectar momentaneamente o acelerômetro|LCD exibe mensagem de erro de não conexão do acelerômetro|Teste com cenário de falha|
-|10|Cenário de falha – desconexão do piezoelétrico|Sistema em funcionamento|Desconectar momentaneamente o sensor piezoelétrico|LCD exibe mensagem de erro de não conexão do piezoelétrico|Teste com cenário de falha|
-|11|Cenário de falha – ruído elétrico (interferência)|Protótipo ligado próximo a fonte de ruído (ex.: fonte de computador)|Observar leituras no LCD durante interferência|Leituras não devem apresentar picos irreais ou travamentos; pequenas variações são aceitáveis|Teste com cenário de falha|
-|12|Teste de reinicialização|Sistema ativo e exibindo leituras normais|Desligar e religar o protótipo rapidamente|Sistema inicializa normalmente, LCD exibe tela inicial e sensores retomam leituras consistentes|Teste bem sucedido|
+|08|Cenário de falha – desconexão do acelerômetro|Sistema em funcionamento|Desconectar momentaneamente o acelerômetro|LCD exibe 0 m/s²|Teste com cenário de falha|
+|09|Cenário de falha – desconexão do piezoelétrico|Sistema em funcionamento|Desconectar momentaneamente o sensor piezoelétrico|LCD exibe 0 no valor de vibração|Teste com cenário de falha|
+|10|Cenário de falha – ruído elétrico (interferência)|Protótipo ligado próximo a fonte de ruído (ex.: fonte de computador)|Observar leituras no LCD durante interferência|Leituras não devem apresentar picos irreais ou travamentos; pequenas variações são aceitáveis|Teste com cenário de falha|
+|11|Teste de reinicialização|Sistema ativo e exibindo leituras normais|Desligar e religar o protótipo rapidamente|Sistema inicializa normalmente, LCD exibe tela inicial e sensores retomam leituras consistentes|Teste bem sucedido|
 
 <p>Fonte: material produzido pelos autores (2025).</p>
-</div>
+</div> <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Logo abaixo, estão registradas as imagens para cada caso de teste efetuado, com suas respectivas descrições:
+
+- Teste 1: nesse teste, verifica-se se há inicialização correta do sistema, o que é materializado no acender do LED.<br>
+
+<p align="center"> Figura x - Teste 1</p>
+<img src="../assets/casos-de-teste-sprint-2/caso-de-teste-1.jpeg">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 2: nesse teste, averigua-se se há debounce do botão de trocar pista. O LCD alterna o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas.<br>
+
+<p align="center"> Figura x - Teste 2</p>
+<img src="../assets/casos-de-teste-sprint-2/caso-de-teste-2.jpeg">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 3: nesse teste, averigua-se se há debounce do botão de confirmar pista. O LCD mostra “Pista confirmada”. Para ver o vídeo do teste 3, <a href ="https://drive.google.com/file/d/1dRE6Pcm91XMKKNRPPO80T4Yh2CwRcOba/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 4: nesse teste, é verificado se, quando o botão de alterar pista for clicado, o LCD muda de “Paralelepípedos” para “pista lisa”. Para ver o vídeo do teste 4, <a href ="https://drive.google.com/file/d/1oHIbCd0XvMnPT3X4k6MY6NQPHeDaYbv9/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 5: nesse teste, verifica-se a leitura do acelerômetro com aceleração em repouso, com valores próximos a 0 m/s². Para ver o vídeo do teste 5, <a href ="https://drive.google.com/file/d/1sMWi5RLgRfV3uovfUGcQQbps9eaZZDwI/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0 m/s². Para ver o vídeo do teste 6, <a href ="https://drive.google.com/file/d/1y5tvqkG6vmqDjsZnMZdmrbbRGaLRRJa2/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 7: nesse teste, é verificado se a leitura do sensor piezoelétrico está ocorrendo normalmente. Para ver o vídeo do teste 7, <a href ="https://drive.google.com/file/d/1s_Ssu9Fzu_9BheKNd6D02OYAVvMW3ze-/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 8: nesse teste, verifica-se o cenário de desconexão do acelerômetro. Para ver o vídeo do teste 8, <a href ="https://drive.google.com/file/d/164J5WWgyLNXDq7s3codoY3xzPY_oGNJD/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 9: nesse teste, verifica-se o cenário de desconexão do piezoelétrico. Para ver o vídeo do teste 9, <a href ="https://drive.google.com/file/d/1gjYIFwkGVNrub01nZI7H9Tqv9-HJ8Pbv/view?usp=sharing">clique aqui</a><br><br>
+
+- Teste 10: nesse teste, verifica-se o comportamento do protótipo quando está ligado próximo a fontes de ruído. Para ver o vídeo do teste 10, <a href ="https://drive.google.com/file/d/1ngKACIncHmSVJegwmxZrF0bUezFh-pzb/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 11: nesse teste, verifica-se o comportamento do sistema ao ser reiniciado.Para ver o vídeo do teste 11, <a href ="https://drive.google.com/file/d/1HDuJq6SMkLjXkvybAC4pj0hxGFrazq5K/view?usp=sharing">clique aqui</a><br>
+<br>
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
 
