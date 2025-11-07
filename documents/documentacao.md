@@ -713,12 +713,7 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 - Teste 8: nesse teste, verifica-se o cenário de desconexão do acelerômetro. Para ver o vídeo do teste 8, <a href ="https://drive.google.com/file/d/164J5WWgyLNXDq7s3codoY3xzPY_oGNJD/view?usp=sharing">clique aqui</a>
 <br><br>
 
-- Teste 9: nesse teste, verifica-se o cenário de desconexão do piezoelétrico.<br>
-
-<p align="center"> Figura x - Teste 9</p>
-<img src="">
-<p align="center">Fonte: material produzido pelos autores (2025).</p>
-<br>
+- Teste 9: nesse teste, verifica-se o cenário de desconexão do piezoelétrico. Para ver o vídeo do teste 9, <a href ="https://drive.google.com/file/d/1gjYIFwkGVNrub01nZI7H9Tqv9-HJ8Pbv/view?usp=sharing">clique aqui</a><br><br>
 
 - Teste 10: nesse teste, verifica-se o comportamento do protótipo quando está ligado próximo a fontes de ruído.<br>
 
