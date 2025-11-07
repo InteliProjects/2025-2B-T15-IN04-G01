@@ -13,6 +13,9 @@ bool sistema_pausado = false;
 unsigned long ultimo_tempo = 0;
 const unsigned long delay_debounce = 300; 
 unsigned long tempo_atual = millis();
+unsigned long tempo_atual_recarga = millis();
+unsigned long ultimo_tempo_recarga = 0;
+
 
 class Leds{
   private:
@@ -88,15 +91,14 @@ void loop() {
         lcd.clear();
         lcd.setCursor(0, 0);
         lcd.print("Pista confirmada");
-        Serial.println("Tipo de pista confirmado");
         ultimo_tempo = tempo_atual;
         tipo_escolhido = true;
       }
     }
   }
-
+  unsigned long tempo_atual_recarga = millis();
   // lê os dados do acelerômetro e do piezoelétrico
-  if (tipo_escolhido == true){
+  if (tipo_escolhido == true && tempo_atual_recarga - ultimo_tempo_recarga > 500){
     sensors_event_t a, g, temp;
     acelerometro.getEvent(&a, &g, &temp);
     float ac = fabs(a.acceleration.x);  
@@ -114,7 +116,6 @@ void loop() {
     lcd.print("Vibr: ");
     lcd.print(medida_piezo, 2);
     lcd.print("/100    ");
-    
-    delay(500); 
+    ultimo_tempo_recarga = tempo_atual_recarga;
   }
 }
