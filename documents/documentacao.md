@@ -685,7 +685,7 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 - Teste 1: nesse teste, verifica-se se há inicialização correta do sistema, o que é materializado no acender do LED.<br>
 
 <p align="center"> Figura x - Teste 1</p>
-<img src="">
+<img src="../assets/casos-de-teste-sprint-2/caso-de-teste-1.jpeg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
