@@ -578,49 +578,56 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X - Rascunho storyboard (quadro 1)</sub>
+<sub>Figura X - Storyboard Final (quadro 1)</sub>
 
-   <img src="../assets/storyboardquadro1.jpg" alt="Storyboard 1" border="0">
+   <img src="../assets/storyboardfinal1.png" alt="Storyboard 1" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
 
 </div>
+
+#### Legenda (cena 1): 
+&nbsp; &nbsp; &nbsp; &nbsp; A piloto de testes Letícia caminha em direção ao Renault Kwid, pronta para mais um dia de trabalho. Seu objetivo: realizar uma nova bateria de testes com os carros de simulação. Enquanto se prepara, ela recebe uma mensagem sobre um novo dispositivo que promete otimizar e aprimorar seus testes diários, despertando sua curiosidade.
 
 <div align="center">
    
-<sub>Figura X - Rascunho storyboard (quadro 2)</sub>
+<sub>Figura X - Storyboard Final (quadro 2)</sub>
 
-   <img src="../assets/storyboardquadro2.jpg" alt="Storyboard 2" border="0">
+   <img src="../assets/storyboardfinal2.png" alt="Storyboard 2" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
 
 </div>
+
+#### Legenda (cena 2): 
+&nbsp; &nbsp; &nbsp; &nbsp; Ao entrar no carro, Letícia se depara com a tão esperada novidade: o novo dispositivo instalado no painel. Um misto de curiosidade e ansiedade toma conta dela. Com um toque preciso, ela seleciona o tipo de pista e dá início aos testes de simulação, pronta para descobrir até onde a nova tecnologia pode levar seu desempenho.
 
 <div align="center">
    
-<sub>Figura X - Rascunho storyboard (quadro 3)</sub>
+<sub>Figura X - Storyboard Final (quadro 3)</sub>
 
-   <img src="../assets/storyboardquadro3.jpg" alt="Storyboard 3" border="0">
+   <img src="../assets/storyboardfinal3.png" alt="Storyboard 3" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
 
 </div>
+
+#### Legenda (cena 3): 
+&nbsp; &nbsp; &nbsp; &nbsp;VRUMMMM… O som ecoa pelo ar ao início do teste, após alguns instantes com as informações já coletadas, Letícia encerra o teste e vai ao encontro do engenheiro
 
 <div align="center">
    
-<sub>Figura X - Rascunho storyboard (quadro 4)</sub>
+<sub>Figura X - Storyboard Final (quadro 4)</sub>
 
-   <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
+   <img src="../assets/storyboardfinal4.png" alt="Storyboard 4" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
 
 </div>
 
-_Coloque aqui seu Storyboard:_
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
+#### Legenda (cena 4): 
+&nbsp; &nbsp; &nbsp; &nbsp;Ao encontrar Marcos, o engenheiro de testes, Letícia comenta sobre os ruídos percebidos durante a simulação. Marcos sorri e explica que os gráficos fornecidos pelo sistema Barbegazi já evidenciaram esses detalhes com clareza.
+Após a conversa, ele se aprofunda na análise das métricas geradas, buscando compreender melhor os padrões de vibração e ruído, com o objetivo de aperfeiçoar os testes de simulação Squeak and Rattle e elevar ainda mais a precisão dos resultados.
 
 ## 3.3. Solução Técnica	
 
