@@ -1,18 +1,18 @@
 # Documentação IoTDoc - Módulo 4 - Inteli
 
-## Barbegazi
-
-#### Integrantes
-
-- <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"> Alessandra Nascimento Santos Sena </a>
--  <a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/"> Isabela Rosati Peçanha </a> 
-- <a href="https://www.linkedin.com/in/luana-de-jesus-lima/"> Luana de Jesus Lima </a> 
-- <a href="https://www.linkedin.com/in/luizhinuy/"> Luiz Felipe Paravatti Maciel Hinuy </a>
-- <a href="https://www.linkedin.com/in/mariana-pereira-de-souza1/"> Mariana Pereira de Souza </a>
-- <a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/"> Paulo Vitor Barros de Almeida </a> 
-- <a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"> Sarah Araujo Duarte </a> 
+# Barbegazi
 
 <img src="../assets/inteli.png">
+
+## Integrantes
+- <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Alessandra Nascimento Santos Sena</a>
+- <a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/">Isabela Rosati Peçanha</a>
+- <a href="https://www.linkedin.com/in/luana-de-jesus-lima/">Luana de Jesus Lima</a> 
+- <a href="https://www.linkedin.com/in/luizhinuy/">Luiz Felipe Paravatti Maciel Hinuy</a> 
+- <a href="https://www.linkedin.com/in/mariana-pereira-de-souza1/">Mariana Pereira de Souza</a>
+- <a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/">Paulo Vitor Barros de Almeida</a> 
+- <a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">Sarah Araujo Duarte</a>
+
 
 ## Sumário
 
@@ -496,12 +496,160 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;Equipe de Documentação e Suporte: Encarregada de criar guias, tutoriais e documentação que auxiliem Marcos e outros usuários a compreender rapidamente as características dos dados coletados, reduzindo a curva de aprendizado.
 
-_Coloque aqui seu Storyboard:_
+#### 3.2.2.2 Storyboard
 
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
+&nbsp;&nbsp;&nbsp;&nbsp;A técnica de storyboard surgiu como uma forma de realizar representações visuais de uma história ou narrativa, compondo tradicionalmente o processo criativo para traçar cenas principais de filmes, séries e programas de TV. Entretanto, o mesmo não desempenha apenas essa função, servindo também no processo de desenvolvimento de produto, sendo uma técnica capaz de auxiliar no planejamento e organização das etapas que os usuários vão exercer ao utilizar o produto. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, utilizamos desta técnica para obter uma melhor visualização de como a solução proposta será utilizada pelos usuários, representados pelas pessoas apresentadas anteriormente, sendo eles Marcos Marcondes e Letícia Floriano.Foram utilizados para o desenvolvimento, os três elementos principais de composição para  storyboard, sendo eles: 
+   
+- Cenário: ambientação do personagem descrito no início da cena
+- Visual: ilustrações gráficas das etapas do cenário. 
+- Legenda: descrição breve do que está acontecendo em cada cena. 
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentrar os rascunhos do storyboard contando com quatro quadros ao todo:
+<div align="center">
+   
+<sub>Figura X - Rascunho storyboard (quadro 1)</sub>
+
+   <img src="../assets/storyboardquadro1.jpg" alt="Storyboard 1" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+<div align="center">
+   
+<sub>Figura X - Rascunho storyboard (quadro 2)</sub>
+
+   <img src="../assets/storyboardquadro2.jpg" alt="Storyboard 2" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+<div align="center">
+   
+<sub>Figura X - Rascunho storyboard (quadro 3)</sub>
+
+   <img src="../assets/storyboardquadro3.jpg" alt="Storyboard 3" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+<div align="center">
+   
+<sub>Figura X - Rascunho storyboard (quadro 4)</sub>
+
+   <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Abaixo veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara:
+
+<div align="center">
+   
+<sub>Figura X - Storyboard (quadro 1)</sub>
+
+   <img src="../assets/storyboard1.png" alt="Storyboard 1" border="0">
+   
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+
+</div>
+
+<div align="center">
+   
+<sub>Figura X - Storyboard (quadro 2)</sub>
+
+   <img src="../assets/storyboard2.png" alt="Storyboard 2" border="0">
+   
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+
+</div>
+
+<div align="center">
+   
+<sub>Figura X - Storyboard (quadro 3)</sub>
+
+   <img src="../assets/storyboard3.png" alt="Storyboard 3" border="0">
+   
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+
+</div>
+
+<div align="center">
+   
+<sub>Figura X - Storyboard (quadro 4)</sub>
+
+   <img src="../assets/storyboard4.png" alt="Storyboard 4" border="0">
+   
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+
+</div>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fizemos também a integração de legendas abaixo de cada cena, a produção de um título e de um contexto, que é possível visualizar abaixo:
+
+#### Título: Barbegazi em " O teste perfeito "
+
+#### Cenário: 
+&nbsp; &nbsp; &nbsp; &nbsp;Após receberem um dispositivo IoT de alta qualidade para otimizar o seus testes, a piloto de teste Letícia e o engenheiro de simulação Marcos, têm a tarefa de utilizá-lo e avaliar as informações disponibilizadas por ele durante a simulação para testes futuros.
+
+
+<div align="center">
+   
+<sub>Figura X - Storyboard Final (quadro 1)</sub>
+
+   <img src="../assets/storyboardfinal1.png" alt="Storyboard 1" border="0">
+   
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+
+</div>
+
+#### Legenda (cena 1): 
+&nbsp; &nbsp; &nbsp; &nbsp; A piloto de testes Letícia caminha em direção ao Renault Kwid, pronta para mais um dia de trabalho. Seu objetivo: realizar uma nova bateria de testes com os carros de simulação. Enquanto se prepara, ela recebe uma mensagem sobre um novo dispositivo que promete otimizar e aprimorar seus testes diários, despertando sua curiosidade.
+
+<div align="center">
+   
+<sub>Figura X - Storyboard Final (quadro 2)</sub>
+
+   <img src="../assets/storyboardfinal2.png" alt="Storyboard 2" border="0">
+   
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+
+</div>
+
+#### Legenda (cena 2): 
+&nbsp; &nbsp; &nbsp; &nbsp; Ao entrar no carro, Letícia se depara com a tão esperada novidade: o novo dispositivo instalado no painel. Um misto de curiosidade e ansiedade toma conta dela. Com um toque preciso, ela seleciona o tipo de pista e dá início aos testes de simulação, pronta para descobrir até onde a nova tecnologia pode levar seu desempenho.
+
+<div align="center">
+   
+<sub>Figura X - Storyboard Final (quadro 3)</sub>
+
+   <img src="../assets/storyboardfinal3.png" alt="Storyboard 3" border="0">
+   
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+
+</div>
+
+#### Legenda (cena 3): 
+&nbsp; &nbsp; &nbsp; &nbsp;VRUMMMM… O som ecoa pelo ar ao início do teste, após alguns instantes com as informações já coletadas, Letícia encerra o teste e vai ao encontro do engenheiro
+
+<div align="center">
+   
+<sub>Figura X - Storyboard Final (quadro 4)</sub>
+
+   <img src="../assets/storyboardfinal4.png" alt="Storyboard 4" border="0">
+   
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+
+</div>
+
+#### Legenda (cena 4): 
+&nbsp; &nbsp; &nbsp; &nbsp;Ao encontrar Marcos, o engenheiro de testes, Letícia comenta sobre os ruídos percebidos durante a simulação. Marcos sorri e explica que os gráficos fornecidos pelo sistema Barbegazi já evidenciaram esses detalhes com clareza.
+Após a conversa, ele se aprofunda na análise das métricas geradas, buscando compreender melhor os padrões de vibração e ruído, com o objetivo de aperfeiçoar os testes de simulação Squeak and Rattle e elevar ainda mais a precisão dos resultados.
 
 ## 3.3. Solução Técnica
 
