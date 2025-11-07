@@ -698,38 +698,38 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 - Teste 3: nesse teste, averigua-se se há debounce do botão de confirmar pista. O LCD mostra “Pista confirmada”. Para ver o vídeo do teste 3, <a href ="https://drive.google.com/file/d/1dRE6Pcm91XMKKNRPPO80T4Yh2CwRcOba/view?usp=sharing">clique aqui</a>
 <br><br>
 
-- Teste 4: nesse teste, é verificado se, quando o botão de alterar pista for clicado, o LCD muda de “Paralelepípedos” para “pista lisa”. Para ver o vídeo do teste 4, <a href ="https://drive.google.com/file/d/1oHIbCd0XvMnPT3X4k6MY6NQPHeDaYbv9/view?usp=sharing">clique aqui</a><br>
+- Teste 4: nesse teste, é verificado se, quando o botão de alterar pista for clicado, o LCD muda de “Paralelepípedos” para “pista lisa”. Para ver o vídeo do teste 4, <a href ="https://drive.google.com/file/d/1oHIbCd0XvMnPT3X4k6MY6NQPHeDaYbv9/view?usp=sharing">clique aqui</a>
+<br><br>
 
-- Teste 5: nesse teste, verifica-se a leitura do acelerômetro com aceleração em repouso, com valores próximos a 0 m/s². Para ver o vídeo do teste 5, <a href ="https://drive.google.com/file/d/1sMWi5RLgRfV3uovfUGcQQbps9eaZZDwI/view?usp=sharing">clique aqui</a><br><br>
+- Teste 5: nesse teste, verifica-se a leitura do acelerômetro com aceleração em repouso, com valores próximos a 0 m/s². Para ver o vídeo do teste 5, <a href ="https://drive.google.com/file/d/1sMWi5RLgRfV3uovfUGcQQbps9eaZZDwI/view?usp=sharing">clique aqui</a>
+<br><br>
 
-- Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0 m/s². Para ver o vídeo do teste 6, <a href ="https://drive.google.com/file/d/1y5tvqkG6vmqDjsZnMZdmrbbRGaLRRJa2/view?usp=sharing">clique aqui</a><br><br><br>
+- Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0 m/s². Para ver o vídeo do teste 6, <a href ="https://drive.google.com/file/d/1y5tvqkG6vmqDjsZnMZdmrbbRGaLRRJa2/view?usp=sharing">clique aqui</a>
+<br><br>
 
-- Teste 7: nesse teste, é verificado se a leitura do sensor piezoelétrico está ocorrendo normalmente. Para ver o vídeo do teste 7, <a href ="https://drive.google.com/file/d/1s_Ssu9Fzu_9BheKNd6D02OYAVvMW3ze-/view?usp=sharing">clique aqui</a><br><br><br>
+- Teste 7: nesse teste, é verificado se a leitura do sensor piezoelétrico está ocorrendo normalmente. Para ver o vídeo do teste 7, <a href ="https://drive.google.com/file/d/1s_Ssu9Fzu_9BheKNd6D02OYAVvMW3ze-/view?usp=sharing">clique aqui</a>
+<br><br>
 
-- Teste 8: nesse teste, verifica-se o cenário de desconexão do acelerômetro.<br>
+- Teste 8: nesse teste, verifica-se o cenário de desconexão do acelerômetro. Para ver o vídeo do teste 8, <a href ="https://drive.google.com/file/d/164J5WWgyLNXDq7s3codoY3xzPY_oGNJD/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 9: nesse teste, verifica-se o cenário de desconexão do piezoelétrico.<br>
 
 <p align="center"> Figura x - Teste 9</p>
 <img src="">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
-- Teste 9: nesse teste, verifica-se o cenário de desconexão do piezoelétrico.<br>
+- Teste 10: nesse teste, verifica-se o comportamento do protótipo quando está ligado próximo a fontes de ruído.<br>
 
 <p align="center"> Figura x - Teste 10</p>
 <img src="">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
-- Teste 10: nesse teste, verifica-se o comportamento do protótipo quando está ligado próximo a fontes de ruído.<br>
-
-<p align="center"> Figura x - Teste 11</p>
-<img src="">
-<p align="center">Fonte: material produzido pelos autores (2025).</p>
-<br>
-
 - Teste 11: nesse teste, verifica-se o comportamento do sistema ao ser reiniciado.<br>
 
-<p align="center"> Figura x - Teste 12</p>
+<p align="center"> Figura x - Teste 11</p>
 <img src="">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
