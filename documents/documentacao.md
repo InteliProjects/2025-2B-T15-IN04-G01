@@ -700,17 +700,7 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 
 - Teste 4: nesse teste, é verificado se, quando o botão de alterar pista for clicado, o LCD muda de “Paralelepípedos” para “pista lisa”. Para ver o vídeo do teste 4, <a href ="https://drive.google.com/file/d/1oHIbCd0XvMnPT3X4k6MY6NQPHeDaYbv9/view?usp=sharing">clique aqui</a><br>
 
-
-<p align="center"> Figura x - Teste 4</p>
-<img src="">
-<p align="center">Fonte: material produzido pelos autores (2025).</p>
-<br>
-
-- Teste 5: nesse teste, verifica-se a leitura do acelerômetro com aceleração em repouso.<br>
-<p align="center"> Figura x - Teste 5</p>
-<img src="">
-<p align="center">Fonte: material produzido pelos autores (2025).</p>
-<br>
+- Teste 5: nesse teste, verifica-se a leitura do acelerômetro com aceleração em repouso, com valores próximos a 0 m/s². Para ver o vídeo do teste 5, <a href ="https://drive.google.com/file/d/1sMWi5RLgRfV3uovfUGcQQbps9eaZZDwI/view?usp=sharing">clique aqui</a><br><br>
 
 - Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0.<br>
 
