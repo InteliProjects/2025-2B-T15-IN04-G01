@@ -481,17 +481,37 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp;Segundo a ISO/IEC 25010, os requisitos não funcionais falam sobre a qualidade de atuação do sistema desenvolvido. Específicamente, a documentação da ISO nos traz um total de oito carecterísticas de qualidade. Entre estas características estão: adequação funcional, eficiência de desempenho, compatibilidade, capacidade de interação, confiabilidade, segurança, manutenibilidade e flexibilidade.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Voltado para o projeto atual, identificamos os seguintes requisitos não funcionais dentro do projeto Barbegazi:
+&nbsp; &nbsp; &nbsp; &nbsp;Para melhor entendimento da ordem de prioridade de cada requisito não funcional, foram estabelecidos três níveis de prioridade, sendo eles: 
 
-###### RNF01
+<br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;A conexão entre o protótipo e a plataforma de armazenamento de dados deve apresentar baixo tempo de interferência de sinal durante a utilização da solução. 
+- Essencial: Algo indispensável para o funcionamento adequando da solução (Nível mais alto de prioridade).
+- Importante: Algo que pode ser considerado significativo para o funcionamento adequando da solução (Nível médio de prioridade). 
+- Desejável: Algo que não é essencial para o funcionamento adequado da solução, mas que agrega valor ao ser realizado. (Nível baixo de prioridade).
 
-- ISO 25010: Eficiência de desempenho. 
+<br>
 
-###### RNF02
+&nbsp; &nbsp; &nbsp; &nbsp;Seguindo para o projeto atual, identificamos os seguintes requisitos não funcionais dentro do projeto Barbegazi:
 
-&nbsp; &nbsp; &nbsp; &nbsp;A seleção do tipo de pista deve ser confirmado em um tempo de até 5 segundos após a seleção do usuário.
+<br>
+
+##### Eficiência de performance
+
+###### [RNF01] 
+
+&nbsp; &nbsp; &nbsp; &nbsp;O carregamento dos dados coletados pelo dispositivo deve ser realizado em até 1 minuto após o fim da realização do teste. 
+
+- Nível de prioridade: Importante.
+
+- ISO 25010: Eficiência de performance. 
+
+<br>
+
+###### [RNF02]
+
+&nbsp; &nbsp; &nbsp; &nbsp;A seleção do tipo de pista deve ser confirmada em um tempo de até 5 segundos após a realização manual do usuário.
+
+- Nível de prioridade: Essencial.
 
 - ISO 25010: Eficiência de performance.
 
