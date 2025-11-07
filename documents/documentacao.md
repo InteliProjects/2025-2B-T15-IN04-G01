@@ -692,7 +692,7 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 - Teste 2: nesse teste, averigua-se se há debounce do botão de trocar pista. O LCD alterna o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas.<br>
 
 <p align="center"> Figura x - Teste 2</p>
-<img src="">
+<img src="../assets/casos-de-teste-sprint-2/caso-de-teste-2.jpeg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
