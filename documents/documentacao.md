@@ -558,8 +558,8 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp; Então, para testar o funcionamento de cada requisto antes de realizar a implementação definitiva do dispositivo: 
 
-- Teste RNF01: Após a conclusão do teste, é ideal que o usuário esteja com a plataforma de visualização de dados pronta para uso. Uma das alternativas para verificar o funcionamento é recarregar a página de visualização de dados.
-- Teste RNF02: Tentar selecionar uma pista por meio dos botões disponíveis e cronometrar a resposta do display após apertar o botão de "confirmar".
+- Teste RNF01: Após a conclusão do teste, a cronometragem dos do tempo de exibição dos dados coletados deve ser realizada, tendo em foco a exibição completa destes dados. é esperado um tempo de resposta de até 60 segundos.  
+- Teste RNF02: Tentar selecionar uma pista por meio dos botões disponíveis e cronometrar a resposta do display após apertar o botão de "confirmar". O tempo de resposta esperado é de até 5 segundos. 
 - Teste RNF03: Observar o comportamento dos dados após o fim do teste, acompanhando o trajeto deles até a nuvem e logo após, até a plataformade visualização de dados. 
 - Teste RNF04: Medir o espaço entre itens de lugares como o capô do veículo e outras localidades onde a solução pode ser colocada, antes de posicionar o dispositivo. 
 - Teste RNF05: Encaixaer o dispositivo nos lugares mais fáceis de serem acoplados.
