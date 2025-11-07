@@ -558,11 +558,14 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp; Então, para testar o funcionamento de cada requisto antes de realizar a implementação definitiva do dispositivo: 
 
-- Teste RNF01: Após a conclusão do teste, a cronometragem dos do tempo de exibição dos dados coletados deve ser realizada, tendo em foco a exibição completa destes dados. é esperado um tempo de resposta de até 60 segundos.  
+- Teste RNF01: Após a conclusão do teste, a cronometragem dos do tempo de exibição dos dados coletados deve ser realizada, tendo em foco a exibição completa destes dados. É esperado um tempo de resposta de até 60 segundos.  
 - Teste RNF02: Tentar selecionar uma pista por meio dos botões disponíveis e cronometrar a resposta do display após apertar o botão de "confirmar". O tempo de resposta esperado é de até 5 segundos. 
-- Teste RNF03: Observar o comportamento dos dados após o fim do teste, acompanhando o trajeto deles até a nuvem e logo após, até a plataformade visualização de dados. 
-- Teste RNF04: Medir o espaço entre itens de lugares como o capô do veículo e outras localidades onde a solução pode ser colocada, antes de posicionar o dispositivo. 
-- Teste RNF05: Encaixaer o dispositivo nos lugares mais fáceis de serem acoplados.
+- Teste RNF03: Observar o comportamento dos dados após o fim do teste, acompanhando o trajeto deles até a nuvem e logo após, até a plataformade visualização de dados. Utilizar ferramentas como o Wireshark para interceptar os pacotes MQTT. Assim, os resultados esperados são a ilegibilidade do pacote, graças a criptografia. 
+- Teste RNF04: Dois ou mais usuários realizam o teste com o dispositivo em locais diferentes. Ao findar do teste, os usuários verificam qual dos dois veículos tiveram a captura de dados com maior qualidade.   
+- Teste RNF05: Encaixar o dispositivo nos lugares mais fáceis de serem acoplados.
+
+&nbsp; &nbsp; &nbsp; &nbsp; Os requisitos não funcionais vão garantir a qualidade do dispositivo e plataforma da solução desenvolvida, indicando o que o sistema pode fazer para agir com segurança, eficiência de performance e usabilidade.
+
 
 ### 3.3.3. Arquitetura da Solução (sprint 3)
 
@@ -733,6 +736,10 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 CNN Brasil. **57% dos motoristas terão um carro elétrico nos próximos 10 anos**. São Paulo: CNN Brasil, 2024. Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/ . Acesso em: 23 out. 2025.
 
 COOPER, Alan. **The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity**. 2. ed. Indianapolis: Sams Publishing, 2004.
+
+ISO25000.COM. **ISO 25010: System and Software Quality Models. [s.d.]**. Disponível em: https://iso25000.com/index.php/en/iso-25000-standards/iso-25010. Acesso em: 07 nov. 2025.
+
+MINUCCI, D.; PENHA, R.; GONÇALVES, M. L. A.; COSTA FILHO, J. R. da; BRANDÃO, A. C. L. **Análise de requisitos de software com foco nos stakeholders: estudo de caso de uma empresa de estrada de rodagem**. Revista Foco, Curitiba (PR), v. 17, n. 1, p. 01-13, 2024.
 
 NAPOLEÃO, Bianca Minetto. **Matriz de Riscos (Matriz de Probabilidade e Impacto)**. [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
 
