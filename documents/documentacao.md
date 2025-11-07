@@ -483,7 +483,16 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;Equipe de Documentação e Suporte: Encarregada de criar guias, tutoriais e documentação que auxiliem Marcos e outros usuários a compreender rapidamente as características dos dados coletados, reduzindo a curva de aprendizado.
 
-#### 3.2.2.1 Jornada do Usuário
+#### 3.2.2.2 Storyboard
+
+&nbsp;&nbsp;&nbsp;&nbsp;A técnica de storyboard surgiu como uma forma de realizar representações visuais de uma história ou narrativa, compondo tradicionalmente o processo criativo para traçar cenas principais de filmes, séries e programas de TV. Entretanto, o mesmo não desempenha apenas essa função, servindo também no processo de desenvolvimento de produto, sendo uma técnica capaz de auxiliar no planejamento e organização das etapas que os usuários vão exercer ao utilizar o produto. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, utilizamos desta técnica para obter uma melhor visualização de como a solução proposta será utilizada pelos usuários, representados pelas pessoas apresentadas anteriormente, sendo eles Marcos Marcondes e Letícia Floriano.Foram utilizados para o desenvolvimento, os três elementos principais de composição para  storyboard, sendo eles: 
+   
+- Cenário: ambientação do personagem descrito no início da cena
+- Visual: ilustrações gráficas das etapas do cenário. 
+- Legenda: descrição breve do que está acontecendo em cada cena. 
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentrar os rascunhos do storyboard contando com quatro quadros ao todo:
 <div align="center">
