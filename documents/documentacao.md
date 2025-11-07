@@ -430,14 +430,71 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura 6.
 
-### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)
+### 3.2.2. Jornada do Usuário e Storyboard 	
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
+#### 3.2.2.1 Jornada do Usuário
 
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
+&nbsp; &nbsp; &nbsp; &nbsp;A Jornada do Usuário constitui-se como um instrumento de planejamento essencial que traça o percurso completo de um usuário ao interagir com uma solução (produto ou serviço), iniciando-se no primeiro ponto de contato e estendendo-se até a conclusão dessa vivência. Fundamentada em personas previamente definidas, essa abordagem fornece clareza sobre os drivers motivacionais, as necessidades latentes e os obstáculos críticos que cada perfil de usuário enfrenta durante sua progressão pelo processo. Por meio dessa análise estruturada, torna-se viável detectar lacunas de otimização na experiência ofertada, garantindo que a solução apresente maior grau de usabilidade, operacionalidade e consonância estratégica com as expectativas dos diversos segmentos de usuários, culminando em elevados níveis de satisfação, retenção e rentabilidade organizacional.
+
+&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
+
+**Jornada do usuário da persona Letícia Florian:**
+
+<div align="center">
+   
+<sub>Figura X - Mapa da Jornada da persona Letícia Florian</sub>
+
+   <img src="../assets/jornada-leticia.jpg" alt="Jornada de Usuário 1 - Letícia Florian" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+&nbsp; &nbsp; &nbsp; &nbsp;A jornada do usuário da persona Letícia Florian tem o objetivo de mapear e compreender os momentos em que ela interage com o novo dispositivo IoT instalado em um veículo durante testes. Como testadora de dispositivos, Letícia busca preparar adequadamente o veículo, executar os testes conforme protocolado e validar se os dados coletados pelo dispositivo estão corretos e confiáveis. A jornada destaca os pontos de contato de Letícia com o sistema, incluindo suas expectativas e sentimentos ao longo do processo, desde a preparação do teste até a validação final dos dados coletados.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Descrição das fases da jornada da Letícia:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 1 - Preparação do Teste: Letícia prepara o veículo e verifica as condições necessárias para iniciar o teste com o novo dispositivo IoT. Nesta fase inicial, ela está levemente cética em relação ao novo dispositivo, mas espera que tudo funcione conforme o planejado, realizando os preparativos com expectativa de que o dispositivo capture os dados adequadamente.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 2 - Execução do Teste: Letícia clica no botão 'iniciar teste' e acompanha a execução do teste em tempo real. Nesta fase, ela está atenta aos procedimentos. Seus pensamentos mostram confiança: "posso focar 100% na qualidade do meu teste." A concentração permeia suas ações, monitorando cada etapa do processo de execução efetiva do teste.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 3 - Conclusão do Teste: Letícia finaliza o teste quando as condições estabelecidas são atingidas e obtém os dados coletados pelo dispositivo. Nesta fase, ela fica aliviada por ter completado o teste com sucesso. Seus pensamentos refletem satisfação. O sentimento dominante é de alívio e reconhecimento de que o processo correu conforme esperado.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Validação dos Dados: Letícia valida os dados coletados, verificando se estão completos e íntegros. Compara os resultados com os padrões esperados e confirma a qualidade da captura. Seus pensamentos expressam confiança e satisfação com a qualidade do teste realizado e dos dados coletados 
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Responsabilidades:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;A equipe de desenvolvedores tem a responsabilidade de garantir a responsividade e intuitividade da aplicação para que os pilotos de teste tenham o mínimo de trabalho possível ao iniciar a a coleta de dados pelo dispositivo durante qualquer teste.
+
+**Jornada do usuário da persona Marcos Marcondes:**
+
+<div align="center">
+   
+<sub>Figura X - Mapa da Jornada da persona Marcos Marcondes</sub>
+
+   <img src="../assets/jornada-marcos.jpg" alt="Jornada de Usuário 2 - Marcos Marcondes" border="0">
+   
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+&nbsp; &nbsp; &nbsp; &nbsp;A jornada do usuário da persona Marcos Marcondes tem o objetivo de mapear e compreender os momentos em que ele interage com os dados capturados pelo dispositivo IoT. Como especialista em simulações e análise de dados, Marcos busca utilizar o novo dispositivo de coleta de dados para otimizar as simulações e identificar fontes de ruído com precisão. A jornada destaca os pontos de contato de Marcos com o sistema, incluindo suas expectativas e sentimentos ao longo do processo, desde o recebimento dos dados coletados até a análise dos resultados das simulações e a identificação de padrões para melhorar a fidelidade dos modelos de simulação.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Descrição das fases da jornada do Marcos:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 1 - Recebimento dos Dados: Marcos recebe os dados provenientes do novo dispositivo de coleta em testes. Nesta fase inicial, ele está animado para utilizar esses novos dados em suas simulações. Espera que os dados tornem as simulações mais fiéis aos cenários reais. Seus pensamentos refletem otimismo: "Esses dados vão me ajudar no trabalho!". Ele recebe as informações com expectativa de qualidade e confiabilidade.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 2 - Treinamento dos Modelos: Marcos realiza o tratamento dos dados necessário para alimentar as simulações e, em seguida, alimenta os modelos de simulação com os novos dados coletados. Nesta fase, ele está ansioso para verificar se a qualidade das simulações melhorou. Seus pensamentos mostram preocupação construtiva: "Espero que os dados aumentem a efetividade das simulações." A confiança no processo cresce, mas a ansiedade ainda permeia suas ações.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 3 - Simulações: Marcos configura as simulações para diferentes cenários e executa as simulações virtuais com os novos dados. Comparando a simulação atual com as antigas, ele fica impressionado com a fidelidade das simulações para com a realidade. Seus pensamentos refletem satisfação: "A simulação parece mais realista agora!". O sentimento dominante é de impressão positiva e reconhecimento da melhoria na qualidade.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Fase 4 - Análise dos Resultados: Marcos analisa os resultados apontados pela nova simulação, compara com os dados históricos e identifica padrões de melhoria. Os resultados apresentam maior precisão que as simulações anteriores. Seu pensamento expressa confiança e visão de futuro: "Os resultados foram mais precisos que antes! Nos tornaremos referência em simulações realistas." Sente-se orgulhoso pelo resultado satisfatório e motivado para próximas etapas.
+
+&nbsp; &nbsp; &nbsp; &nbsp;**Responsabilidades:**
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Qualidade de Dados: Encarregada de garantir que o novo dispositivo de coleta transmita os dados com qualidade, respeitando o Teorema da Amostragem de Nyquist-Shannon para captura adequada dos dados. Deve implementar validações de integridade e procedimentos de calibração do dispositivo para assegurar a confiabilidade das informações coletadas.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Equipe de Documentação e Suporte: Encarregada de criar guias, tutoriais e documentação que auxiliem Marcos e outros usuários a compreender rapidamente as características dos dados coletados, reduzindo a curva de aprendizado.
 
 _Coloque aqui seu Storyboard:_
 
@@ -698,14 +755,70 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. `<br>`
 
-### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)
+### 3.4.2. Protótipo Físico do Projeto (offline)
+&nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro x), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
 
-_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
+<div align = "center">
+    <p>Quadro x - casos de teste do protótipo físico (offline)</p>
 
-| **#** | **Descrição**                               | **Pré-condição**          | **Procedimento de teste**                                                                                            | **Pós-condição/Resultado esperado**                                                                    | **Observações** (opcional) |
-| ----------- | --------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| 01          | ex. Verificação de conexão de rede bem-sucedida. | ex. O dispositivo está desligado. | ex. Ligue o dispositivo, aguarde alguns segundos e verifique se ele estabelece uma conexão bem-sucedida com a rede Wi-Fi. | ex. O LED verde indicador de conexão acende de forma contínua, sinalizando uma conexão bem-sucedida à rede. |                                    |
+| **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** |
+|------|---------------|-----------------|----------------------------|-------------------------------------|----------------|
+|01|Verificar inicialização do sistema|Protótipo ligado corretamente a uma fonte de energia, sensores, LED e LCD conectados corretamente|Ligar o protótipo e observar a sequência de boot inicial|O LED deve acender|Teste bem sucedido|
+|02|Teste de debounce do botão de trocar pista|Protótipo em funcionamento, botão conectado e configurado para alternar o tipo de pista|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve alternar o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas|Teste bem sucedido|
+|03|Teste de debounce do botão de confirmar pista|Protótipo em funcionamento normal, botão conectado e configurado para confirmar o tipo de pista selecionado|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve mostrar “Pista confirmada”|Teste bem sucedido|
+|04|Alternar tipo de pista (botão)|Sistema ativo, botão configurado corretamente|Pressionar o botão uma vez|LCD muda de “Paralelepípedos” para “pista lisa”|Teste bem sucedido|
+|05|Leitura de aceleração em repouso|Protótipo está em superfície plana e imóvel (ex.: uma mesa)|Observar leitura no LCD|LCD mostra aceleração próxima de 0 m/s²|Teste bem sucedido|
+|06|Leitura de aceleração moderada|Sistema em funcionamento normal e devidamente ligado|Mover o protótipo de modo lento para capturar variações em comparação ao caso de teste 5|LCD mostra aumento proporcional nos valores de aceleração|Teste bem sucedido|
+|07|Leitura de vibração|Protótipo ligado|Exercer pressão no piezoelétrico (falando próximo a ele, por exemplo)|LCD exibe valores de vibração adequados|Teste bem sucedido|
+|08|Cenário de falha – desconexão do acelerômetro|Sistema em funcionamento|Desconectar momentaneamente o acelerômetro|LCD exibe 0 m/s²|Teste com cenário de falha|
+|09|Cenário de falha – desconexão do piezoelétrico|Sistema em funcionamento|Desconectar momentaneamente o sensor piezoelétrico|LCD exibe 0 no valor de vibração|Teste com cenário de falha|
+|10|Cenário de falha – ruído elétrico (interferência)|Protótipo ligado próximo a fonte de ruído (ex.: fonte de computador)|Observar leituras no LCD durante interferência|Leituras não devem apresentar picos irreais ou travamentos; pequenas variações são aceitáveis|Teste com cenário de falha|
+|11|Teste de reinicialização|Sistema ativo e exibindo leituras normais|Desligar e religar o protótipo rapidamente|Sistema inicializa normalmente, LCD exibe tela inicial e sensores retomam leituras consistentes|Teste bem sucedido|
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div> <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Logo abaixo, estão registradas as imagens para cada caso de teste efetuado, com suas respectivas descrições:
+
+- Teste 1: nesse teste, verifica-se se há inicialização correta do sistema, o que é materializado no acender do LED.<br>
+
+<p align="center"> Figura x - Teste 1</p>
+<img src="../assets/casos-de-teste-sprint-2/caso-de-teste-1.jpeg">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 2: nesse teste, averigua-se se há debounce do botão de trocar pista. O LCD alterna o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas.<br>
+
+<p align="center"> Figura x - Teste 2</p>
+<img src="../assets/casos-de-teste-sprint-2/caso-de-teste-2.jpeg">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+- Teste 3: nesse teste, averigua-se se há debounce do botão de confirmar pista. O LCD mostra “Pista confirmada”. Para ver o vídeo do teste 3, <a href ="https://drive.google.com/file/d/1dRE6Pcm91XMKKNRPPO80T4Yh2CwRcOba/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 4: nesse teste, é verificado se, quando o botão de alterar pista for clicado, o LCD muda de “Paralelepípedos” para “pista lisa”. Para ver o vídeo do teste 4, <a href ="https://drive.google.com/file/d/1oHIbCd0XvMnPT3X4k6MY6NQPHeDaYbv9/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 5: nesse teste, verifica-se a leitura do acelerômetro com aceleração em repouso, com valores próximos a 0 m/s². Para ver o vídeo do teste 5, <a href ="https://drive.google.com/file/d/1sMWi5RLgRfV3uovfUGcQQbps9eaZZDwI/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0 m/s². Para ver o vídeo do teste 6, <a href ="https://drive.google.com/file/d/1y5tvqkG6vmqDjsZnMZdmrbbRGaLRRJa2/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 7: nesse teste, é verificado se a leitura do sensor piezoelétrico está ocorrendo normalmente. Para ver o vídeo do teste 7, <a href ="https://drive.google.com/file/d/1s_Ssu9Fzu_9BheKNd6D02OYAVvMW3ze-/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 8: nesse teste, verifica-se o cenário de desconexão do acelerômetro. Para ver o vídeo do teste 8, <a href ="https://drive.google.com/file/d/164J5WWgyLNXDq7s3codoY3xzPY_oGNJD/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 9: nesse teste, verifica-se o cenário de desconexão do piezoelétrico. Para ver o vídeo do teste 9, <a href ="https://drive.google.com/file/d/1gjYIFwkGVNrub01nZI7H9Tqv9-HJ8Pbv/view?usp=sharing">clique aqui</a><br><br>
+
+- Teste 10: nesse teste, verifica-se o comportamento do protótipo quando está ligado próximo a fontes de ruído. Para ver o vídeo do teste 10, <a href ="https://drive.google.com/file/d/1ngKACIncHmSVJegwmxZrF0bUezFh-pzb/view?usp=sharing">clique aqui</a>
+<br><br>
+
+- Teste 11: nesse teste, verifica-se o comportamento do sistema ao ser reiniciado.Para ver o vídeo do teste 11, <a href ="https://drive.google.com/file/d/1HDuJq6SMkLjXkvybAC4pj0hxGFrazq5K/view?usp=sharing">clique aqui</a><br>
+<br>
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
