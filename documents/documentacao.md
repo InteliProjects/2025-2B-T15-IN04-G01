@@ -667,7 +667,7 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 |01|Verificar inicialização do sistema|Protótipo ligado corretamente a uma fonte de energia, sensores, LED e LCD conectados corretamente|Ligar o protótipo e observar a sequência de boot inicial|O LED deve acender|Teste bem sucedido|
 |02|Teste de debounce do botão de trocar pista|Protótipo em funcionamento, botão conectado e configurado para alternar o tipo de pista|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve alternar o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas|Teste bem sucedido|
 |03|Teste de debounce do botão de confirmar pista|Protótipo em funcionamento normal, botão conectado e configurado para confirmar o tipo de pista selecionado|Pressionar o botão rapidamente diversas vezes (simulando bouncing)|O LCD deve mostrar “Pista confirmada”|Teste bem sucedido|
-|04|Alternar tipo de pista (botão)|Sistema ativo, botão configurado corretamente|Pressionar o botão uma vez|LCD muda de “pista lisa” para “pista de paralelepípedos”|Teste bem sucedido|
+|04|Alternar tipo de pista (botão)|Sistema ativo, botão configurado corretamente|Pressionar o botão uma vez|LCD muda de “Paralelepípedos” para “pista lisa”|Teste bem sucedido|
 |05|Leitura de aceleração em repouso|Protótipo está em superfície plana e imóvel (ex.: uma mesa)|Observar leitura no LCD|LCD mostra aceleração próxima de 0 m/s²|Teste bem sucedido|
 |06|Leitura de aceleração moderada|Sistema em funcionamento normal e devidamente ligado|Mover o protótipo de modo lento para capturar variações em comparação ao caso de teste 5|LCD mostra aumento proporcional nos valores de aceleração|Teste bem sucedido|
 |07|Leitura de vibração|Protótipo ligado|Exercer pressão no piezoelétrico (falando próximo a ele, por exemplo)|LCD exibe valores de vibração adequados|Teste bem sucedido|
@@ -698,7 +698,8 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 - Teste 3: nesse teste, averigua-se se há debounce do botão de confirmar pista. O LCD mostra “Pista confirmada”. Para ver o vídeo do teste 3, <a href ="https://drive.google.com/file/d/1dRE6Pcm91XMKKNRPPO80T4Yh2CwRcOba/view?usp=sharing">clique aqui</a>
 <br><br>
 
-- Teste 4: nesse teste, é verificado se, quando o botão de alterar pista for clicado, o LCD muda de “pista lisa” para “pista de paralelepípedos”.<br>
+- Teste 4: nesse teste, é verificado se, quando o botão de alterar pista for clicado, o LCD muda de “Paralelepípedos” para “pista lisa”. Para ver o vídeo do teste 4, <a href ="https://drive.google.com/file/d/1oHIbCd0XvMnPT3X4k6MY6NQPHeDaYbv9/view?usp=sharing">clique aqui</a><br>
+
 
 <p align="center"> Figura x - Teste 4</p>
 <img src="">
