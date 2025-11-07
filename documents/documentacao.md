@@ -497,6 +497,8 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ##### Eficiência de performance
 
+- Demanda do negócio: Garantir a captura e transmissão dos dados de maneira eficiente, para que o engenheiro de simulação possa usurfruir dos dados coletados.  
+
 ###### [RNF01] 
 
 &nbsp; &nbsp; &nbsp; &nbsp;O carregamento dos dados coletados pelo dispositivo deve ser realizado em até 1 minuto após o fim da realização do teste. 
@@ -519,6 +521,8 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 #### Segurança
 
+- Demanda do negócio: Atender as normas da LGPD previstas na seção 3.1.6, garantindo a proteção dos dados obtidos por meio do dispositivo. 
+
 ##### [RNF03]
 
 &nbsp; &nbsp; &nbsp; &nbsp; Os dados coletados durante o teste devem ser cripotografados antes de serem enviados para o servidor em núvem.  
@@ -529,6 +533,8 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 <br>
 
 #### Usabilidade
+
+- Garantir a facilidade do uso e da instalação do dispositivo, otimizando o tempo instalação e treinamento do dispositivo antes do início do teste. 
 
 ##### [RNF04]
 
@@ -555,7 +561,8 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 - Teste RNF01: Após a conclusão do teste, é ideal que o usuário esteja com a plataforma de visualização de dados pronta para uso. Uma das alternativas para verificar o funcionamento é recarregar a página de visualização de dados.
 - Teste RNF02: Tentar selecionar uma pista por meio dos botões disponíveis e cronometrar a resposta do display após apertar o botão de "confirmar".
 - Teste RNF03: Observar o comportamento dos dados após o fim do teste, acompanhando o trajeto deles até a nuvem e logo após, até a plataformade visualização de dados. 
-- 
+- Teste RNF04: Medir o espaço entre itens de lugares como o capô do veículo e outras localidades onde a solução pode ser colocada, antes de posicionar o dispositivo. 
+- Teste RNF05: Encaixaer o dispositivo nos lugares mais fáceis de serem acoplados.
 
 ### 3.3.3. Arquitetura da Solução (sprint 3)
 
