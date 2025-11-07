@@ -3,13 +3,14 @@
 ## Barbegazi
 
 #### Integrantes
-- <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Alessandra Nascimento Santos Sena</a>
-- <a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/">Isabela Rosati Peçanha</a>
-- <a href="https://www.linkedin.com/in/luana-de-jesus-lima/">Luana de Jesus Lima</a> 
-- <a href="https://www.linkedin.com/in/luizhinuy/">Luiz Felipe Paravatti Maciel Hinuy</a> 
-- <a href="https://www.linkedin.com/in/mariana-pereira-de-souza1/">Mariana Pereira de Souza</a>
-- <a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/">Paulo Vitor Barros de Almeida</a> 
-- <a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">Sarah Araujo Duarte</a>
+
+- <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"> Alessandra Nascimento Santos Sena </a>
+-  <a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/"> Isabela Rosati Peçanha </a> 
+- <a href="https://www.linkedin.com/in/luana-de-jesus-lima/"> Luana de Jesus Lima </a> 
+- <a href="https://www.linkedin.com/in/luizhinuy/"> Luiz Felipe Paravatti Maciel Hinuy </a>
+- <a href="https://www.linkedin.com/in/mariana-pereira-de-souza1/"> Mariana Pereira de Souza </a>
+- <a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/"> Paulo Vitor Barros de Almeida </a> 
+- <a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"> Sarah Araujo Duarte </a> 
 
 <img src="../assets/inteli.png">
 
@@ -27,37 +28,36 @@
 
 <br>
 
+# <a name="c1"></a> 1. Introdução
 
-# <a name="c1"></a>1. Introdução
-
-&nbsp; &nbsp; &nbsp; &nbsp;O Grupo Renault chegou ao Brasil em 1998 com a inauguração do Complexo Industrial Ayrton Senna, no Paraná, surgindo assim a divisão Renault Brasil uma empresa de grande porte, que se estabeleceu como uma marca de destaque no mercado nacional, tendo mais de 5,1 bilhões de reais em investimentos no Brasil entre 2021 e 2025, tendo o país como 2° maior mercado no mundo, perdendo apenas para França, segundo kick-off realizado com parceiro. 
+&nbsp; &nbsp; &nbsp; &nbsp;O Grupo Renault chegou ao Brasil em 1998 com a inauguração do Complexo Industrial Ayrton Senna, no Paraná, surgindo assim a divisão Renault Brasil uma empresa de grande porte, que se estabeleceu como uma marca de destaque no mercado nacional, tendo mais de 5,1 bilhões de reais em investimentos no Brasil entre 2021 e 2025, tendo o país como 2° maior mercado no mundo, perdendo apenas para França, segundo kick-off realizado com parceiro.
 
 &nbsp; &nbsp; &nbsp; &nbsp;A empresa com atuação na indústria automotiva conta com uma gama completa de veículos, destacando-se pela inovação e o pioneirismo em mobilidade elétrica no país. A mesma inclui em sua fabricação desde os carros híbridos aos manuais até sua divisão de veículos E-Tech (carros 100% elétricos), como Kwid E-Tech. Além disso, a companhia também conta com os serviços Renault On Demand,voltado ao aluguel de veículos a longo prazo e o Instituto Renault, voltado para ações socioambientais, colaborando com o desenvolvimento da sociedade, impactando mais de 940 mil pessoas ao longo de seus 14 anos de atuação nos eixos de inclusão e segurança (RENAULT DO BRASIL, 2025).
 
-&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, no presente projeto, o desafio proposto vem do interesse da empresa em oferecer aos seus clientes carros com menos ruídos, melhorando a experiência e a percepção de ruídos aos usuários. A demanda neste segmento vem sendo crescente após a vinda dos carros elétricos, desta forma, buscando antecipar-se dentro do mercado, a empresa busca aprimorar as métricas no momento do desenvolvimento de seus veículos, oferecendo mais qualidade ao seu cliente final. 
+&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, no presente projeto, o desafio proposto vem do interesse da empresa em oferecer aos seus clientes carros com menos ruídos, melhorando a experiência e a percepção de ruídos aos usuários. A demanda neste segmento vem sendo crescente após a vinda dos carros elétricos, desta forma, buscando antecipar-se dentro do mercado, a empresa busca aprimorar as métricas no momento do desenvolvimento de seus veículos, oferecendo mais qualidade ao seu cliente final.
 
 ## 1.1 Objetivos
 
 #### 1.1.1 Objetivos gerais
 
-&nbsp; &nbsp; &nbsp; &nbsp;A Renault Brasil possui como objetivo geral entregar qualidade e inovação mantendo o pioneirismo em conceitos, inovações em tecnologias e soluções para melhorar a dirigibilidade para seus clientes, investindo também em novas modalidades de vendas, créditos e garantias ampliadas beneficiando diretamente seus compradores. Além disso, a marca busca manter um compromisso com a sustentabilidade, reduzindo emissões no ciclo de vida dos veículos, preservando a flora local ao redor de suas fábricas e trabalhando na expansão da produção de carros elétricos. 
+&nbsp; &nbsp; &nbsp; &nbsp;A Renault Brasil possui como objetivo geral entregar qualidade e inovação mantendo o pioneirismo em conceitos, inovações em tecnologias e soluções para melhorar a dirigibilidade para seus clientes, investindo também em novas modalidades de vendas, créditos e garantias ampliadas beneficiando diretamente seus compradores. Além disso, a marca busca manter um compromisso com a sustentabilidade, reduzindo emissões no ciclo de vida dos veículos, preservando a flora local ao redor de suas fábricas e trabalhando na expansão da produção de carros elétricos.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Com o projeto, a empresa possui como principal objetivo geral melhorar os custos de produção no momento de realizar os testes para identificação de ruídos, buscando aprimorar a experiência de seus clientes e entregando carros com menos barulhos, mantendo seus índices de qualidade, reputação e fidelização de seu público. 
+&nbsp; &nbsp; &nbsp; &nbsp;Com o projeto, a empresa possui como principal objetivo geral melhorar os custos de produção no momento de realizar os testes para identificação de ruídos, buscando aprimorar a experiência de seus clientes e entregando carros com menos barulhos, mantendo seus índices de qualidade, reputação e fidelização de seu público.
 
 #### 1.1.2 Objetivos específicos
 
-- **Diminuição dos ruídos presentes em seus veículos:**  a empresa busca uma solução capaz de auxiliar de forma efetiva no momento de identificação desses ruídos durante a produção, permitindo entregar produtos com menos barulhos conforme a demanda atual do mercado. 
-- **Agregar valor ao produto final e para o cliente:** visando manter a fidelidade de seus atuais clientes, identificar os ruídos no momento de produção permite entregar um produto final de maior qualidade de acordo com o esperado pelos clientes e o mercado do qual a empresa se encontra. 
-- **Manter-se competitivo no mercado em relação a outras marcas:** a empresa busca manter-se relevante no mercado, competindo diretamente com outras marcas em relação ao tratamento de ruídos em veículos. 
-
-- **Otimizar o tempo de teste de ruídos no momento da produção:** diminuição dos custos de produção e manutenção de seus veículos em comparação a simulações já realizadas pela empresa, de modo que aproxime os testes virtuais se aproximem dos reais. 
+- **Diminuição dos ruídos presentes em seus veículos:**  a empresa busca uma solução capaz de auxiliar de forma efetiva no momento de identificação desses ruídos durante a produção, permitindo entregar produtos com menos barulhos conforme a demanda atual do mercado.
+- **Agregar valor ao produto final e para o cliente:** visando manter a fidelidade de seus atuais clientes, identificar os ruídos no momento de produção permite entregar um produto final de maior qualidade de acordo com o esperado pelos clientes e o mercado do qual a empresa se encontra.
+- **Manter-se competitivo no mercado em relação a outras marcas:** a empresa busca manter-se relevante no mercado, competindo diretamente com outras marcas em relação ao tratamento de ruídos em veículos.
+- **Otimizar o tempo de teste de ruídos no momento da produção:** diminuição dos custos de produção e manutenção de seus veículos em comparação a simulações já realizadas pela empresa, de modo que aproxime os testes virtuais se aproximem dos reais.
 
 ## 1.2 Proposta da solução
-&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão apresentados em uma plataforma as a service para a equipe de engenharia da Renault, de modo que esta possa iniciar a criação de um banco de dados para melhoria no desenvolvimento de seus produtos. 
+
+&nbsp; &nbsp; &nbsp; &nbsp;Com base nos objetivos especificados na seção anterior, a solução proposta consiste em um sistema de IoT (Internet of Things) que adquire e transmite dados de aceleração e força referentes ao processo de teste de Squeak and Rattle (S&R) realizado pela Renault. Além disso, esses mesmos dados serão apresentados em uma plataforma as a service para a equipe de engenharia da Renault, de modo que esta possa iniciar a criação de um banco de dados para melhoria no desenvolvimento de seus produtos.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o sistema será composto por três partes principais:
 
-- camada de sensoriamento: composta por acelerômetros e sensores piezoelétricos para capturar os sinais dinâmicos durante os testes em diferentes pistas; 
+- camada de sensoriamento: composta por acelerômetros e sensores piezoelétricos para capturar os sinais dinâmicos durante os testes em diferentes pistas;
 - camada do microcontrolador ESP32: responsável por enviar os dados obtidos pelos sensores à plataforma via protocolo MQTT;
 - camada de armazenamento e monitoramento: receberá, organizará e disponibilizará tais dados para análises posteriores.
 
@@ -70,11 +70,12 @@
 &nbsp; &nbsp; &nbsp; &nbsp;Ademais, tal análise auxilia significativamente na comparação entre simulações e realidade, enfatizando divergências e possibilitando ajustes nos modelos virtuais utilizados nos projetos da empresa automotiva mencionada. Com isso, a solução proposta atenua os riscos de falhas no que diz respeito a ruídos nos veículos da Renault antes da produção em larga escala, o que gera menores custos de manutenção à companhia.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Por fim, menciona-se que os principais diferenciais desta solução são a capacidade de reduzir consideravelmente os ruídos nos veículos antes mesmo destes serem comercializados em larga escala por meio de sua identificação precoce; melhoria da experiência do usuário final, uma vez que a detecção prévia e atenuação antecipada de ruídos indesejáveis gera conforto e confiabilidade aos clientes Renault; e a otimização do ciclo de desenvolvimento na engenharia da empresa, a qual terá informações objetivas que, de fato, orientarão ajustes de componentes e de testes, montagem e materiais ainda na fase de protótipo dos veículos.
-# <a name="c2"></a>2. Metodologia (sprint 3)
+
+# `<a name="c2"></a>`2. Metodologia (sprint 3)
 
 _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
 
-# <a name="c3"></a>3. Desenvolvimento e Resultados 
+# `<a name="c3"></a>`3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
@@ -86,8 +87,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp;&nbsp;&nbsp;&nbsp;O modelo de negócios da Renault Brasil é fundamentado na inovação, sustentabilidade e adaptação às tendências globais de mobilidade. A companhia opera com foco em rentabilidade, priorizando o lançamento de veículos utilitários, SUVs e elétricos, como o Kardian e o Kwid E-Tech, apostando em tecnologias limpas para responder à crescente demanda por soluções descarbonizadas. Desde 2021, a empresa aplica o plano estratégico chamado “Renaulution”, que conta com as etapas de "Ressureição", "Renovação" e "Revolução", a fim de ampliar a margem de lucro, fortalecer a atuação em segmentos de alto valor e consolidar práticas ESG, incluindo ações de inclusão e projetos ambientais, como energia limpa e redução de resíduos nas operações. Ademais, o plano também expandiu a presença da Renault Brasil e do Grupo Renault ao reforçar marcas como Alpine, voltada a esportivos elétricos e inovação tecnológica, e Mobilize, dedicada a novos modelos de negócio em mobilidade, energia e dados. Essa estratégia busca agregar valor por meio da eficiência operacional, redução de custos e adoção de tecnologias limpas, estabelecendo metas ambiciosas de lucro, eletrificação e neutralidade de carbono. Com cada unidade - Renault, Alpine, Mobilize, Dacia e LADA - assumindo uma identidade própria e missão específica, o grupo consolida um ecossistema global que coloca a inovação, a sustentabilidade e a mobilidade do futuro no centro de sua atuação.
 
-
-#### 3.1.1.2. Competidores 
+#### 3.1.1.2. Competidores
 
 &nbsp;&nbsp;&nbsp;&nbsp;A Renault Brasil atua no setor da indústria automotiva, competindo com empresas como Fiat (Stellantis), Volkswagen e Chevrolet (GM). A Fiat se destaca com seu modelo de negócios focado na liderança de mercado em segmentos de alto volume. Ela compete diretamente com o Renault Kwid através do seu modelo de entrada, o Mobi, e posiciona seus SUVs compactos, Pulse e Fastback, contra o novo Renault Kardian e o Duster. No segmento de picapes, a Fiat domina com a Strada (compacta) e a Toro (intermediária), esta última concorrendo diretamente com a Renault Oroch. A Volkswagen, por sua vez, concentra seus esforços em plataformas globais robustas (MQB). Seu principal hatchback, o Polo, compete na mesma categoria do Renault Stepway, enquanto seus SUVs T-Cross e Nivus são concorrentes diretos do Renault Duster e do Kardian, respectivamente. Por fim, a Chevrolet (GM) se especializa em conectividade avançada (como o sistema OnStar). Seus campeões de venda, Onix (hatch) e Onix Plus (sedan), concorrem com as linhas Stepway e Logan da Renault. No segmento de SUVs, o Chevrolet Tracker disputa o mesmo público do Renault Duster, e sua picape intermediária, a Montana, é uma rival direta da Renault Oroch.
 
@@ -103,7 +103,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <p>Figura 1 - Análise das 5 forças de Porter </p>
 
-   <img src="../assets/5forcas.png" width="80%">
+<img src="../assets/5forcas.png" width="80%">
 
 <p>Fonte: material produzido pelos autores (2025).</p>
 
@@ -134,6 +134,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp; &nbsp; &nbsp; &nbsp;A análise das cinco forças de Porter evidencia que a Renault atua em um setor altamente competitivo e de inovação intensa. Apesar das ameaças de novos entrantes e produtos substitutos, a empresa possui vantagens estratégicas sustentadas por escala global, recursos tecnológicos e alianças industriais estratégicas. Contudo, a manutenção de sua competitividade dependerá da inovação contínua, da resiliência na cadeia de suprimentos e da capacidade de oferecer soluções de mobilidade que atendam às novas demandas sociais, tecnológicas e ambientais.
 
 ### 3.1.2. Análise SWOT
+
 &nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura 2.
 
 <div align = "center">
@@ -144,46 +145,55 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 <br>
 
 #### Forças:
+
 - Presença global -> A Renault é uma empresa com uma forte presença internacional, ocupando mercados automotivos importantes, especialmente o europeu, onde ela possui um market share de 11,9% (REUTERS, 2025). Dessa forma, sua consolidação no mercado internacional garante visibilidade e estabilidade para a marca.
-- Parcerias significativas -> Desde 1999, a aliança Renault-Nissan fortaleceu a posição das empresas no mercado, beneficiando fortemente as duas. 
+- Parcerias significativas -> Desde 1999, a aliança Renault-Nissan fortaleceu a posição das empresas no mercado, beneficiando fortemente as duas.
 - Boa reputação e credibilidade -> A empresa está em funcionamento há 126 anos, tendo construído ao longo dos anos uma marca sólida e confiável.
 
 #### Fraquezas:
+
 - Dependência do mercado europeu -> A maior parte das vendas da Renault está concentrada em países da Europa (REUTERS, 2025). Isso a torna vulnerável às crises e oscilações econômicas europeias.
 - Recalls abalando a imagem da empresa -> A ocorrência de diversos recalls nos últimos anos tem abalado a boa imagem da empresa quanto à qualidade. Além disso, esse acontecimento gera custos adicionais de correção para a empresa que devem ser evitados.
 - Ausência de presença relevante no mercado da Ásia e América do Norte -> A empresa possui presença baixa em países das Américas e Ásia, tendo destaque somente no Brasil, Índia e Coreia do Sul (únicos países das Américas e Ásia dentro dos 15 maiores mercados da Renault). Países com importantes mercados dentro dessas regiões não estão sendo aproveitados. A ausência de atuação significativa em países como Estados Unidos e China, por exemplo, pode ser uma fragilidade competitiva, já que esses países representam os dois maiores mercados automotivos do mundo.
 
 #### Oportunidades:
+
 - Crescimento em mercados emergentes -> Devido ao crescimento das economias, a demanda por automóveis está aumentando em regiões como Índia, no Sudeste Asiático e na África. A Renault poderia se aproveitar desse cenário para ampliar ainda mais sua presença e consolidar novos mercados.
 - Expansão para carros híbridos -> Com o crescimento da importância dada à mobilidade sustentável, a empresa vem ampliando sua oferta de veículos elétricos, atualmente com 3 modelos principais. No entanto, investimentos em carros híbridos, por exemplo, poderiam ampliar a gama de perfis de clientes atingidos pela marca. Assim, atingindo também aqueles que buscam os benefícios da tecnologia elétrica, mas que ainda valorizam os motores a combustão.
 - Parcerias em tecnologia de baterias para veículos elétricos -> A parceria com empresas especializadas em baterias e tecnologias de energia limpa pode reduzir custos de produção e aumentar a eficiência na produção de veículos elétricos, fortalecendo ainda mais a competitividade da marca.
 
 #### Ameaças:
+
 - Mercado com muitos competidores -> O setor automotivo atualmente é bastante saturado, com diversas grandes marcas oferecendo produtos semelhantes. Assim, com a competição voraz, a busca pela diferenciação por inovação é essencial.
 - Pressão por alternativas ambientalmente amigáveis -> A pressão por veículos ambientalmente amigáveis tem aumentado cada vez mais. Isso pode gerar custos adicionais à empresa de adaptação. Porém, ao mesmo tempo, se a Renault optar por ir contra esse fluxo, pode acabar perdendo parte de sua competitividade no mercado.
 - Tendência de aumento de preço no mercado de commodities -> A tendência de alta nos preços das matérias-primas como aço, alumínio e lítio ataca diretamente o custo na cadeia produtiva dos veículos, afetando o custo de produção e consequentemente as margens de lucro e competitividade dos preços.
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida	
+### 3.1.3. Descrição da Solução a ser Desenvolvida
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
-&nbsp;&nbsp;&nbsp;&nbsp; Recentemente, carros elétricos vêm se tornando cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional tiveram problemas atrelados ao barulho que seus veículos faziam, já que o ruído se tornou um fator de desconforto perceptível ao consumidor. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; Recentemente, carros elétricos vêm se tornando cada vez mais populares no meio automobilístico, com isso é de conhecimento geral a vontade da população de obter este item de grande estima. A partir desse momento, marcas com foco em carros a combustível e motor convencional tiveram problemas atrelados ao barulho que seus veículos faziam, já que o ruído se tornou um fator de desconforto perceptível ao consumidor.
 
 &nbsp;&nbsp;&nbsp;&nbsp; O problema a ser resolvido para a Renault se relaciona ao conceito de Squeak and Rattle, que seria a forma que objetos se chocam ou se atritam, gerando ruído, ruído esse presente na forma como os materiais se comportam em conjunto quando o carro se movimenta em diferentes pistas, impactando diretamente a experiência do usuário final e a percepção de qualidade do produto.
 
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
+
 &nbsp;&nbsp;&nbsp;&nbsp; A solução proposta seria o desenvolvimento de um dispositivo IoT,  capaz de auxiliar os engenheiros de simulação e pilotos de teste, nos testes de Squeak and Rattle. O objetivo dessa solução é estar no carro durante os testes, e conseguir captar vibrações durante a realização do mesmo,com auxílio de diversos sensores, para a detecção de possíveis ruídos que possam contribuir negativamente para a experiência do usuário.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Esses objetos visam garantir melhorias no produto final entregue ao cliente, e a valorização do insumo conquistado, permitindo os carros da Renault mesmo com motor híbrido ou convencional, se assimilarem a carros que não emitem ou emitem pouco barulho.
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
+
 &nbsp;&nbsp;&nbsp;&nbsp; A proposta da solução deve ser utilizada de algumas formas distintas para atingir o resultado esperado. Durante os testes de Squeak and Rattle pelos pilotos de teste, deve se utilizar a solução física o hardware para a coleta de informações relevantes para o banco de dados, permitindo ao engenheiro de simulação ter acesso a essas informações a partir de uma referência gráfica, para a implementação de melhorias nos testes e feedbacks referentes a possíveis barulhos identificados facilitando a melhora do produto final.
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
-&nbsp;&nbsp;&nbsp;&nbsp; Como já elucidado nos textos acima, esse problema tem como cerne a grande popularização dos carros elétricos no Brasil,por isso, carros que fazem muito barulho, principalmente os incômodos, têm sido deixados de lado como escolha de compra da população.Portanto, os benefícios finais estão diretamente relacionados a duas personas principais: a Renault e o cliente final. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; Como já elucidado nos textos acima, esse problema tem como cerne a grande popularização dos carros elétricos no Brasil,por isso, carros que fazem muito barulho, principalmente os incômodos, têm sido deixados de lado como escolha de compra da população.Portanto, os benefícios finais estão diretamente relacionados a duas personas principais: a Renault e o cliente final.
 
 &nbsp;&nbsp;&nbsp;&nbsp; A Renault é beneficiada ao oferecer um produto cujo desempenho sonoro causa pouco ou nenhum incômodo ao consumidor, agregando valor à marca e aprimorando a experiência de uso. Além disso, há redução de custos com eventuais defeitos crônicos de montagem, que poderiam gerar recolhimentos e retrabalhos, bem como economia nos testes finais de homologação, realizados por órgãos reguladores e que demandam investimentos significativos por parte da empresa.Já o cliente final usufrui de um produto que atende plenamente às suas expectativas, oferecendo maior conforto, qualidade e satisfação.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
+
 &nbsp;&nbsp;&nbsp;&nbsp; O critério de sucesso da solução será a identificação precisa de ruídos no interior e exterior do veículo, proporcionando à Renault a possibilidade de intervenção e aprimoramento do produto final. Ou seja, o dispositivo deve captar com sucesso as vibrações presentes nos testes de Squeak and Rattle, que se caracterizam como ruídos-problema, auxiliando no mapeamento desses empecilhos ou possíveis falhas que possam gerar desconforto ao usuário final, além de retrabalhos e custos adicionais para a Renault.
 
 &nbsp;&nbsp;&nbsp;&nbsp; As métricas utilizadas para avaliação serão baseadas em parâmetros físicos coletados durante os testes, conforme descrito no TAPI, como aceleração (A × t) e força (F × t). Esses dados permitirão quantificar a intensidade e a frequência das vibrações, tornando possível identificar de forma mais precisa a origem dos ruídos. A partir dessas medições, será possível avaliar a eficiência na identificação dos ruídos, a redução de custos de retrabalho, a otimização do tempo de produção e o mapeamento detalhado dos pontos críticos. Assim, o projeto possibilita o uso mais eficiente dos recursos e contribui para o aprimoramento contínuo dos processos da Renault.
@@ -204,14 +214,14 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
     <p>Quadro 1 - Proposta de Valor e Perfil do Cliente</p>
 </div>
 
-| Proposta de Valor (Solução) | Perfil do Cliente (Necessidade) |
-| :--- | :--- |
-| **1. Criadores de Ganho** | **1. Ganhos (Benefícios Desejados)** |
-| - Aumenta a velocidade de lançamento de novos modelos sem comprometer a qualidade.<br>- Gera aprendizado contínuo com base em dados reais.<br>- Posiciona a Renault como pioneira na aplicação de IoT. | - Veículos mais silenciosos e refinados.<br>- Aumento da precisão e confiabilidade das simulações virtuais.<br>- Redução de custos e tempo ao substituir testes físicos por virtuais. |
-| **2. Produtos e Serviços** | **2. Tarefas do Cliente (Jobs)** |
-| - Sistema IoT embarcado capaz de coletar dados dinâmicos (aceleração e força). | - Identificar e eliminar barulhos S&R (Squeak & Rattle) nos veículos antes do lançamento.<br>- Integrar dados reais às simulações virtuais ("e-line").<br>- Substituir parte dos testes físicos por simulações digitais. |
-| **3. Analgésicos (Aliviadores de Dor)** | **3. Dores (Pontos de Frustração)** |
-| - Redução de custos e tempo de desenvolvimento ao substituir testes físicos.<br>- Aumento da confiabilidade e previsibilidade de testes virtuais.<br>- Melhoria na percepção de qualidade ao realizar testes mais precisos e eficazes. | - Ineficiência e alto custo dos testes físicos.<br>- Falta de dados reais para realizar simulações virtuais.<br>- Prejuízos à marca devido a ruídos não identificados. |
+| Proposta de Valor (Solução)                                                                                                                                                                                                                       | Perfil do Cliente (Necessidade)                                                                                                                                                                                                          |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Criadores de Ganho**                                                                                                                                                                                                                     | **1. Ganhos (Benefícios Desejados)**                                                                                                                                                                                              |
+| - Aumenta a velocidade de lançamento de novos modelos sem comprometer a qualidade.`<br>`- Gera aprendizado contínuo com base em dados reais.`<br>`- Posiciona a Renault como pioneira na aplicação de IoT.                                  | - Veículos mais silenciosos e refinados.`<br>`- Aumento da precisão e confiabilidade das simulações virtuais.`<br>`- Redução de custos e tempo ao substituir testes físicos por virtuais.                                     |
+| **2. Produtos e Serviços**                                                                                                                                                                                                                   | **2. Tarefas do Cliente (Jobs)**                                                                                                                                                                                                   |
+| - Sistema IoT embarcado capaz de coletar dados dinâmicos (aceleração e força).                                                                                                                                                                  | - Identificar e eliminar barulhos S&R (Squeak & Rattle) nos veículos antes do lançamento.`<br>`- Integrar dados reais às simulações virtuais ("e-line").`<br>`- Substituir parte dos testes físicos por simulações digitais. |
+| **3. Analgésicos (Aliviadores de Dor)**                                                                                                                                                                                                      | **3. Dores (Pontos de Frustração)**                                                                                                                                                                                              |
+| - Redução de custos e tempo de desenvolvimento ao substituir testes físicos.`<br>`- Aumento da confiabilidade e previsibilidade de testes virtuais.`<br>`- Melhoria na percepção de qualidade ao realizar testes mais precisos e eficazes. | - Ineficiência e alto custo dos testes físicos.`<br>`- Falta de dados reais para realizar simulações virtuais.`<br>`- Prejuízos à marca devido a ruídos não identificados.                                                   |
 
 <div align = "center">
     <p>Fonte: material produzido pelos autores (2025).</p>
@@ -228,6 +238,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 </div>
 
 ### 3.1.5. Matriz de Riscos
+
 &nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura 4.
 
 <div align = "center">
@@ -242,19 +253,20 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 <div align = "center">
     <p>Quadro 2 - análise dos riscos - ameaças</p>
 
-| **Número do risco** | **Ameaças** | **Descrição e análise do risco** | **Plano de ação** |
-|----------|----------|----------|----------|
-|1|Dificuldade de alinhamento entre equipe e parceiro (no caso, a Renault)|Como o projeto envolve dois segmentos distintos (acadêmico e automotivo), há diferenças de ritmo e linguagem. Nesse sentido, falhas de comunicação ou desalinhamento de expectativas podem causar atrasos ou retrabalho.| Anotar dúvidas e questões que surgem ao longo das sprints para que elas sejam sanadas pelo parceiro, a fim de que haja constante alinhamento de comunicação entre os stakeholders.|
-|2|Atraso na entrega do projeto final|Como o projeto envolve dois segmentos distintos (acadêmico e automotivo), há diferenças de ritmo e linguagem. Nesse sentido, falhas de comunicação ou desalinhamento de expectativas podem causar atrasos ou retrabalho.| Reavaliar os prazos e tamanhos das tarefas, ajustando-os com margens de contingência e priorização de atividades que demandam maior esforço, assegurando acompanhamento contínuo e comunicação assertiva entre a equipe.|
-|3|Sobrecarga ou subdimensionamento das tarefas por parte da equipe|Basicamente, o alto acúmulo de tarefas por parte de membros específicos da equipe pode gerar atrasos e baixa produtividade no contexto do projeto.| Criar um volume de tasks a cada sprint planning para que seja claro e transparente o quanto de horas estimadas cada membro da equipe irá trabalhar, a fim de evitar concentração de trabalho em poucas pessoas.|
-|4|Falta de dados suficientes para a análise final dos testes de Squeak and Rattle|Neste caso, há dependência de fatores externos como o uso de um veículo para teste e de pistas com diferentes relevos. Desse modo, caso os testes do projeto não produzam a quantidade deseja pelo parceiro para as análises entre simulações já feitas pela Renault e testes reais (objetos deste projeto), a análise final pode ser inconclusiva, não atendendo às expectativas da Renault| Planejar testes em múltiplas datas, monitorando aquisição de dados em tempo real, validando sensores antes do teste.|
-|5|Problemas de conectividade e transmissão de dados|Interrupções no WI-FI ou falhas na transmissão MQTT podem acarretar perdas de dados durante os testes do projeto, de modo a não gerar o objetivo final esperado pela equipe e pela Renault| Validar previamente a força da rede e o monitoramento em tempo real dos dados, além de garantir a redundância do armazenamento dos dados (salvar localmente) em caso de falhas.|
-|6|Alterações de requisitos pelo parceiro|Mudanças inesperadas no que tange aos requisitos funcionais e não funcionais do projeto por parte da Renault podem gerar ajustes adicionais no protótipo, na coleta e no armazenamento de dados, o que impactaria diretamente no cronograma de trabalho.| Estabelecer requisitos claros desde a primeira sprint com base no Termo de Abertura de Projeto Inteli (TAPI) e validação constante com a Renault durante as sprint reviews, além de priorizar tarefas críticas e realocar recursos e energia para atender a novos critérios que, de fato, sejam relevantes e dentro do escopo do projeto.|
-
+| **Número do risco** | **Ameaças**                                                               | **Descrição e análise do risco**                                                                                                                                                                                                                                                                                                                                                               | **Plano de ação**                                                                                                                                                                                                                                                                                                                      |
+| -------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1                          | Dificuldade de alinhamento entre equipe e parceiro (no caso, a Renault)          | Como o projeto envolve dois segmentos distintos (acadêmico e automotivo), há diferenças de ritmo e linguagem. Nesse sentido, falhas de comunicação ou desalinhamento de expectativas podem causar atrasos ou retrabalho.                                                                                                                                                                           | Anotar dúvidas e questões que surgem ao longo das sprints para que elas sejam sanadas pelo parceiro, a fim de que haja constante alinhamento de comunicação entre os stakeholders.                                                                                                                                                         |
+| 2                          | Atraso na entrega do projeto final                                               | Como o projeto envolve dois segmentos distintos (acadêmico e automotivo), há diferenças de ritmo e linguagem. Nesse sentido, falhas de comunicação ou desalinhamento de expectativas podem causar atrasos ou retrabalho.                                                                                                                                                                           | Reavaliar os prazos e tamanhos das tarefas, ajustando-os com margens de contingência e priorização de atividades que demandam maior esforço, assegurando acompanhamento contínuo e comunicação assertiva entre a equipe.                                                                                                                |
+| 3                          | Sobrecarga ou subdimensionamento das tarefas por parte da equipe                 | Basicamente, o alto acúmulo de tarefas por parte de membros específicos da equipe pode gerar atrasos e baixa produtividade no contexto do projeto.                                                                                                                                                                                                                                                    | Criar um volume de tasks a cada sprint planning para que seja claro e transparente o quanto de horas estimadas cada membro da equipe irá trabalhar, a fim de evitar concentração de trabalho em poucas pessoas.                                                                                                                             |
+| 4                          | Falta de dados suficientes para a análise final dos testes de Squeak and Rattle | Neste caso, há dependência de fatores externos como o uso de um veículo para teste e de pistas com diferentes relevos. Desse modo, caso os testes do projeto não produzam a quantidade deseja pelo parceiro para as análises entre simulações já feitas pela Renault e testes reais (objetos deste projeto), a análise final pode ser inconclusiva, não atendendo às expectativas da Renault | Planejar testes em múltiplas datas, monitorando aquisição de dados em tempo real, validando sensores antes do teste.                                                                                                                                                                                                                        |
+| 5                          | Problemas de conectividade e transmissão de dados                               | Interrupções no WI-FI ou falhas na transmissão MQTT podem acarretar perdas de dados durante os testes do projeto, de modo a não gerar o objetivo final esperado pela equipe e pela Renault                                                                                                                                                                                                          | Validar previamente a força da rede e o monitoramento em tempo real dos dados, além de garantir a redundância do armazenamento dos dados (salvar localmente) em caso de falhas.                                                                                                                                                             |
+| 6                          | Alterações de requisitos pelo parceiro                                         | Mudanças inesperadas no que tange aos requisitos funcionais e não funcionais do projeto por parte da Renault podem gerar ajustes adicionais no protótipo, na coleta e no armazenamento de dados, o que impactaria diretamente no cronograma de trabalho.                                                                                                                                             | Estabelecer requisitos claros desde a primeira sprint com base no Termo de Abertura de Projeto Inteli (TAPI) e validação constante com a Renault durante as sprint reviews, além de priorizar tarefas críticas e realocar recursos e energia para atender a novos critérios que, de fato, sejam relevantes e dentro do escopo do projeto. |
 
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
+
+
 
 
 &nbsp; &nbsp; &nbsp; &nbsp;Já descrição detalhada das oportunidades está no quadro 3.
@@ -262,18 +274,20 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 <div align = "center">
     <p>Quadro 3 - análise dos riscos - oportunidades</p>
 
-| **Número da oportunidade** | **Oportunidade** | **Descrição e análise da oportunidade** |
-|----------|----------|----------|
-|1|Parceria direta com a Renault, uma das maiores montadoras de carros presentes no Brasil|O envolvimento direto e participativo da Renault no projeto assegura maior suporte técnico e validação industrial referente conhecimento de domínio do setor automotivo. Tal aspecto pode possibilitar continuidade ao projeto (com iterações) e fortalecimento institucional entre equipe, Inteli e Renault.|
-|2|Expansão do projeto para outros segmentos de veículos|Com o vigente projeto, há a possibilidade de aprimorá-lo para inserção em outros mercados de veículos, como por exemplo o de motocicletas.
-|3|Tornar-se referência nacional no processo de detecção de ruídos no setor automotivo |Projetos como este são novos no mercado, ou seja, representam um oceano azul nesse sentido.|
-|4|Capacidade de integração com outras tecnologias|Além de IoT, o vigente projeto pode utilizar outras tecnologias emergentes da indústria 4.0, como machine learning para previsão de ruídos|
+| **Número da oportunidade** | **Oportunidade**                                                                  | **Descrição e análise da oportunidade**                                                                                                                                                                                                                                                                    |
+| --------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1                                 | Parceria direta com a Renault, uma das maiores montadoras de carros presentes no Brasil | O envolvimento direto e participativo da Renault no projeto assegura maior suporte técnico e validação industrial referente conhecimento de domínio do setor automotivo. Tal aspecto pode possibilitar continuidade ao projeto (com iterações) e fortalecimento institucional entre equipe, Inteli e Renault. |
+| 2                                 | Expansão do projeto para outros segmentos de veículos                                 | Com o vigente projeto, há a possibilidade de aprimorá-lo para inserção em outros mercados de veículos, como por exemplo o de motocicletas.                                                                                                                                                                     |
+| 3                                 | Tornar-se referência nacional no processo de detecção de ruídos no setor automotivo | Projetos como este são novos no mercado, ou seja, representam um oceano azul nesse sentido.                                                                                                                                                                                                                        |
+| 4                                 | Capacidade de integração com outras tecnologias                                       | Além de IoT, o vigente projeto pode utilizar outras tecnologias emergentes da indústria 4.0, como machine learning para previsão de ruídos                                                                                                                                                                      |
 
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
 
-### 3.1.6. Política de Privacidade de acordo com a LGPD 	
+
+
+### 3.1.6. Política de Privacidade de acordo com a LGPD
 
 &nbsp; &nbsp; &nbsp; &nbsp;A elaboração de uma política de privacidade fundamenta-se na necessidade de assegurar a proteção de dados pessoais de usuários, especialmente diante dos riscos associados ao uso indevido ou inadequado das informações obtidas por meios digitais, uma vez que o meio tecnológico se faz dinâmico e apresenta frequentes transformações no ambiente digital, torna-se indeclinável a adoção de diretrizes que asseverem a segurança e a transparência no tratamento de dados. No contexto brasileiro, a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), sancionada em agosto de 2018 estabelece princípios, obrigações e direitos relacionados ao tratamento de dados pessoais, disciplinando assim sua coleta, armazenamento e compartilhamento, sobretudo em cenários quais o titular das informações não possui plena ciência sobre o uso dos seus dados.
 
@@ -285,7 +299,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 #### 3.1.6.2 Informações sobre o tratamento de dados
 
-&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados a partir dos componentes informados na [seção 3.1.6.4](#c7) e transmitidos para a plataforma de armazenamento em nuvem via protocolo MQTT. 
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados a partir dos componentes informados na [seção 3.1.6.4](#c7) e transmitidos para a plataforma de armazenamento em nuvem via protocolo MQTT.
 
 #### 3.1.6.3 Quais são os dados coletados
 
@@ -298,25 +312,25 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 - Data de execução do teste.
 - Conexão com rede Wi-Fi.
 
-#### <a name="c7"></a>3.1.6.4 Onde os dados são coletados
+#### `<a name="c7"></a>`3.1.6.4 Onde os dados são coletados
 
-&nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes: 
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes:
 
 - Acelerômetro: dados de aceleração.
 - Sensor Piezoelétrico: capta dados de energia mecânica (como força e vibração) e a converte em energia elétrica.
-- ESP32: conexão Wi-Fi. 
+- ESP32: conexão Wi-Fi.
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão utilizados unicamente para a análise do desempenho das peças do veículo escolhido para teste, não tendo assim outra finalidade a não ser esta.
 
-#### 3.1.6.6 Onde os dados ficam armazenados 
+#### 3.1.6.6 Onde os dados ficam armazenados
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados em uma plataforma de armazenamento em nuvem.
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
 
-&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados de outubro à dezembro de 2025, enquanto a solução ainda estiver em desenvolvimento. 
+&nbsp; &nbsp; &nbsp; &nbsp;Os dados coletados serão armazenados de outubro à dezembro de 2025, enquanto a solução ainda estiver em desenvolvimento.
 
 #### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
 
@@ -324,67 +338,67 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
 
-&nbsp; &nbsp; &nbsp;Os dados coletados por meio da solução Barbegazi serão compartilhados apenas com o escritório de projetos da rede Inteli e os stakeholders do projeto. 
+&nbsp; &nbsp; &nbsp;Os dados coletados por meio da solução Barbegazi serão compartilhados apenas com o escritório de projetos da rede Inteli e os stakeholders do projeto.
 
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
 
-&nbsp; &nbsp; &nbsp;Para a realização das medidas de segurança do projeto Barbegazi, adotamos as técnicas organizacionais necessárias ao caso atual. Dentre essas medidas está o método de transmissão de dados (Protocolo MQTT), além de estarem armazenados em uma plataforma em nuvem. Garantindo assim a segurança dos dados coletados por meio da solução desenvolvida.  
+&nbsp; &nbsp; &nbsp;Para a realização das medidas de segurança do projeto Barbegazi, adotamos as técnicas organizacionais necessárias ao caso atual. Dentre essas medidas está o método de transmissão de dados (Protocolo MQTT), além de estarem armazenados em uma plataforma em nuvem. Garantindo assim a segurança dos dados coletados por meio da solução desenvolvida.
 
 #### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
 
-&nbsp; &nbsp; &nbsp;O grupo OS++ se orgulha em seguir as normas definidas pela Lei Geral de Proteção de Dados consolidada em agosto de 2018. Deixando-se disponível para quaisquer dúvidas ou demais requerimentos em quentão do uso de dados durante a utilização da solução Barbegazi. 
+&nbsp; &nbsp; &nbsp;O grupo OS++ se orgulha em seguir as normas definidas pela Lei Geral de Proteção de Dados consolidada em agosto de 2018. Deixando-se disponível para quaisquer dúvidas ou demais requerimentos em quentão do uso de dados durante a utilização da solução Barbegazi.
 
 #### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
 
-&nbsp; &nbsp; &nbsp;Em caso de uso indevído dos dados, titular pode requerer a qualquer momento: 
+&nbsp; &nbsp; &nbsp;Em caso de uso indevído dos dados, titular pode requerer a qualquer momento:
 
-- A confirmação de que seus dados pessoais estão sendo tratados pela empresa. 
+- A confirmação de que seus dados pessoais estão sendo tratados pela empresa.
 - O acesso aos seus dados pessoais, bem como a realização de correções de dados inexatos, incompletos ou desatualizados
-- O bloqueio, anonimação ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade de acordo com o previsto na lei. 
-- A revogação do consentimento. 
+- O bloqueio, anonimação ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade de acordo com o previsto na lei.
+- A revogação do consentimento.
 
-&nbsp; &nbsp; &nbsp;Os seus pedidos serão tratados como prioridade, assegurando assim o cumprimento dos seus direitos. Porém, qualquer dos pedidos acima ao serem realizados é necessário ter em mente que se o pedido tiver relação com o previstoo dentro dos requesitos do projeto, a aprovação do mesmo pode demorar mais. 
+&nbsp; &nbsp; &nbsp;Os seus pedidos serão tratados como prioridade, assegurando assim o cumprimento dos seus direitos. Porém, qualquer dos pedidos acima ao serem realizados é necessário ter em mente que se o pedido tiver relação com o previstoo dentro dos requesitos do projeto, a aprovação do mesmo pode demorar mais.
 
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
 &nbsp; &nbsp; &nbsp;Em caso de requerimento a qualquer um dos direitos previstos nesta Política de Privacidade e/ou nas Lei de Proteção de Dados, ou em necessidade de resposta para quaisquer dúvidas relacionadas ao tratamento de seus dados pessoais, favor contatar-nos através do e-mail dpo@barbegazi.com.
 
-
 ### 3.1.7. Bill of Material (BOM)
+
 &nbsp; &nbsp; &nbsp; &nbsp;De modo geral, Bill of Materials (BOM) é uma lista com todos os componentes necessários para a criação de um projeto. Com base nisso, realizou-se o quadro subsequente para mostrar os elementos utilizados neste projeto.
 
 <div align = "center">
 <p>Quadro 4 - bill of materials</p>
 
-| **Nome** | **Quantidade** | **Descrição** | **Preço** |
-|----------|----------|----------|----------|
-|ESP32|1|Microcontrolador com conexões WI-FI e Bluetooth, adequado para a transmissão de dados dos sensores usados neste projeto|R$ 48,40, segundo [Robocore](https://www.robocore.net/wifi/esp32-wifi-bluetooth?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEVAKjjMlH95I-St1_aG8UkLbG2Q3EhJMWZm3OB4HGBZotll6OyHJphoCiYYQAvD_BwE)
-|Protoboard|1|Placa de plástico com 400 pinos para montagem de circuitos eletrônicos|R$ 6,90, segundo [Robocore](https://www.robocore.net/protoboard/protoboard-400-pontos?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNES8IG_zpmREk8lRqiHIQSXfB5JkyUrRlvDtjWcUzDKhyjAvUbGT0ERoCvfkQAvD_BwE)
-|Sensor piezoelétrico|1|Sensor que converte sinais de vibração em sinais elétricos|R$ 19,00, segundo [Mercado Livre](https://www.mercadolivre.com.br/sensor-piezoeletrico-disco-20mm-sensores-e-robotica-kit-3-un/up/MLBU3366122791?pdp_filters=item_id:MLB4167048581&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=494502565&matt_product_id=MLB4167048581&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEbaY76R0p7HMbTh78vNiZx2XqA6NTsA9ubWssHVQCmsgTkYU5Mft6RoCIbwQAvD_BwE)
-|Acelerômetro|1|Sensor para detectar a variação de velocidade de um objeto|R$ 23,99, segundo [Casa da Robótica](https://www.casadarobotica.com/sensores-modulos/sensores/movimento-proximidade/modulo-acelerometro-3-eixos-gy-291-adxl345-sensor-aceleracao-da-gravidade?parceiro=3259&srsltid=AfmBOoqpEDZ7S3WS877XadaflC9RMHj5TNRy3bHUsHxDD0vuMxjxnoP7XOU)
-|Jumper|40 (foi pesquisado um conjunto com jumpers macho-macho, macho-fêmea e fêmea-fêmea)|Componente para expandir ou fechar circuitos elétricos|R$ R$ 32,75, segundo [Mercado Livre](https://www.mercadolivre.com.br/kit-cabo-jumper-120pcs-20cm-m-x-m--f-x-f--macho-x-femea/up/MLBU731327902?pdp_filters=item_id:MLB1406918293&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=139590642&matt_product_id=MLB1406918293&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESIN7f_6flW8RrfGZcvrsiAmQaA_g5xkXD4C8_APO1SJjTuGH8S8eRoCfJ8QAvD_BwE)
-|LCD|1|Componente para mostrar dados de maneira visual|R$ 14,90, segundo [Robocore](https://www.robocore.net/display/lcd-16x2-5v-branco-no-azul?gad_source=4&gad_campaignid=16517456855&gbraid=0AAAAADzrkI5K04kz7ZVlmoaT3J35gU4Lz&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESUdsRjisiaY_IXTl3u4QMM8ITNBxpgNkOw7yRtVY_5plaae6Q1rJxoCEHsQAvD_BwE)
-|Resistores 1 KΩ|10|Componentes para controlar a corrente elétrica|R$ 0,71, segundo [Robocore](https://www.robocore.net/resistor-potenciometro/resistor-1k-pacote-com-10-unidades?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEUHMMRxw8DvnBh-eqJvRcWFalXqTWTvri0_E_Y-gkpbO9AyeCUR5XBoCQJoQAvD_BwE )
-|Capacitor de 10uF e 25V|1|Componente de carga e descarga para atenuar os ruídos nos sensores piezoelétricos|R$ 0,15, segundo [Baú da Eletrônica](https://www.baudaeletronica.com.br/produto/capacitor-eletrolitico-10uf-25v-105c.html?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&gad_source=1&gad_campaignid=20292490697&gbraid=0AAAAADonfB1oW_gyCiLelP0wva7AZsAq_&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEjtpklCOhrYRaeZVC87QUE8s9LfLxbvZBMxgPFd2W_cJYdmmupPVRRoCMkIQAvD_BwE)
+| **Nome**          | **Quantidade**                                                                  | **Descrição**                                                                                                     | **Preço**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| ----------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ESP32                   | 1                                                                                     | Microcontrolador com conexões WI-FI e Bluetooth, adequado para a transmissão de dados dos sensores usados neste projeto | R$ 48,40, segundo[Robocore](https://www.robocore.net/wifi/esp32-wifi-bluetooth?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEVAKjjMlH95I-St1_aG8UkLbG2Q3EhJMWZm3OB4HGBZotll6OyHJphoCiYYQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Protoboard              | 1                                                                                     | Placa de plástico com 400 pinos para montagem de circuitos eletrônicos                                                  | R$ 6,90, segundo[Robocore](https://www.robocore.net/protoboard/protoboard-400-pontos?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNES8IG_zpmREk8lRqiHIQSXfB5JkyUrRlvDtjWcUzDKhyjAvUbGT0ERoCvfkQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Sensor piezoelétrico   | 1                                                                                     | Sensor que converte sinais de vibração em sinais elétricos                                                             | R$ 19,00, segundo[Mercado Livre](https://www.mercadolivre.com.br/sensor-piezoeletrico-disco-20mm-sensores-e-robotica-kit-3-un/up/MLBU3366122791?pdp_filters=item_id:MLB4167048581&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=494502565&matt_product_id=MLB4167048581&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEbaY76R0p7HMbTh78vNiZx2XqA6NTsA9ubWssHVQCmsgTkYU5Mft6RoCIbwQAvD_BwE) |
+| Acelerômetro           | 1                                                                                     | Sensor para detectar a variação de velocidade de um objeto                                                              | R$ 23,99, segundo[Casa da Robótica](https://www.casadarobotica.com/sensores-modulos/sensores/movimento-proximidade/modulo-acelerometro-3-eixos-gy-291-adxl345-sensor-aceleracao-da-gravidade?parceiro=3259&srsltid=AfmBOoqpEDZ7S3WS877XadaflC9RMHj5TNRy3bHUsHxDD0vuMxjxnoP7XOU)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Jumper                  | 40 (foi pesquisado um conjunto com jumpers macho-macho, macho-fêmea e fêmea-fêmea) | Componente para expandir ou fechar circuitos elétricos                                                                   | R$ R$ 32,75, segundo [Mercado Livre](https://www.mercadolivre.com.br/kit-cabo-jumper-120pcs-20cm-m-x-m--f-x-f--macho-x-femea/up/MLBU731327902?pdp_filters=item_id:MLB1406918293&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=139590642&matt_product_id=MLB1406918293&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESIN7f_6flW8RrfGZcvrsiAmQaA_g5xkXD4C8_APO1SJjTuGH8S8eRoCfJ8QAvD_BwE) |
+| LCD                     | 1                                                                                     | Componente para mostrar dados de maneira visual                                                                           | R$ 14,90, segundo[Robocore](https://www.robocore.net/display/lcd-16x2-5v-branco-no-azul?gad_source=4&gad_campaignid=16517456855&gbraid=0AAAAADzrkI5K04kz7ZVlmoaT3J35gU4Lz&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESUdsRjisiaY_IXTl3u4QMM8ITNBxpgNkOw7yRtVY_5plaae6Q1rJxoCEHsQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Resistores 1 KΩ        | 10                                                                                    | Componentes para controlar a corrente elétrica                                                                           | R$ 0,71, segundo[Robocore](https://www.robocore.net/resistor-potenciometro/resistor-1k-pacote-com-10-unidades?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEUHMMRxw8DvnBh-eqJvRcWFalXqTWTvri0_E_Y-gkpbO9AyeCUR5XBoCQJoQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Capacitor de 10uF e 25V | 1                                                                                     | Componente de carga e descarga para atenuar os ruídos nos sensores piezoelétricos                                       | R$ 0,15, segundo[Baú da Eletrônica](https://www.baudaeletronica.com.br/produto/capacitor-eletrolitico-10uf-25v-105c.html?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&gad_source=1&gad_campaignid=20292490697&gbraid=0AAAAADonfB1oW_gyCiLelP0wva7AZsAq_&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEjtpklCOhrYRaeZVC87QUE8s9LfLxbvZBMxgPFd2W_cJYdmmupPVRRoCMkIQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, tais materiais serão os norteadores para a execução do protótipo deste projeto. 
+
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, tais materiais serão os norteadores para a execução do protótipo deste projeto.
 
 <br>
 
-
-
-
-## 3.2. Domínio de Fundamentos de Experiência de Usuário 
+## 3.2. Domínio de Fundamentos de Experiência de Usuário
 
 ### 3.2.1. Personas
 
 &nbsp; &nbsp; &nbsp; &nbsp;A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica. Nesse sentido, foram realizadas as personas referentes a este projeto, como mostram as figuras 5 e 6.
 
 #### Persona 1: Marcos Marcondes (engenheiro de simulação na Renault)
+
 <div align="center">
 
 <p>Figura 5 - Persona Marcos Marcondes</p>
@@ -398,7 +412,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp; &nbsp; &nbsp; &nbsp;Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa um perfil analítico, detalhista e com alto nível de letramento digital, cuja principal responsabilidade é realizar simulações de testes de Squeak and Rattle para prever ruídos e vibrações em novos projetos de veículos. Seu trabalho é essencial para antecipar problemas nos testes, antecipando a identificação de possíveis ruídos problemáticos. Marcos depende fortemente da qualidade e consistência dos dados obtidos em testes anteriores para alimentar seus modelos de simulação, o que faz dele um usuário estratégico para o novo sensor piezoelétrico.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura 5.
-<br>
+`<br>`
 
 #### Persona 2: Letícia Florian (piloto de testes na Renault)
 
@@ -483,47 +497,132 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp; &nbsp; &nbsp; &nbsp;Equipe de Documentação e Suporte: Encarregada de criar guias, tutoriais e documentação que auxiliem Marcos e outros usuários a compreender rapidamente as características dos dados coletados, reduzindo a curva de aprendizado.
 
 _Coloque aqui seu Storyboard:_
+
 - _Ilustração sequencial da interação do usuário com a solução._
 - _Enfatiza fluxo, interações e narrativa visual._
 - _Destaca pontos de atrito ou oportunidades na experiência._
 - _Criar ao menos um storyboard._
 
-## 3.3. Solução Técnica	
+## 3.3. Solução Técnica
 
 _Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
 
-### 3.3.1. Requisitos Funcionais	
+### 3.3.1. Requisitos Funcionais
 
-&nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas. 
+&nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas.
 
 <div align = "center">
 <p>Quadro 5 - Requisitos Funcionais</p>
 
-| **RF#** | **Descrição** | **Regra de negócio** | 
-|----------|----------|----------|
-|RF01|O dispositivo da solução deve captar ruídos mecânicos por meio do sensor piezoelétrico.|Captação de ruídos mecânicos|
-|RF02|O dispositivo da solução deve ser capaz de captar a aceleração do veículo por meio do acelerômetro.|Captação da aceleração do carro|
-|RF03|O dispositivo da solução deve ser capaz de identificar a força do atrito entre as peças mecânicas do veículo.|Monitoramento do desempenho mecânico das peças|
-|RF04|O dispositivo da solução deve funcionar em diferentes tipos de pista.|Monitoramento de peças |
-|RF05|O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT para uma plataforma de serviço de nuvem. |Envio de dados coletados |
-|RF06|Os dados coletados pela solução devem ser armazenados em nuvem para futuro processamento e assim futuramente possam ser utilizados para outros modelos de carro.|Armazenamento de dados |
-|RF07|O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.|Disponibilização de relatório|
-|RF08|O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.|Captação de ruído mecânico|
-|RF09|A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.|Visualização do relatório|
+| **RF#** | **Descrição**                                                                                                                                              | **Regra de negócio**                      |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------ |
+| RF01          | O dispositivo da solução deve captar ruídos mecânicos por meio do sensor piezoelétrico.                                                                       | Captação de ruídos mecânicos                 |
+| RF02          | O dispositivo da solução deve ser capaz de captar a aceleração do veículo por meio do acelerômetro.                                                          | Captação da aceleração do carro              |
+| RF03          | O dispositivo da solução deve ser capaz de identificar a força do atrito entre as peças mecânicas do veículo.                                                | Monitoramento do desempenho mecânico das peças |
+| RF04          | O dispositivo da solução deve funcionar em diferentes tipos de pista.                                                                                            | Monitoramento de peças                          |
+| RF05          | O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT para uma plataforma de serviço de nuvem.                                         | Envio de dados coletados                         |
+| RF06          | Os dados coletados pela solução devem ser armazenados em nuvem para futuro processamento e assim futuramente possam ser utilizados para outros modelos de carro. | Armazenamento de dados                           |
+| RF07          | O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.                                                  | Disponibilização de relatório                 |
+| RF08          | O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.                                                                     | Captação de ruído mecânico                   |
+| RF09          | A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.                                                                           | Visualização do relatório                     |
+
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores. 
 
-### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
-_Descreva quais são os requisitos não funcionais e sua relação com aspectos de qualidade seguindo a norma ISO25010 (visão de aspectos de qualidade). Evolua estes requisitos conforme o desenvolvimento do projeto._
+&nbsp; &nbsp; &nbsp; &nbsp;Desta forma, podemos observar que entre as funcionalidades do sistema atual estão presentes principalmente a necessidade de captação de ruídos mecânicos, força e aceleração por meio de sensores, transmissão e armazenamento dos dados, além de um meio de visualização do que foi capturado pelos sensores.
 
-| **RNF#** | **Descrição** | **Aspecto de qualidade** | 
-|----------|----------|----------|
-|RNF01|Ex. O painel dashboard deve estar disponível 99% do tempo|Ex. Disponibilidade|
-|RNF02|Preencha aqui seus requisitos|Preencha aqui o aspecto de qualidade|
+### 3.3.2. Requisitos Não Funcionais
+
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo a ISO/IEC 25010, os requisitos não funcionais falam sobre a qualidade de atuação do sistema desenvolvido. Específicamente, a documentação da ISO nos traz um total de oito carecterísticas de qualidade. Entre estas características estão: adequação funcional, eficiência de desempenho, compatibilidade, capacidade de interação, confiabilidade, segurança, manutenibilidade e flexibilidade.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Para melhor entendimento da ordem de prioridade de cada requisito não funcional, foram estabelecidos três níveis de prioridade, sendo eles: 
+
+<br>
+
+- Essencial: Algo indispensável para o funcionamento adequando da solução (Nível mais alto de prioridade).
+- Importante: Algo que pode ser considerado significativo para o funcionamento adequando da solução (Nível médio de prioridade). 
+- Desejável: Algo que não é essencial para o funcionamento adequado da solução, mas que agrega valor ao ser realizado. (Nível baixo de prioridade).
+
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Seguindo para o projeto atual, identificamos os seguintes requisitos não funcionais dentro do projeto Barbegazi:
+
+<br>
+
+##### Eficiência de performance
+
+- Demanda do negócio: Garantir a captura e transmissão dos dados de maneira eficiente, para que o engenheiro de simulação possa usurfruir dos dados coletados.  
+
+###### [RNF01] 
+
+&nbsp; &nbsp; &nbsp; &nbsp;O carregamento dos dados coletados pelo dispositivo deve ser realizado em até 1 minuto após o fim da realização do teste. 
+
+- Nível de prioridade: Importante.
+
+- ISO 25010: Eficiência de performance. 
+
+<br>
+
+###### [RNF02]
+
+&nbsp; &nbsp; &nbsp; &nbsp;A seleção do tipo de pista deve ser confirmada em um tempo de até 5 segundos após a realização manual do usuário.
+
+- Nível de prioridade: Essencial.
+
+- ISO 25010: Eficiência de performance.
+
+<br>
+
+##### Segurança
+
+- Demanda do negócio: Atender as normas da LGPD previstas na seção 3.1.6, garantindo a proteção dos dados obtidos por meio do dispositivo. 
+
+###### [RNF03]
+
+&nbsp; &nbsp; &nbsp; &nbsp; Os dados coletados durante o teste devem ser cripotografados antes de serem enviados para o servidor em núvem.  
+
+- Nível de prioridade: Importante. 
+- ISO 25010: Segurança.
+
+<br>
+
+##### Usabilidade
+
+- Garantir a facilidade do uso e da instalação do dispositivo, otimizando o tempo instalação e treinamento do dispositivo antes do início do teste. 
+
+###### [RNF04]
+
+&nbsp; &nbsp; &nbsp; &nbsp; O dispositivo da solução deve ser de fácil conexão ao veículo de teste, para a melhor captura dos dados de ruídos mecânico e aceleração.
+
+- Nível de prioridade: Essencial.
+- ISO 25010: Usabilidade.
+
+<br>
+
+###### [RNF05]
+
+&nbsp; &nbsp; &nbsp; &nbsp; O dispositivo deve estar disponível para uso até 1 minuto após a inserção da solução no veículo de teste. 
+
+- Nível de prioridade: Essencial.
+- ISO 25010: Usabilidade. 
+
+<br>
+
+##### Conclusão e testes dos requisitos não funcionais
+
+&nbsp; &nbsp; &nbsp; &nbsp; Então, para testar o funcionamento de cada requisto antes de realizar a implementação definitiva do dispositivo: 
+
+- Teste RNF01: Após a conclusão do teste, a cronometragem dos do tempo de exibição dos dados coletados deve ser realizada, tendo em foco a exibição completa destes dados. É esperado um tempo de resposta de até 60 segundos.  
+- Teste RNF02: Tentar selecionar uma pista por meio dos botões disponíveis e cronometrar a resposta do display após apertar o botão de "confirmar". O tempo de resposta esperado é de até 5 segundos. 
+- Teste RNF03: Observar o comportamento dos dados após o fim do teste, acompanhando o trajeto deles até a nuvem e logo após, até a plataformade visualização de dados. Utilizar ferramentas como o Wireshark para interceptar os pacotes MQTT. Assim, os resultados esperados são a ilegibilidade do pacote, graças a criptografia. 
+- Teste RNF04: Dois ou mais usuários realizam o teste com o dispositivo em locais diferentes. Ao findar do teste, os usuários verificam qual dos dois veículos tiveram a captura de dados com maior qualidade.   
+- Teste RNF05: Encaixar o dispositivo nos lugares mais fáceis de serem acoplados.
+
+&nbsp; &nbsp; &nbsp; &nbsp; Os requisitos não funcionais vão garantir a qualidade do dispositivo e plataforma da solução desenvolvida, indicando o que o sistema pode fazer para agir com segurança, eficiência de performance e usabilidade.
+
 
 ### 3.3.3. Arquitetura da Solução (sprint 3)
 
@@ -534,6 +633,7 @@ _Descreva a arquitetura técnica da solução de forma detalhada (visão de arqu
 Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
 
 O diagrama de arquitetura deve:_
+
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
 - _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
 - _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
@@ -541,43 +641,42 @@ O diagrama de arquitetura deve:_
 - _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
 - _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
 
-
-### 3.3.4. Arquitetura do Protótipo(sprint 4)	
+### 3.3.4. Arquitetura do Protótipo(sprint 4)
 
 _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
 
 _Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
 
 Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:_
+
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
 - _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
 - _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
 - _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
 - _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
 - _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros._
-_Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
+  _Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
 
-| **Componente** | **Descrição** | **Tipo** | 
-|----------|----------|----------|
-|E.g. ESP32 WROOM 32 Devkit|E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos...|E.g. Microcontrolador|
-|E.g. sensor XPTO|E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...|E.g. Sensor|
+| **Componente**       | **Descrição**                                                                                                                                                          | **Tipo**        |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------- |
+| E.g. ESP32 WROOM 32 Devkit | E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos... | E.g. Microcontrolador |
+| E.g. sensor XPTO           | E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...                                                                                          | E.g. Sensor           |
 
-### 3.3.5. Arquitetura Refinada da Solução (sprint 5)	
+### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
-_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
+_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). `<br>`
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
+Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. `<br>`
 
 A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada._
 
-
-## 3.4. Resultados	
+## 3.4. Resultados
 
 _Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi
 
-&nbsp;&nbsp;&nbsp;&nbsp;De acordo com a documentação oficial do Wokwi, ele é um simulador de eletronica online onde se pode simular curcuitos com Arduino, ESP32 e muitas mais placas. Essa ferramenta auxilia na criação de circuitos hardware, já que é possivel se visualizar o funcionamento antes da montagem física do projeto. 
+&nbsp;&nbsp;&nbsp;&nbsp;De acordo com a documentação oficial do Wokwi, ele é um simulador de eletronica online onde se pode simular curcuitos com Arduino, ESP32 e muitas mais placas. Essa ferramenta auxilia na criação de circuitos hardware, já que é possivel se visualizar o funcionamento antes da montagem física do projeto.
 &nbsp;&nbsp;&nbsp;&nbsp;Em nosso projeto utilizamos essa ferramenta para fazer um protótipo inicial do projeto. Foi utilizado um sensor mpu6050 6-Axis Accel & Gyro Sensor que mede a aceleração do sistema em 3 eixos: x, y e z, um potenciometro para simular o fucionamento de um piezoelétric (o Wokwi não possui como componente um piezoelétrico), leds que indicam a intensidade das medidadas desses sensores e um botão de pause.
 link do protótipo: https://wokwi.com/projects/445701023299408897
 
@@ -586,16 +685,16 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 <div align = "center">
 <p>Quadro 6 - Quadro de Testes</p>
 
-**#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
-|-------------|-----------|---------|----------|-----------|----------|-----------|
-01 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando o valor da aceleração está baixo o led verde acende |
-02 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0.75 <= módulo da leitura | Led amarelo | Aceso constantemente | Quando o valor da aceleração está morado o led amarelo acende |
-03 | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | <= 1.25 módulo da leitura  | Led vermelho | Aceso constantemente | Quando o valor da aceleração está alto o led vermelho acende |
-04 | Medição da vibração | Sensor de vibração (piezoelétrico) | 0 < módulo da leitura | Led verde | Aceso constantemente | Quando a medida da vibração é baixa o led verde acende |
-05 | Medição da vibração | Sensor de vibração (piezoelétrico) | 4 <= módulo da leitura | Led amarelo | Aceso constantemente | Quando a medida da vibração é baixa o led amarelo acende |
-06 | Medição da vibração | Sensor de vibração (piezoelétrico) | 8 < módulo da leitura | Led vermelho | Aceso constantemente | Quando a medida da vibração é baixa o led vermelho acende |
-07 | Botão de pause | Button | Botão pressionado 1 vez (com o sistema funcionando) | Leds acesos | Para o funcionamento dos Leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava pausado todos os leds ligados desligam.|
-08 | Botão de pause | Button | Botão pressionado uma segunda vez (com o sistema pausado) | Todos os Leds | Mantém o funcionamento dos leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava em funcionamento normal (não pausado), os leds que estão previstos para estarem ligados de acordo com o código.|
+| **#** | **Bloco**           | **Componente de entrada**                             | **Leitura da entrada**                               | **Componente de saída** | **Leitura da saída**      | **Descrição**                                                                                                                                                                                               |
+| ----------- | ------------------------- | ----------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------ | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01          | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0 < módulo da leitura                                     | Led verde                      | Aceso constantemente             | Quando o valor da aceleração está baixo o led verde acende                                                                                                                                                       |
+| 02          | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | 0.75 <= módulo da leitura                                 | Led amarelo                    | Aceso constantemente             | Quando o valor da aceleração está morado o led amarelo acende                                                                                                                                                    |
+| 03          | Medição da aceleração | Sensor de aceleração (mpu6050 6-Axis Accel & Gyro Sensor) | <= 1.25 módulo da leitura                                 | Led vermelho                   | Aceso constantemente             | Quando o valor da aceleração está alto o led vermelho acende                                                                                                                                                     |
+| 04          | Medição da vibração   | Sensor de vibração (piezoelétrico)                       | 0 < módulo da leitura                                     | Led verde                      | Aceso constantemente             | Quando a medida da vibração é baixa o led verde acende                                                                                                                                                           |
+| 05          | Medição da vibração   | Sensor de vibração (piezoelétrico)                       | 4 <= módulo da leitura                                    | Led amarelo                    | Aceso constantemente             | Quando a medida da vibração é baixa o led amarelo acende                                                                                                                                                         |
+| 06          | Medição da vibração   | Sensor de vibração (piezoelétrico)                       | 8 < módulo da leitura                                     | Led vermelho                   | Aceso constantemente             | Quando a medida da vibração é baixa o led vermelho acende                                                                                                                                                        |
+| 07          | Botão de pause           | Button                                                      | Botão pressionado 1 vez (com o sistema funcionando)       | Leds acesos                    | Para o funcionamento dos Leds    | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava pausado todos os leds ligados desligam.                                                                            |
+| 08          | Botão de pause           | Button                                                      | Botão pressionado uma segunda vez (com o sistema pausado) | Todos os Leds                  | Mantém o funcionamento dos leds | Quando o botão for pressionado e o sistema no momento imediatamente antes ao clique não estava em funcionamento normal (não pausado), os leds que estão previstos para estarem ligados de acordo com o código. |
 
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -618,43 +717,43 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
-- Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.<br>
+- Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.`<br>`
 
 <p align="center"> Figura 9 - Teste 3</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.<br>
+- Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.`<br>`
 
 <p align="center"> Figura 10 - Teste 4</p>
 <img src="../assets/casos-de-teste/led_verde_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 5: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 4 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 4.<br>
+- Teste 5: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 4 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 4.`<br>`
 
 <p align="center"> Figura 11 - Teste 5</p>
 <img src="../assets/casos-de-teste/led_amarelo_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 6: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 8 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 8.<br>
+- Teste 6: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 8 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 8.`<br>`
 
 <p align="center"> Figura 12 - Teste 6</p>
 <img src="../assets/casos-de-teste/led_vermelho_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.<br>
+- Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.`<br>`
 
 <p align="center"> Figura 13 - Teste 7</p>
 <img src="../assets/casos-de-teste/sistema_pausado.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.<br>
+- Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.`<br>`
 
 <p align="center"> Figura 14 - Teste 8</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. <br>
+Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. `<br>`
 
 ### 3.4.2. Protótipo Físico do Projeto (offline)
 &nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro x), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
@@ -721,34 +820,39 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 - Teste 11: nesse teste, verifica-se o comportamento do sistema ao ser reiniciado.Para ver o vídeo do teste 11, <a href ="https://drive.google.com/file/d/1HDuJq6SMkLjXkvybAC4pj0hxGFrazq5K/view?usp=sharing">clique aqui</a><br>
 <br>
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
+### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
+_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
-**#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
-|----------|----------|----------|----------|
-|01|ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização | 
+| **#** | **Configuração do ambiente**                                                                                                             | **Ação do usuário**                                                                | **Resposta esperada do sistema**                                                                                                                  |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01          | ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização |
 
-### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)	
+### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
+_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
+**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** `<br>`
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-### 3.4.5. Protótipo Final do Projeto (sprint 5)	
+### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
+_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. `<br>`
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## <a name="c4"></a>4. Conclusões e Recomendações
+## `<a name="c4"></a>`4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## <a name="c5"></a>5. Referências
+## `<a name="c5"></a>`5. Referências
+
 CNN Brasil. **57% dos motoristas terão um carro elétrico nos próximos 10 anos**. São Paulo: CNN Brasil, 2024. Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/ . Acesso em: 23 out. 2025.
 
 COOPER, Alan. **The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity**. 2. ed. Indianapolis: Sams Publishing, 2004.
+
+ISO25000.COM. **ISO 25010: System and Software Quality Models. [s.d.]**. Disponível em: https://iso25000.com/index.php/en/iso-25000-standards/iso-25010. Acesso em: 07 nov. 2025.
+
+MINUCCI, D.; PENHA, R.; GONÇALVES, M. L. A.; COSTA FILHO, J. R. da; BRANDÃO, A. C. L. **Análise de requisitos de software com foco nos stakeholders: estudo de caso de uma empresa de estrada de rodagem**. Revista Foco, Curitiba (PR), v. 17, n. 1, p. 01-13, 2024.
 
 NAPOLEÃO, Bianca Minetto. **Matriz de Riscos (Matriz de Probabilidade e Impacto)**. [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
 
