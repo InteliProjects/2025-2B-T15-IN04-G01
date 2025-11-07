@@ -515,7 +515,47 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 - ISO 25010: Eficiência de performance.
 
-###### RNF03
+<br>
+
+#### Segurança
+
+##### [RNF03]
+
+&nbsp; &nbsp; &nbsp; &nbsp; Os dados coletados durante o teste devem ser cripotografados antes de serem enviados para o servidor em núvem.  
+
+- Nível de prioridade: Importante. 
+- ISO 25010: Segurança.
+
+<br>
+
+#### Usabilidade
+
+##### [RNF04]
+
+&nbsp; &nbsp; &nbsp; &nbsp; O dispositivo da solução deve ser de fácil conexão ao veículo de teste, para a melhor captura dos dados de ruídos mecânico e aceleração.
+
+- Nível de prioridade: Essencial.
+- ISO 25010: Usabilidade.
+
+<br>
+
+##### [RNF05]
+
+&nbsp; &nbsp; &nbsp; &nbsp; O dispositivo deve estar disponível para uso até 1 minuto após a inserção da solução no veículo de teste. 
+
+- Nível de prioridade: Essencial.
+- ISO 25010: Usabilidade. 
+
+<br>
+
+##### Conclusão e testes dos requisitos não funcionais
+
+&nbsp; &nbsp; &nbsp; &nbsp; Então, para testar o funcionamento de cada requisto antes de realizar a implementação definitiva do dispositivo: 
+
+- Teste RNF01: Após a conclusão do teste, é ideal que o usuário esteja com a plataforma de visualização de dados pronta para uso. Uma das alternativas para verificar o funcionamento é recarregar a página de visualização de dados.
+- Teste RNF02: Tentar selecionar uma pista por meio dos botões disponíveis e cronometrar a resposta do display após apertar o botão de "confirmar".
+- Teste RNF03: Observar o comportamento dos dados após o fim do teste, acompanhando o trajeto deles até a nuvem e logo após, até a plataformade visualização de dados. 
+- 
 
 ### 3.3.3. Arquitetura da Solução (sprint 3)
 
