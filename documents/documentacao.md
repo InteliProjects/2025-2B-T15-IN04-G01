@@ -704,12 +704,7 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 
 - Teste 6: nesse teste, verifica-se a leitura do acelerômetro com aceleração diferente de 0 m/s². Para ver o vídeo do teste 6, <a href ="https://drive.google.com/file/d/1y5tvqkG6vmqDjsZnMZdmrbbRGaLRRJa2/view?usp=sharing">clique aqui</a><br><br><br>
 
-- Teste 7: nesse teste, é verificado se a leitura do sensor piezoelétrico está ocorrendo normalmente. <br>
-
-<p align="center"> Figura x - Teste 7</p>
-<img src="">
-<p align="center">Fonte: material produzido pelos autores (2025).</p>
-<br>
+- Teste 7: nesse teste, é verificado se a leitura do sensor piezoelétrico está ocorrendo normalmente. Para ver o vídeo do teste 7, <a href ="https://drive.google.com/file/d/1s_Ssu9Fzu_9BheKNd6D02OYAVvMW3ze-/view?usp=sharing">clique aqui</a><br><br><br>
 
 - Teste 8: nesse teste, verifica-se o cenário de desconexão do acelerômetro.<br>
 
