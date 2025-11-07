@@ -436,17 +436,17 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;A Jornada do Usuário constitui-se como um instrumento de planejamento essencial que traça o percurso completo de um usuário ao interagir com uma solução (produto ou serviço), iniciando-se no primeiro ponto de contato e estendendo-se até a conclusão dessa vivência. Fundamentada em personas previamente definidas, essa abordagem fornece clareza sobre os drivers motivacionais, as necessidades latentes e os obstáculos críticos que cada perfil de usuário enfrenta durante sua progressão pelo processo. Por meio dessa análise estruturada, torna-se viável detectar lacunas de otimização na experiência ofertada, garantindo que a solução apresente maior grau de usabilidade, operacionalidade e consonância estratégica com as expectativas dos diversos segmentos de usuários, culminando em elevados níveis de satisfação, retenção e rentabilidade organizacional.
 
-&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
+&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas (figuras 7 e 8) apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
 
 **Jornada do usuário da persona Letícia Florian:**
 
 <div align="center">
    
-<sub>Figura X - Mapa da Jornada da persona Letícia Florian</sub>
+<p>Figura 7 - Mapa da Jornada da persona Letícia Florian</p>
 
    <img src="../assets/jornada-leticia.jpg" alt="Jornada de Usuário 1 - Letícia Florian" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025).</p>
 
 </div>
 
@@ -470,11 +470,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X - Mapa da Jornada da persona Marcos Marcondes</sub>
+<p>Figura 8 - Mapa da Jornada da persona Marcos Marcondes</p>
 
    <img src="../assets/jornada-marcos.jpg" alt="Jornada de Usuário 2 - Marcos Marcondes" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025).</p>
 
 </div>
 
@@ -507,86 +507,93 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 - Legenda: descrição breve do que está acontecendo em cada cena. 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentrar os rascunhos do storyboard contando com quatro quadros ao todo:
+&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentar os rascunhos do storyboard contando com quatro quadros ao todo (figuras 9, 10, 11 e 12):
 <div align="center">
    
-<sub>Figura X - Rascunho storyboard (quadro 1)</sub>
+<p>Figura 9 - Rascunho storyboard (quadro 1)</p>
 
    <img src="../assets/storyboardquadro1.jpg" alt="Storyboard 1" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025).</p>
 
 </div>
+<br>
 
 <div align="center">
    
-<sub>Figura X - Rascunho storyboard (quadro 2)</sub>
+<p>Figura 10 - Rascunho storyboard (quadro 2)</p>
 
    <img src="../assets/storyboardquadro2.jpg" alt="Storyboard 2" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: Material produzido pelos autores (2025)</p>
 
 </div>
+<br>
 
 <div align="center">
    
-<sub>Figura X - Rascunho storyboard (quadro 3)</sub>
+<p>Figura 11 - Rascunho storyboard (quadro 3)</p>
 
    <img src="../assets/storyboardquadro3.jpg" alt="Storyboard 3" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025).</p>
 
 </div>
+<br>
 
 <div align="center">
    
-<sub>Figura X - Rascunho storyboard (quadro 4)</sub>
+<p>Figura 12 - Rascunho storyboard (quadro 4)</p>
 
    <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<p>Fonte: material produzido pelos autores (2025).</p>
 
 </div>
+<br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;Abaixo veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara:
+&nbsp; &nbsp; &nbsp; &nbsp;Abaixo, veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara (figuras 13, 14, 15 e 16):
 
 <div align="center">
    
-<sub>Figura X - Storyboard (quadro 1)</sub>
+<p>Figura 13 - Storyboard (quadro 1)</p>
 
    <img src="../assets/storyboard1.png" alt="Storyboard 1" border="0">
    
-<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+<p>Fonte: material feito com auxílio de IA (2025).</p>
 
 </div>
+<br>
 
 <div align="center">
    
-<sub>Figura X - Storyboard (quadro 2)</sub>
+<p>Figura 14 - Storyboard (quadro 2)</p>
 
    <img src="../assets/storyboard2.png" alt="Storyboard 2" border="0">
    
-<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+<p>Fonte: material feito com auxílio de IA (2025).</p>
 
 </div>
+<br>
 
 <div align="center">
    
-<sub>Figura X - Storyboard (quadro 3)</sub>
+<p>Figura 15 - Storyboard (quadro 3)</p>
 
    <img src="../assets/storyboard3.png" alt="Storyboard 3" border="0">
    
-<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+<p>Fonte: material feito com auxílio de IA (2025).</p>
 
 </div>
+<br>
 
 <div align="center">
    
-<sub>Figura X - Storyboard (quadro 4)</sub>
+<p>Figura 16 - Storyboard (quadro 4)</p>
 
    <img src="../assets/storyboard4.png" alt="Storyboard 4" border="0">
    
-<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+<p>Fonte: material feito com auxílio de IA (2025).</p>
 
 </div>
 
@@ -600,11 +607,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X - Storyboard Final (quadro 1)</sub>
+<p>Figura 17 - Storyboard Final (quadro 1)</p>
 
    <img src="../assets/storyboardfinal1.png" alt="Storyboard 1" border="0">
    
-<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+<p>Fonte: material feito com auxílio de IA (2025).</p>
 
 </div>
 
@@ -613,11 +620,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X - Storyboard Final (quadro 2)</sub>
+<p>Figura 18 - Storyboard Final (quadro 2)</p>
 
    <img src="../assets/storyboardfinal2.png" alt="Storyboard 2" border="0">
    
-<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+<p>Fonte: material feito com auxílio de IA (2025).</p>
 
 </div>
 
@@ -626,11 +633,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X - Storyboard Final (quadro 3)</sub>
+<p>Figura 19 - Storyboard Final (quadro 3)</p>
 
    <img src="../assets/storyboardfinal3.png" alt="Storyboard 3" border="0">
    
-<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+<p>Fonte: material feito com auxílio de IA (2025).</p>
 
 </div>
 
@@ -639,11 +646,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X - Storyboard Final (quadro 4)</sub>
+<p>Figura 20 - Storyboard Final (quadro 4)</p>
 
    <img src="../assets/storyboardfinal4.png" alt="Storyboard 4" border="0">
    
-<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
+<p>Fonte: material feito com auxílio de IA (2025).</p>
 
 </div>
 
@@ -851,7 +858,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 <div align="center">
-<p> Figura 7 - Teste 1</p>
+<p> Figura 21 - Teste 1</p>
 <img src="../assets/casos-de-teste/led_verde_acel.png">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -860,54 +867,54 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 <div align="center">
-<p> Figura 8 - Teste 2</p>
+<p> Figura 22 - Teste 2</p>
 <img src="../assets/casos-de-teste/led_amarelo_acel.png">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
 - Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.`<br>`
 
-<p align="center"> Figura 9 - Teste 3</p>
+<p align="center"> Figura 23 - Teste 3</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.`<br>`
 
-<p align="center"> Figura 10 - Teste 4</p>
+<p align="center"> Figura 24 - Teste 4</p>
 <img src="../assets/casos-de-teste/led_verde_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 5: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 4 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 4.`<br>`
 
-<p align="center"> Figura 11 - Teste 5</p>
+<p align="center"> Figura 25 - Teste 5</p>
 <img src="../assets/casos-de-teste/led_amarelo_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 6: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 8 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 8.`<br>`
 
-<p align="center"> Figura 12 - Teste 6</p>
+<p align="center"> Figura 26 - Teste 6</p>
 <img src="../assets/casos-de-teste/led_vermelho_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.`<br>`
 
-<p align="center"> Figura 13 - Teste 7</p>
+<p align="center"> Figura 27 - Teste 7</p>
 <img src="../assets/casos-de-teste/sistema_pausado.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.`<br>`
 
-<p align="center"> Figura 14 - Teste 8</p>
+<p align="center"> Figura 28 - Teste 8</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. `<br>`
+&nbsp;&nbsp;&nbsp;&nbsp;Para o melhor entedimento do projeto, foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo, basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. `<br>`
 
 ### 3.4.2. Protótipo Físico do Projeto (offline)
-&nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro x), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
+&nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro 7), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
 
 <div align = "center">
-    <p>Quadro x - casos de teste do protótipo físico (offline)</p>
+    <p>Quadro 7 - casos de teste do protótipo físico (offline)</p>
 
 | **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** |
 |------|---------------|-----------------|----------------------------|-------------------------------------|----------------|
@@ -930,14 +937,14 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 
 - Teste 1: nesse teste, verifica-se se há inicialização correta do sistema, o que é materializado no acender do LED.<br>
 
-<p align="center"> Figura x - Teste 1</p>
+<p align="center"> Figura 29 - Teste 1</p>
 <img src="../assets/casos-de-teste-sprint-2/caso-de-teste-1.jpeg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
 - Teste 2: nesse teste, averigua-se se há debounce do botão de trocar pista. O LCD alterna o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas.<br>
 
-<p align="center"> Figura x - Teste 2</p>
+<p align="center"> Figura 30 - Teste 2</p>
 <img src="../assets/casos-de-teste-sprint-2/caso-de-teste-2.jpeg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
@@ -965,7 +972,8 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 - Teste 10: nesse teste, verifica-se o comportamento do protótipo quando está ligado próximo a fontes de ruído. Para ver o vídeo do teste 10, <a href ="https://drive.google.com/file/d/1ngKACIncHmSVJegwmxZrF0bUezFh-pzb/view?usp=sharing">clique aqui</a>
 <br><br>
 
-- Teste 11: nesse teste, verifica-se o comportamento do sistema ao ser reiniciado.Para ver o vídeo do teste 11, <a href ="https://drive.google.com/file/d/1HDuJq6SMkLjXkvybAC4pj0hxGFrazq5K/view?usp=sharing">clique aqui</a><br>
+- Teste 11: nesse teste, verifica-se o comportamento do sistema ao ser reiniciado.Para ver o vídeo do teste 11, <a href ="https://drive.google.com/file/d/1HDuJq6SMkLjXkvybAC4pj0hxGFrazq5K/view?usp=sharing">clique aqui</a>
+<br>
 <br>
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
