@@ -4,13 +4,13 @@
 
 #### Integrantes
 
-- `<a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">`Alessandra Nascimento Santos Sena`</a>`
-- `<a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/">`Isabela Rosati Peçanha`</a>`
-- `<a href="https://www.linkedin.com/in/luana-de-jesus-lima/">`Luana de Jesus Lima`</a>`
-- `<a href="https://www.linkedin.com/in/luizhinuy/">`Luiz Felipe Paravatti Maciel Hinuy`</a>`
-- `<a href="https://www.linkedin.com/in/mariana-pereira-de-souza1/">`Mariana Pereira de Souza`</a>`
-- `<a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/">`Paulo Vitor Barros de Almeida`</a>`
-- `<a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">`Sarah Araujo Duarte`</a>`
+- <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"> Alessandra Nascimento Santos Sena </a>
+-  <a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/"> Isabela Rosati Peçanha </a> 
+- <a href="https://www.linkedin.com/in/luana-de-jesus-lima/"> Luana de Jesus Lima </a> 
+- <a href="https://www.linkedin.com/in/luizhinuy/"> Luiz Felipe Paravatti Maciel Hinuy </a>
+- <a href="https://www.linkedin.com/in/mariana-pereira-de-souza1/"> Mariana Pereira de Souza </a>
+- <a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/"> Paulo Vitor Barros de Almeida </a> 
+- <a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"> Sarah Araujo Duarte </a> 
 
 <img src="../assets/inteli.png">
 
@@ -28,7 +28,7 @@
 
 <br>
 
-# `<a name="c1"></a>`1. Introdução
+# <a name="c1"></a> 1. Introdução
 
 &nbsp; &nbsp; &nbsp; &nbsp;O Grupo Renault chegou ao Brasil em 1998 com a inauguração do Complexo Industrial Ayrton Senna, no Paraná, surgindo assim a divisão Renault Brasil uma empresa de grande porte, que se estabeleceu como uma marca de destaque no mercado nacional, tendo mais de 5,1 bilhões de reais em investimentos no Brasil entre 2021 e 2025, tendo o país como 2° maior mercado no mundo, perdendo apenas para França, segundo kick-off realizado com parceiro.
 
@@ -576,11 +576,11 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 <br>
 
-#### Segurança
+##### Segurança
 
 - Demanda do negócio: Atender as normas da LGPD previstas na seção 3.1.6, garantindo a proteção dos dados obtidos por meio do dispositivo. 
 
-##### [RNF03]
+###### [RNF03]
 
 &nbsp; &nbsp; &nbsp; &nbsp; Os dados coletados durante o teste devem ser cripotografados antes de serem enviados para o servidor em núvem.  
 
@@ -589,11 +589,11 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 <br>
 
-#### Usabilidade
+##### Usabilidade
 
 - Garantir a facilidade do uso e da instalação do dispositivo, otimizando o tempo instalação e treinamento do dispositivo antes do início do teste. 
 
-##### [RNF04]
+###### [RNF04]
 
 &nbsp; &nbsp; &nbsp; &nbsp; O dispositivo da solução deve ser de fácil conexão ao veículo de teste, para a melhor captura dos dados de ruídos mecânico e aceleração.
 
@@ -602,7 +602,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 <br>
 
-##### [RNF05]
+###### [RNF05]
 
 &nbsp; &nbsp; &nbsp; &nbsp; O dispositivo deve estar disponível para uso até 1 minuto após a inserção da solução no veículo de teste. 
 
