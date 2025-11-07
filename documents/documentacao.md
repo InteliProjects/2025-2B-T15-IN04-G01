@@ -1,8 +1,10 @@
 # Documentação IoTDoc - Módulo 4 - Inteli
 
-## Barbegazi
+# Barbegazi
 
-#### Integrantes
+<img src="../assets/inteli.png">
+
+## Integrantes
 - <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Alessandra Nascimento Santos Sena</a>
 - <a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/">Isabela Rosati Peçanha</a>
 - <a href="https://www.linkedin.com/in/luana-de-jesus-lima/">Luana de Jesus Lima</a> 
@@ -11,7 +13,6 @@
 - <a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/">Paulo Vitor Barros de Almeida</a> 
 - <a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">Sarah Araujo Duarte</a>
 
-<img src="../assets/inteli.png">
 
 ## Sumário
 
