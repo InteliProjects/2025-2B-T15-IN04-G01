@@ -488,7 +488,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentrar os rascunhos do storyboard contando com quatro quadros ao todo:
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 1)</sub>
+<sub>Figura X - Rascunho storyboard (quadro 1)</sub>
 
    <img src="../assets/storyboardquadro1.jpg" alt="Storyboard 1" border="0">
    
@@ -498,7 +498,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 2)</sub>
+<sub>Figura X - Rascunho storyboard (quadro 2)</sub>
 
    <img src="../assets/storyboardquadro2.jpg" alt="Storyboard 2" border="0">
    
@@ -508,7 +508,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 3)</sub>
+<sub>Figura X - Rascunho storyboard (quadro 3)</sub>
 
    <img src="../assets/storyboardquadro3.jpg" alt="Storyboard 3" border="0">
    
@@ -518,7 +518,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 4)</sub>
+<sub>Figura X - Rascunho storyboard (quadro 4)</sub>
 
    <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
    
@@ -530,47 +530,47 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 1)</sub>
+<sub>Figura X - Storyboard (quadro 1)</sub>
 
-   <img src="../assets/storyboardquadro1.jpg" alt="Storyboard 1" border="0">
+   <img src="../assets/storyboard1.png" alt="Storyboard 1" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
 
 </div>
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 2)</sub>
+<sub>Figura X - Storyboard (quadro 2)</sub>
 
-   <img src="../assets/storyboardquadro2.jpg" alt="Storyboard 2" border="0">
+   <img src="../assets/storyboard2.png" alt="Storyboard 2" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
 
 </div>
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 3)</sub>
+<sub>Figura X - Storyboard (quadro 3)</sub>
 
-   <img src="../assets/storyboardquadro3.jpg" alt="Storyboard 3" border="0">
+   <img src="../assets/storyboard3.png" alt="Storyboard 3" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
 
 </div>
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 4)</sub>
+<sub>Figura X - Storyboard (quadro 4)</sub>
 
-   <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
+   <img src="../assets/storyboard4.png" alt="Storyboard 4" border="0">
    
-<sup>Fonte: Material produzido pelos autores (2025)</sup>
+<sup>Fonte: Material feito com auxílio de IA(2025)</sup>
 
 </div>
 
 &nbsp; &nbsp; &nbsp; &nbsp;Fizemos também a integração de legendas abaixo de cada cena, a produção de um título e de um contexto, que é possível visualizar abaixo:
 
-#### Título: Barbegazi em O teste perfeito
+#### Título: Barbegazi em " O teste perfeito "
 
 #### Cenário: 
 &nbsp; &nbsp; &nbsp; &nbsp;Após receberem um dispositivo IoT de alta qualidade para otimizar o seus testes, a piloto de teste Letícia e o engenheiro de simulação Marcos, têm a tarefa de utilizá-lo e avaliar as informações disponibilizadas por ele durante a simulação para testes futuros.
@@ -578,7 +578,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 1)</sub>
+<sub>Figura X - Rascunho storyboard (quadro 1)</sub>
 
    <img src="../assets/storyboardquadro1.jpg" alt="Storyboard 1" border="0">
    
@@ -588,7 +588,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 2)</sub>
+<sub>Figura X - Rascunho storyboard (quadro 2)</sub>
 
    <img src="../assets/storyboardquadro2.jpg" alt="Storyboard 2" border="0">
    
@@ -598,7 +598,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 3)</sub>
+<sub>Figura X - Rascunho storyboard (quadro 3)</sub>
 
    <img src="../assets/storyboardquadro3.jpg" alt="Storyboard 3" border="0">
    
@@ -608,7 +608,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<sub>Figura X -Rascunho storyboard (quadro 4)</sub>
+<sub>Figura X - Rascunho storyboard (quadro 4)</sub>
 
    <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
    
