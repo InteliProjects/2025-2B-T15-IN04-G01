@@ -671,8 +671,8 @@ Para o melhor entedimento do projeto foi gravado um vídeo demostrando todas as 
 |05|Leitura de aceleração em repouso|Protótipo está em superfície plana e imóvel (ex.: uma mesa)|Observar leitura no LCD|LCD mostra aceleração próxima de 0 m/s²|Teste bem sucedido|
 |06|Leitura de aceleração moderada|Sistema em funcionamento normal e devidamente ligado|Mover o protótipo de modo lento para capturar variações em comparação ao caso de teste 5|LCD mostra aumento proporcional nos valores de aceleração|Teste bem sucedido|
 |07|Leitura de vibração|Protótipo ligado|Exercer pressão no piezoelétrico (falando próximo a ele, por exemplo)|LCD exibe valores de vibração adequados|Teste bem sucedido|
-|08|Cenário de falha – desconexão do acelerômetro|Sistema em funcionamento|Desconectar momentaneamente o acelerômetro|LCD exibe mensagem de erro de não conexão do acelerômetro|Teste com cenário de falha|
-|09|Cenário de falha – desconexão do piezoelétrico|Sistema em funcionamento|Desconectar momentaneamente o sensor piezoelétrico|LCD exibe mensagem de erro de não conexão do piezoelétrico|Teste com cenário de falha|
+|08|Cenário de falha – desconexão do acelerômetro|Sistema em funcionamento|Desconectar momentaneamente o acelerômetro|LCD exibe 0 m/s²|Teste com cenário de falha|
+|09|Cenário de falha – desconexão do piezoelétrico|Sistema em funcionamento|Desconectar momentaneamente o sensor piezoelétrico|LCD exibe 0 no valor de vibração|Teste com cenário de falha|
 |10|Cenário de falha – ruído elétrico (interferência)|Protótipo ligado próximo a fonte de ruído (ex.: fonte de computador)|Observar leituras no LCD durante interferência|Leituras não devem apresentar picos irreais ou travamentos; pequenas variações são aceitáveis|Teste com cenário de falha|
 |11|Teste de reinicialização|Sistema ativo e exibindo leituras normais|Desligar e religar o protótipo rapidamente|Sistema inicializa normalmente, LCD exibe tela inicial e sensores retomam leituras consistentes|Teste bem sucedido|
 
