@@ -71,9 +71,38 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Por fim, menciona-se que os principais diferenciais desta solução são a capacidade de reduzir consideravelmente os ruídos nos veículos antes mesmo destes serem comercializados em larga escala por meio de sua identificação precoce; melhoria da experiência do usuário final, uma vez que a detecção prévia e atenuação antecipada de ruídos indesejáveis gera conforto e confiabilidade aos clientes Renault; e a otimização do ciclo de desenvolvimento na engenharia da empresa, a qual terá informações objetivas que, de fato, orientarão ajustes de componentes e de testes, montagem e materiais ainda na fase de protótipo dos veículos.
 
-# `<a name="c2"></a>`2. Metodologia (sprint 3)
+# `<a name="c2"></a>`2. Metodologia
 
-_Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
+&nbsp;&nbsp;&nbsp;&nbsp;A metodologia Reference Model for Open Distributed Processing (RM-ODP), fundamentada nos padrões internacionais ISO/IEC 10746 e complementada pelos padrões ISO/IEC 42010, representa uma abordagem estruturada para a concepção e desenvolvimento de sistemas distribuídos complexos. Seu principal objetivo é fornecer um arcabouço conceitual que permite organizar a especificação de tais sistemas, lidando eficazmente com a heterogeneidade e a distribuição inerentes a essas arquiteturas. A RP-ODP visa mitigar a complexidade ao dividir o problema em partes gerenciáveis através de múltiplas perspectivas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Central para a RM-ODP é o conceito de "visões" (viewpoints), que permitem abordar diferentes aspectos do sistema de forma independente, mas inter-relacionada. Cada visão foca em um conjunto específico de preocupações, desde os objetivos de negócio até as escolhas tecnológicas concretas. Essa separação de preocupações facilita a compreensão do sistema por diversos stakeholders, cada um com seu próprio conjunto de interesses e conhecimentos, promovendo uma comunicação clara e alinhada durante todo o ciclo de vida do desenvolvimento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;As etapas enunciadas a seguir foram inspiradas e **adaptadas** dos trabalhos iniciais que pavimentaram o caminho para o entendimento de modelos de processamento distribuído, como os de Linington (1994) e Raymond (1994). Ao aplicar essas visões, é possível garantir que todos os aspectos relevantes de um sistema distribuído sejam considerados, desde sua motivação estratégica até sua implementação técnica, assegurando um alinhamento contínuo com os objetivos organizacionais.
+
+<div align="center">
+
+<sub>Figura X - Viewpoints em RM-ODP </sub>
+
+   <img src="../assets/viewpoints-RM-ODP.png">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+**Visão 1 – Business Drivers (Drivers de Negócio)**
+&nbsp;&nbsp;&nbsp;&nbsp;Esta visão é voltada para os aspectos estratégicos e motivadores do sistema. Ela descreve como o sistema atende às necessidades organizacionais, abordando os objetivos de negócio, modelo de negócio, riscos, volumetrias esperadas e oportunidades de mercado e nichos. Os elementos aqui considerados incluem a justificativa comercial do sistema, o valor que ele agrega e os desafios de mercado que busca superar. A partir dessa perspectiva, é possível alinhar os aspectos técnicos do sistema com os objetivos estratégicos da organização e compreender o porquê da existência do sistema. Esta visão estabelece a base para todas as decisões subsequentes, garantindo que o sistema seja relevante e viável comercialmente. (Raymond, 1994)
+
+**Visão 2 – Requisitos Funcionais**
+&nbsp;&nbsp;&nbsp;&nbsp;Aqui, a ênfase está sobre o que o sistema deve fazer, isto é, suas funcionalidades e interações esperadas. Esta visão especifica os comportamentos e processos esperados, definindo as operações e fluxos que atendem diretamente aos objetivos de negócio identificados na visão anterior. Inclui a descrição de casos de uso, processos de negócio automatizados, e as interações do sistema com usuários e outros sistemas. Ela é essencial para estabelecer um contrato claro entre stakeholders sobre as capacidades e serviços que o sistema deve entregar. Esta visão traduz as necessidades de negócio em operações concretas do sistema. (Linington, 1994)
+
+**Visão 3 – Requisitos Não Funcionais**
+&nbsp;&nbsp;&nbsp;&nbsp;Esta visão foca no como o sistema deve se comportar em termos de qualidade, desempenho e conformidade. Ela aborda aspectos críticos como usabilidade, regras de negócio e conformidade legal, SLAs (contratos e penalidades), desempenho e tempo de resposta, volume de acesso simultâneo, rastreabilidade, segurança (security e safety) e consumo de recursos financeiros e computacionais. Os elementos incluem todas as restrições que moldam a arquitetura e a implementação. Essa visão garante que o sistema atenda aos critérios de qualidade e restrições operacionais exigidas pelo ambiente de negócio, impactando diretamente o design técnico. (Raymond, 1994)
+
+**Visão 4 – Mecanismos de Engenharia**
+&nbsp;&nbsp;&nbsp;&nbsp;Esta visão descreve a estrutura técnica interna do sistema e suas interconexões. Ela especifica camadas de processamento, conectividade, persistência de dados, componentes de interface, algoritmos, integrações e mecanismos (filas, eventos, sincronização temporal, etc.) que viabilizam as funcionalidades. Os elementos incluem a decomposição do sistema em componentes, suas interfaces e a forma como interagem. Através dessa etapa, é possível traduzir requisitos funcionais e não funcionais em uma arquitetura técnica viável, equilibrando as necessidades de negócio com as restrições de engenharia. Esta visão detalha como o sistema é construído internamente. (Linington, 1994)
+
+**Visão 5 – Tecnologia**
+&nbsp;&nbsp;&nbsp;&nbsp;Esta visão foca nas decisões tecnológicas e infraestruturais específicas que serão utilizadas para implementar o sistema. Ela envolve a seleção de frameworks, fabricantes de hardware, fornecedores de serviços, componentes de software, linguagens de programação e outras tecnologias concretas que irão materializar a visão arquitetônica definida nas visões anteriores. Os elementos aqui são as escolhas de plataformas, ferramentas e ambientes de execução. Esta etapa garante que as decisões técnicas sejam consistentes com as metas do sistema e as restrições impostas pelo ambiente operacional, finalizando o ciclo de design com as soluções práticas. (Raymond, 1994)
 
 # `<a name="c3"></a>`3. Desenvolvimento e Resultados
 
