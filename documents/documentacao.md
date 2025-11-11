@@ -77,7 +77,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Central para a RM-ODP é o conceito de "visões" (viewpoints), que permitem abordar diferentes aspectos do sistema de forma independente, mas inter-relacionada. Cada visão foca em um conjunto específico de preocupações, desde os objetivos de negócio até as escolhas tecnológicas concretas. Essa separação de preocupações facilita a compreensão do sistema por diversos stakeholders, cada um com seu próprio conjunto de interesses e conhecimentos, promovendo uma comunicação clara e alinhada durante todo o ciclo de vida do desenvolvimento.
 
-&nbsp;&nbsp;&nbsp;&nbsp;As etapas enunciadas a seguir foram inspiradas e **adaptadas** dos trabalhos iniciais que pavimentaram o caminho para o entendimento de modelos de processamento distribuído, como os de Linington (1994) e Raymond (1994). Ao aplicar essas visões, é possível garantir que todos os aspectos relevantes de um sistema distribuído sejam considerados, desde sua motivação estratégica até sua implementação técnica, assegurando um alinhamento contínuo com os objetivos organizacionais.
+&nbsp;&nbsp;&nbsp;&nbsp;As etapas enunciadas a seguir (figura X) foram inspiradas e **adaptadas** dos trabalhos iniciais que pavimentaram o caminho para o entendimento de modelos de processamento distribuído, como os de Linington (1994) e Raymond (1994). Ao aplicar essas visões, é possível garantir que todos os aspectos relevantes de um sistema distribuído sejam considerados, desde sua motivação estratégica até sua implementação técnica, assegurando um alinhamento contínuo com os objetivos organizacionais.
 
 <div align="center">
 
