@@ -1040,6 +1040,6 @@ $$
 \tau = R \times C
 $$
 
-&emsp;O produto da resistência pela capacitância nos dá um resultado em segundos devido às dimensões envolvidas no cálculo. A resistência $R$ é dada em Ohms ($\Omega$) que possui as dimensões $\frac{V}{A}$ e a capacitância $C$ é dada em Farad ($F$) possui as dimensões $A\times s$, por isso o produto entre as duas grandezas nos dá um resultado em segundos.
+&emsp;O produto da resistência pela capacitância nos dá um resultado em segundos devido às dimensões envolvidas no cálculo. A resistência $R$ é dada em Ohms ($\Omega$) que possui as dimensões $\frac{V}{A}$ e a capacitância $C$ é dada em Farad ($F$) possui as dimensões $\frac{A\times s}{V}$, por isso o produto entre as duas grandezas nos dá um resultado em segundos.
 
 &emsp;A constante de tempo do circuito representa o tempo necessário  para que o capacitor carregue até $63,2\%$ de sua tensão total, então o valor de $\tau$ deve ser considerávelmente maior que o tempo do bouncing para que o microcontrolador "veja" a tensão no capacitor subindo suavemente, já que os sinais do bouncing serão rápidos demais para deixar o capacitor descarregar de forma significativa. Mas se o $\tau$ escolhido for muito alto, o botão parecerá atrasado para o usuário, então o valor deve ser testado e escolhido com cuidado.
