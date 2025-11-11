@@ -1042,6 +1042,8 @@ COOPER, Alan. **The Inmates Are Running the Asylum: Why High-Tech Products Drive
 
 ISO25000.COM. **ISO 25010: System and Software Quality Models. [s.d.]**. Disponível em: https://iso25000.com/index.php/en/iso-25000-standards/iso-25010. Acesso em: 07 nov. 2025.
 
+LININGTON, P. F. RM-ODP: The Architecture. ISO/IEC JTC1/SC7/WG7 Working Group on ODP, 1994.
+
 MINUCCI, D.; PENHA, R.; GONÇALVES, M. L. A.; COSTA FILHO, J. R. da; BRANDÃO, A. C. L. **Análise de requisitos de software com foco nos stakeholders: estudo de caso de uma empresa de estrada de rodagem**. Revista Foco, Curitiba (PR), v. 17, n. 1, p. 01-13, 2024.
 
 NAPOLEÃO, Bianca Minetto. **Matriz de Riscos (Matriz de Probabilidade e Impacto)**. [S. l.], 26 jun. 2019. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 20 out. 2025.
@@ -1050,8 +1052,11 @@ OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. **Value Prop
 
 PORTER, Michael E. **Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência**. 7. ed. Rio de Janeiro: Elsevier, 2004. Acesso em: 23 out. 2025.
 
+RAYMOND, K. Reference Model of Open Distributed Processing: Introduction. ISO/IEC JTC1/SC7/WG7 Working Group on ODP, 1994.
+
 RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil.** [S. l.], 15 abr. 2025. Disponível em: https://www.imprensa.renault.com.br/release/item/renault-kardian-atinge-50-mil-unidades-produzidas-no-brasil?utm_source=carro.blog.br. Acesso em: 21 out. 2025.
 
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
 
 REUTERS. **Vendas de carros na Europa sobem 0,9% em 2024**. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
+
