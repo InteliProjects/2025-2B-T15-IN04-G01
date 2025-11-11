@@ -1021,3 +1021,25 @@ RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
 
 REUTERS. **Vendas de carros na Europa sobem 0,9% em 2024**. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
+
+## Anexos
+
+### Fundamentação Teórica
+
+&emsp;Como estamos utilizando botões em nossa solução, será necessário implementar um circuito $RC$ para evitar o fenômeno de _bouncing_. O _bouncing_ ocorre pois quando pressionamos um botão, forçamos o contato entre dois condutores e quando há oscilações entre dois corpos, há energia cinética tranferida entre eles, e essa energia provoca microoscilações até os contatos se estabilizarem em posição de repouso, ou seja, até o repouso o botão "quica" muitas vezes, gerando muitos sinais muito rápidos.
+
+&emsp;E o circuito $RC$ é um circuito com um resistor ($R$) e um capacitor ($C$) podendo ser ligados em série ou em paralelo e serve para impedir o _bouncing_ priorizando sinais mais lentos. Esta priorização ocorre porque o capacitor funciona como uma pequena bateria temporária que não carrega instantaneamente, faz isso de forma gradual e a velocidade de carga é controlada pelo resistor. A tensão ($V_C$) em qualquer instante de tempo $t$ em segundos desde o início da fase de carga é descrita pela equação:
+
+$$
+V_C(t) = V_S \times (1 - e^{-\frac{t}{\tau}})
+$$
+
+&emsp;Onde $V_S$ é a tensão máxima do capacitor e $\tau$ é a constante de tempo do circuito, o elemento principal que define o quão lento será o circuito $RC$, e seu valor é dado pela equação:
+
+$$
+\tau = R \times C
+$$
+
+&emsp;O produto da resistência pela capacitância nos dá um resultado em segundos devido às dimensões envolvidas no cálculo. A resistência $R$ é dada em Ohms ($\Omega$) que possui as dimensões $\frac{V}{A}$ e a capacitância $C$ é dada em Farad ($F$) possui as dimensões $\frac{A\times s}{V}$, por isso o produto entre as duas grandezas nos dá um resultado em segundos.
+
+&emsp;A constante de tempo do circuito representa o tempo necessário  para que o capacitor carregue até $63,2\%$ de sua tensão total, então o valor de $\tau$ deve ser considerávelmente maior que o tempo do bouncing para que o microcontrolador "veja" a tensão no capacitor subindo suavemente, já que os sinais do bouncing serão rápidos demais para deixar o capacitor descarregar de forma significativa. Mas se o $\tau$ escolhido for muito alto, o botão parecerá atrasado para o usuário, então o valor deve ser testado e escolhido com cuidado.
