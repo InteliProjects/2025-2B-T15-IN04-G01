@@ -1028,13 +1028,13 @@ REUTERS. **Vendas de carros na Europa sobem 0,9% em 2024**. [S. l.], 21 jan. 202
 
 &emsp;Como estamos utilizando botões em nossa solução, será necessário implementar um circuito $RC$ para evitar o fenômeno de _bouncing_. O _bouncing_ ocorre pois quando pressionamos um botão, forçamos o contato entre dois condutores e quando há oscilações entre dois corpos, há energia cinética tranferida entre eles, e essa energia provoca microoscilações até os contatos se estabilizarem em posição de repouso, ou seja, até o repouso o botão "quica" muitas vezes, gerando muitos sinais muito rápidos.
 
-&emsp;E o circuito $RC$ é um circuito com um resistor ($R$) e um capacitor ($C$) podendo ser ligados em série ou em paralelo e serve para impedir o _bouncing_ priorizando sinais mais lentos. Esta priorização ocorre porque o capacitor funciona como uma pequena bateria temporária que não carrega instântaneamente, faz isso de forma gradual e a velocidade de carga é controlada pelo resistor. A tensão ($V_C$) em qualquer instante de tempo $t$ em segundos desde o início da fase de carga é descrita pela equação:
+&emsp;E o circuito $RC$ é um circuito com um resistor ($R$) e um capacitor ($C$) podendo ser ligados em série ou em paralelo e serve para impedir o _bouncing_ priorizando sinais mais lentos. Esta priorização ocorre porque o capacitor funciona como uma pequena bateria temporária que não carrega instantaneamente, faz isso de forma gradual e a velocidade de carga é controlada pelo resistor. A tensão ($V_C$) em qualquer instante de tempo $t$ em segundos desde o início da fase de carga é descrita pela equação:
 
 $$
 V_C(t) = V_S \times (1 - e^{-\frac{t}{\tau}})
 $$
 
-&emsp;Onde $V_S$ é a tensão máxima do capacitor e $\tau$ é a constante de tempo do circuito, o elemento principal que define o quão lento será o circuito, e seu valor é dado pela equação:
+&emsp;Onde $V_S$ é a tensão máxima do capacitor e $\tau$ é a constante de tempo do circuito, o elemento principal que define o quão lento será o circuito $RC$, e seu valor é dado pela equação:
 
 $$
 \tau = R \times C
