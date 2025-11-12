@@ -59,13 +59,19 @@ void setup() {
   }
   
   // configura os botões 
-  pinMode(13, INPUT_PULLUP);
-  pinMode(14, INPUT_PULLUP);
-
-  // inicializa o  LCD
   pinMode(botaoSelecionaPista, INPUT_PULLUP);
   pinMode(botaoConfirmaPista, INPUT_PULLUP);
-  pinMode(botaoFinalizaTeste, INPUT_PULLUP);;
+  pinMode(botaoFinalizaTeste, INPUT_PULLUP);
+
+  // inicializa o LCD
+  lcd.init();       
+  lcd.backlight();   
+  lcd.clear();
+  lcd.setCursor(0, 0);
+  lcd.print("Clique no botao");
+  lcd.setCursor(0, 1);
+  lcd.print("para iniciar");
+  Serial.println("Sistema pronto.");
 }
 
 void loop() {
