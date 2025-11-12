@@ -53,16 +53,19 @@ void setup() {
   Wire.begin(21, 22);
 
   // inicializa o acelerômetro
-  acelerometro.begin();
+  if (!acelerometro.begin()) {
+    Serial.println("Erro ao inicializar o acelerômetro, meu caro dev!");
+    while (1);
+  }
   
   // configura os botões 
   pinMode(13, INPUT_PULLUP);
   pinMode(14, INPUT_PULLUP);
 
   // inicializa o  LCD
-  lcd.init();       
-  lcd.backlight();   
-  lcd.clear();
+  pinMode(botaoSelecionaPista, INPUT_PULLUP);
+  pinMode(botaoConfirmaPista, INPUT_PULLUP);
+  pinMode(botaoFinalizaTeste, INPUT_PULLUP);;
 }
 
 void loop() {
