@@ -1021,3 +1021,23 @@ RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
 
 REUTERS. **Vendas de carros na Europa sobem 0,9% em 2024**. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
+
+# MATEMATICA
+I) Calculamos a resistência equivalente do circuito com as informações que temos<br>
+Req = $\frac{68*10^{3}*R2}{R2+68*10^{3}}$<br>
+II) Agora, calculamos a R2 com base na constante de tempo = 60 segundos<br>
+$\tau = C * Req$ <br>
+$\ 60 = 2,2*10^{-3} $ * $\frac{68*10^{3}*R2}{R2+68*10^{3}} $ <br>
+$\frac{6*10}{2,2*10^{-3}} $ = $\frac{68*10^{3}*R2}{R2+68*10^{3}} $<br>
+$\frac{6*10^{4}}{2,2} $ = $\frac{68*10^{3}*R2}{R2+68*10^{3}} $<br>
+$\ 6*10^{4}*R2 + 408* 10^{7} = 149,6*10^{3}*R2$<br>
+$\ 149,6*10^{3}*R2 - 60*10^{3}*R2 = 408*10^{7}$<br>
+$\ 89,6*10^{3}*R2 = 408*10^{7}$<br>
+R2 = $\frac{408*10^{7}}{89,6*10^{3}}$<br>
+R2 ~= $\ 45,5Ω$<br>
+III) Testando com o resistor que temos disponível: 47KΩ
+Req = $\frac{68*10^{3}*47*10^{3}}{47*10^{3}+68*10^{3}} $<br>
+Req ~= $\ 27,79KΩ $<br>
+$\tau = 2,2*10^{-3} * 27,79*10^{3}$ <br>
+$\tau ~= 61,14 segundos$<br>
+Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo teórica 61,74 segundos.
