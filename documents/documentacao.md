@@ -1040,4 +1040,4 @@ Req = $\frac{68*10^{3}*47*10^{3}}{47*10^{3}+68*10^{3}} $<br>
 Req ~= $\ 27,79KΩ $<br>
 $\tau = 2,2*10^{-3} * 27,79*10^{3}$ <br>
 $\tau ~= 61,14 segundos$<br>
-Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo teórica 61,74 segundos.
+Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos ut\ilizar o resistor de 47KΩ e temos como constante de tempo teórica 61,74 segundos.
