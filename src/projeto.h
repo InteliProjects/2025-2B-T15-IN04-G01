@@ -153,7 +153,7 @@ void loop() {
 
       //Exibe no LCD as informações do piezo e do acelerômetro.
       lcd.setCursor(0, 0);
-      lcd.print("Acel: ");
+      lcd.print("Ac(x): ");
       lcd.print(ax, 2);
       lcd.print(" m/s^2   ");
 
@@ -163,7 +163,7 @@ void loop() {
       lcd.print("/100    ");
 
       //Mostrando os dados no monitor serial.
-      Serial.print("Acel: ");
+      Serial.print("Ac(x):");
       Serial.print(ax, 2);
       Serial.print(" | Vibr: ");
       Serial.println(medida_piezo, 2);
