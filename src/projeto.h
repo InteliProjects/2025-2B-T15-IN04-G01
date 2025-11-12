@@ -132,7 +132,6 @@ void loop() {
           lcd.clear();
           lcd.print("Pista confirmada");
           ultimo_tempo_botao = agora;
-          delay(200);
           lcd.clear();
         }
       }
