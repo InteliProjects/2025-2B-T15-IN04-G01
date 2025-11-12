@@ -22,6 +22,10 @@ const uint8_t botaoConfirmaPista = 14;
 const uint8_t botaoFinalizaTeste = 27;
 const uint8_t pinoPiezo = 34;
 
+//Estado dos botões (início e finalização do teste).
+int estadoAtualBotaoFinalizaTeste = LOW;
+int estadoAnteriorBotaoFinalizaTeste = LOW;
+
 class Leds{
   private:
     int _led;
