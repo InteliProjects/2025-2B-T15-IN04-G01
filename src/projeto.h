@@ -16,6 +16,11 @@ unsigned long tempo_atual = millis();
 unsigned long tempo_atual_recarga = millis();
 unsigned long ultimo_tempo_recarga = 0;
 
+//Pinos dos botões.
+const uint8_t botaoSelecionaPista = 13;
+const uint8_t botaoConfirmaPista = 14;
+const uint8_t botaoFinalizaTeste = 27;
+const uint8_t pinoPiezo = 34;
 
 class Leds{
   private:
