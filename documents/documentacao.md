@@ -791,11 +791,24 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 
 <br>
 
+<p align = "center" > Quadro X - Componentes utilizados na solução </p>
+
 | Componente | Especificações | Contribuição para o dispositivo | Justificativa de escolha |
 |-----------------|-----------------|-----------------|-----------------|
 | ESP32 WROOM 32D | ESPECIFICAÇÃO | Miconcontrolador que interconecta todo o circuito, lê os dados coletados por meio dos sensores e realiza a transmissão via Wi-Fi dos dados coletados. | O microcontrolador ESP32 foi escolhido para compor o dispositivo da solução, principalmente por conta da sua capacidade de integração Wi-Fi, além de possuir mais portas que permitem a utilização de mais componentes. |
 | Sensor Piezoelétrico | ESPECIFICAÇÃO | O sensor piezoelétrico converte a vibração, pressão e força mecânica em energia elétrica, coletando assim os dados necessários para verificação de ruídos do veículo. | Este sensor foi escolhido por conta do seu nível de sensibilidade a ondas de vibração que é essencial para a compreensão do nível de ruídos mecânicos presentes no veículo de teste. |
-| Modulo de leitura do sensor piezoelétrico | ESPECIFICAÇÃO |  ||
+| Módulo de leitura do sensor piezoelétrico | ESPECIFICAÇÃO | Converte os dados captados pelo sensor piezoelétrico em energia. | A coleta dos dados sobre ruído é fundamental para a identificação dos ruídos mecânicos emitidos pelas peças do veículo. |
+| Sensor de Aceleração (Acelerômetro) | ESPECIFICAÇÃO | Capta dados de aceleração e pressão gravitacional em três eixos (x, y e z). | A captação dos dados em três eixos auxilia na identificação da direção do ruído. |
+| Display LDC | ESPECIFICAÇÃO | Mostra visualmente as opções de circuito, mensagem de início e finalização do teste, mostra visualmente os dados que são coletados. | Escolhemos o Display LCD para a lógica visual do dispositivo, pois ele é simples e fácil de sem implementado. Além de satisfazer a necessidade de visualização do usuário, sabendo quando um teste é iniciado e quando ele pode ser finalizado. |
+| Módulo de leitura de cartão SD | ESPECIFICAÇÃO |  ||
+| Cartão SD 32GB | ESPECIFICAÇÃO |  |  |
+| Resistor | ESPECIFICAÇÃO |||
+| Botão para ligar/desligar ||||
+| Botão para selecionar pista ||||
+| Botão para trocar pista ||||
+| LED (para sinalizar que o dispositivo está ligado)||||
+
+<p align = "center" > Fonte: material produzido pelos autores (2025). </p>
 
 
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
