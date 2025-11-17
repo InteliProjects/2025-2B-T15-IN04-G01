@@ -683,6 +683,20 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ###### [RF02]
 
+&ensp; O dispositivo da solução deve ofertar pelo menos três tipos diferentes de circuitos de realização de teste.
+
+- Nível de prioridade:
+- Regra de negócio: 
+
+###### [RF03]
+
+&ensp; O dispositivo da solução deve ser integrado a um Display LDC para facilitar a interação do usuário com a solução.
+
+- Nível de prioridade: 
+- Regra de Negócios:
+
+###### [RF04]
+
 &ensp; 
 
 
