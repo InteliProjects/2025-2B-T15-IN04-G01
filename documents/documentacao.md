@@ -1044,6 +1044,24 @@ $$
 
 &emsp;A constante de tempo do circuito representa o tempo necessário  para que o capacitor carregue até $63,2\%$ de sua tensão total, então o valor de $\tau$ deve ser considerávelmente maior que o tempo do bouncing para que o microcontrolador "veja" a tensão no capacitor subindo suavemente, já que os sinais do bouncing serão rápidos demais para deixar o capacitor descarregar de forma significativa. Mas se o $\tau$ escolhido for muito alto, o botão parecerá atrasado para o usuário, então o valor deve ser testado e escolhido com cuidado.
 
+
+### Calculos + Montagem do circuito
+
+
+### Comparação dos Dados Experimentais e Teóricos
+
+&emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo:
+
+<p align="center"> Figura 31 - Gráfico de Tensão (V) por Tempo (S)</p>
+<img src="../assets/grafico-tensao.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+&emsp;Os dados experimentais são os pontos vermelhos do _scatterplot_, e os dados teóricos são representados pela curva azul descrita pela equação apresentada na seção de Fundamentação Teórica. Visualmente, é possível notar que os dados experimentais seguem a tendência da curva teórica, um crescimento muito parecido com o logístico, conforme é esperado em um processo de carga de um capacitor em um circuito $RC$.
+
+### Interpretação dos Resultados
+
+&emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. As pequenas variações e desalinhamentos dos dados experimentais são comuns e geralmente associados a fatores de tolerância dos componentes e ruídos de leitura do sistema.
 ### Projeto e cálculo
 Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
 I) Calculamos a resistência equivalente do circuito com as informações que temos<br>
