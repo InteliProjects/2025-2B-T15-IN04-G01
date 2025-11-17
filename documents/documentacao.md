@@ -1045,22 +1045,39 @@ $$
 &emsp;A constante de tempo do circuito representa o tempo necessário  para que o capacitor carregue até $63,2\%$ de sua tensão total, então o valor de $\tau$ deve ser considerávelmente maior que o tempo do bouncing para que o microcontrolador "veja" a tensão no capacitor subindo suavemente, já que os sinais do bouncing serão rápidos demais para deixar o capacitor descarregar de forma significativa. Mas se o $\tau$ escolhido for muito alto, o botão parecerá atrasado para o usuário, então o valor deve ser testado e escolhido com cuidado.
 
 ### Projeto e cálculo
-Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
-I) Calculamos a resistência equivalente do circuito com as informações que temos<br>
-Req = $\frac{68*10^{3}*R2}{R2+68*10^{3}}$<br>
-II) Agora, calculamos a R2 com base na constante de tempo = 60 segundos<br>
-$\tau = C * Req$ <br>
-$\ 60 = 2,2*10^{-3} $ * $\frac{68*10^{3}*R2}{R2+68*10^{3}} $ <br>
-$\frac{6*10}{2,2*10^{-3}} $ = $\frac{68*10^{3}*R2}{R2+68*10^{3}} $<br>
-$\frac{6*10^{4}}{2,2} $ = $\frac{68*10^{3}*R2}{R2+68*10^{3}} $<br>
-$\ 6*10^{4}*R2 + 408* 10^{7} = 149,6*10^{3}*R2$<br>
-$\ 149,6*10^{3}*R2 - 60*10^{3}*R2 = 408*10^{7}$<br>
-$\ 89,6*10^{3}*R2 = 408*10^{7}$<br>
-R2 = $\frac{408*10^{7}}{89,6*10^{3}}$<br>
-R2 ~= $\ 45,5Ω$<br>
+&emsp;Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
+I) Calculamos a resistência equivalente do circuito com as informações que temos
+
+$$ R_{eq} = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+II) Agora, calculamos a R2 com base na constante de tempo = 60 segundos
+
+$$ τ = C * R_{eq} $$
+
+$$ 60 = 2,2*10^{-3} * \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$\frac{6*10}{2,2*10^{-3}}  = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$\frac{6*10^{4}}{2,2}  = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$6*10^{4}*R_{2} + 408* 10^{7} = 149,6*10^{3}*R_{2}$$
+
+$$ 149,6*10^{3}*R_{2} - 60*10^{3}*R_{2} = 408*10^{7}$$
+
+$$ 89,6*10^{3}*R_{2} = 408*10^{7}$$
+
+$$ R_{2} = \frac{408*10^{7}}{89,6*10^{3}}$$
+
+$$ R_{2} ~=  45,5KΩ$$
+
 III) Testando com o resistor que temos disponível: 47KΩ
-Req = $\frac{68*10^{3}*47*10^{3}}{47*10^{3}+68*10^{3}} $<br>
-Req ~= $\ 27,79KΩ $<br>
-$\tau = 2,2*10^{-3} * 27,79*10^{3}$ <br>
-$\tau ~= 61,14 segundos$<br>
+
+ $$R_{eq} = \frac{68*10^{3}*47*10^{3}}{47*10^{3}+68*10^{3}} $$
+
+ $$R_{eq} ~= 27,79KΩ $$
+
+ $$ τ = 2,2*10^{-3} * 27,79*10^{3} $$
+
+$$ τ ~= 61,14 segundos $$
+
 Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo teórica 61,74 segundos.
