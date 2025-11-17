@@ -779,15 +779,11 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 &nbsp; &nbsp; &nbsp; &nbsp; Os requisitos não funcionais vão garantir a qualidade do dispositivo e plataforma da solução desenvolvida, indicando o que o sistema pode fazer para agir com segurança, eficiência de performance e usabilidade.
 
 
-### 3.3.3. Arquitetura da Solução (sprint 3)
+### 3.3.3. Arquitetura da Solução 
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
 
-_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
-
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
-
-O diagrama de arquitetura deve:_
+&ensp; A arquitetura da solução se trata do planejamento da execução de um projeto. Esta é uma metodologia muito utilizada não só por arquitetos de construções civís, como também por arquitetos de software como orientação de implementação de uma solução. No caso deste presente projeto também não se faz diferente, antes da implementação física do projeto, foi necessário que desenvolvamos o planejamento da arquitetura da solução, bem como a associação da utilidade de cada componente escolhido. Além disso, também foi realizado a associação de cada requisito funcional e não funcional levantado nas sessões anteriores. 
 
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
 - _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
