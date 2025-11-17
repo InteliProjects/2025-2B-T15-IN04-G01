@@ -783,7 +783,20 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
 
-&ensp; A arquitetura da solução se trata do planejamento da execução de um projeto. Esta é uma metodologia muito utilizada não só por arquitetos de construções civís, como também por arquitetos de software como orientação de implementação de uma solução. No caso deste presente projeto também não se faz diferente, antes da implementação física do projeto, foi necessário que desenvolvamos o planejamento da arquitetura da solução, bem como a associação da utilidade de cada componente escolhido. Além disso, também foi realizado a associação de cada requisito funcional e não funcional levantado nas sessões anteriores. 
+&ensp; A arquitetura da solução se trata do planejamento da execução de um projeto. Esta é uma metodologia muito utilizada não só por arquitetos de construções civís, como também por arquitetos de software como orientação de implementação de uma solução. No caso deste presente projeto também não se faz diferente, antes da implementação física do projeto, foi necessário que realizemos o planejamento da arquitetura da solução, bem como a associação da utilidade de cada componente escolhido e de cada requisito funcional e não funcional levantado nas sessões anteriores. 
+
+<br>
+
+&ensp; Diante disso, para o melhor entendimento dos componentes utilizados no projeto Barbegazi, produzimos o seguinte quadro: 
+
+<br>
+
+| Componente | Especificações | Contribuição para o dispositivo | Justificativa de escolha |
+|-----------------|-----------------|-----------------|-----------------|
+| ESP32 WROOM 32D | ESPECIFICAÇÃO | Miconcontrolador que interconecta todo o circuito, lê os dados coletados por meio dos sensores e realiza a transmissão via Wi-Fi dos dados coletados. | O microcontrolador ESP32 foi escolhido para compor o dispositivo da solução, principalmente por conta da sua capacidade de integração Wi-Fi, além de possuir mais portas que permitem a utilização de mais componentes. |
+| Sensor Piezoelétrico | ESPECIFICAÇÃO | O sensor piezoelétrico converte a vibração, pressão e força mecânica em energia elétrica, coletando assim os dados necessários para verificação de ruídos do veículo. | Este sensor foi escolhido por conta do seu nível de sensibilidade a ondas de vibração que é essencial para a compreensão do nível de ruídos mecânicos presentes no veículo de teste. |
+| Modulo de leitura do sensor piezoelétrico | ESPECIFICAÇÃO |  ||
+
 
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
 - _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
