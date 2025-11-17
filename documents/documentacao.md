@@ -800,13 +800,13 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 | Módulo de leitura do sensor piezoelétrico | ESPECIFICAÇÃO | Converte os dados captados pelo sensor piezoelétrico em energia. | A coleta dos dados sobre ruído é fundamental para a identificação dos ruídos mecânicos emitidos pelas peças do veículo. |
 | Sensor de Aceleração (Acelerômetro) | ESPECIFICAÇÃO | Capta dados de aceleração e pressão gravitacional em três eixos (x, y e z). | A captação dos dados em três eixos auxilia na identificação da direção do ruído. |
 | Display LDC | ESPECIFICAÇÃO | Mostra visualmente as opções de circuito, mensagem de início e finalização do teste, mostra visualmente os dados que são coletados. | Escolhemos o Display LCD para a lógica visual do dispositivo, pois ele é simples e fácil de sem implementado. Além de satisfazer a necessidade de visualização do usuário, sabendo quando um teste é iniciado e quando ele pode ser finalizado. |
-| Módulo de leitura de cartão SD | ESPECIFICAÇÃO |  ||
-| Cartão SD 32GB | ESPECIFICAÇÃO |  |  |
-| Resistor | ESPECIFICAÇÃO |||
-| Botão para ligar/desligar ||||
-| Botão para selecionar pista ||||
-| Botão para trocar pista ||||
-| LED (para sinalizar que o dispositivo está ligado)||||
+| Módulo de leitura de cartão SD | ESPECIFICAÇÃO | O módulo de leitura de cartão SD serve para ler o cartão de memória adicionado a solução | A escolha dele se fez por meio do seu suporte ao cartão micro SD de 32GB. |
+| Cartão SD 32GB | ESPECIFICAÇÃO | Guarda os dados temporáriamente enquanto o ESP32 não encontra conexão a rede Wi-Fi | O cartão micro SD de 32GB tem capacidade satisfatória para o objetivo do dispositivo, visto que os dados serão armazenado apenas temporáriamente. |
+| Resistor | ESPECIFICAÇÃO | Reduz a corrente elétrica transmitida pelo ESP32 ao LED implementado | Para o funcionamento ideal do LED no dispositivo, nós |
+| Botão para ligar/desligar | ESPECIFICAÇÃO |||
+| Botão para selecionar pista | ESPECIFICAÇÃO |||
+| Botão para trocar pista | ESPECIFICAÇÃO |||
+| LED (para sinalizar que o dispositivo está ligado)| ESPECIFICAÇÃO |||
 
 <p align = "center" > Fonte: material produzido pelos autores (2025). </p>
 
