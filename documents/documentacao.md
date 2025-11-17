@@ -666,8 +666,25 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas.
 
-<div align = "center">
-<p>Quadro 5 - Requisitos Funcionais</p>
+&ensp; Para melhor entendimento da ordem de prioridade de cada requisito funcional, foram estabelecidos três níveis de prioridade, sendo eles:
+
+- Essencial: Algo indispensável para o funcionamento adequando da solução (Nível mais alto de prioridade).
+- Importante: Algo que pode ser considerado significativo para o funcionamento adequando da solução (Nível médio de prioridade).
+- Desejável: Algo que não é essencial para o funcionamento adequado da solução, mas que agrega valor ao ser realizado. (Nível baixo de prioridade).
+
+&ensp; A seguir, o detalhamento dos requisitos funcionais é apresentado como: 
+
+###### [RF01]
+
+ &ensp; Os dados de ruídos mecânicos devem ser captados por meio do sensor piezoelétrico e do sensor de acelereção.
+
+- Nível de prioridade: Essencial.
+- Regra de negócio: Captação de ruídos mecânicos.
+
+###### [RF02]
+
+&ensp; 
+
 
 | **RF#** | **Descrição**                                                                                                                                              | **Regra de negócio**                      |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------ |
@@ -810,7 +827,7 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 
 <p align = "center" > Fonte: material produzido pelos autores (2025). </p>
 
-&ensp; Agora que você conhece mais sobre os componentes utilizados no projeto Barbegazi, é fundamental que compreenda em que parte dos requisitos funcionais cada um deles se encaixam e como compôem a solução. A seguir, confira os requisitos:
+&ensp; Agora que você conhece mais sobre os componentes utilizados no projeto Barbegazi, é fundamental que compreenda em que parte dos requisitos funcionais cada um deles se encaixam e como compôem a solução. A seguir, confira os requisitos levantados na seção 3.3.1:
 
 - RF01: 
 
