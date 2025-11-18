@@ -1046,7 +1046,54 @@ $$
 
 
 ### Calculos + Montagem do circuito
+&emsp;Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
+I) Calculamos a resistência equivalente do circuito com as informações que temos
 
+$$ R_{eq} = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+II) Agora, calculamos a R2 com base na constante de tempo = 60 segundos
+
+$$ τ = C * R_{eq} $$
+
+$$ 60 = 2,2*10^{-3} * \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$\frac{6*10}{2,2*10^{-3}}  = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$\frac{6*10^{4}}{2,2}  = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$6*10^{4}*R_{2} + 408* 10^{7} = 149,6*10^{3}*R_{2}$$
+
+$$ 149,6*10^{3}*R_{2} - 60*10^{3}*R_{2} = 408*10^{7}$$
+
+$$ 89,6*10^{3}*R_{2} = 408*10^{7}$$
+
+$$ R_{2} = \frac{408*10^{7}}{89,6*10^{3}}$$
+
+$$ R_{2} ~=  45,5KΩ$$
+
+III) Testando com o resistor que temos disponível: 47KΩ
+
+ $$R_{eq} = \frac{68*10^{3}*47*10^{3}}{47*10^{3}+68*10^{3}} $$
+
+ $$R_{eq} ~= 27,79KΩ $$
+
+ $$ τ = 2,2*10^{-3} * 27,79*10^{3} $$
+
+$$ τ ~= 61,14 segundos $$
+
+&emsp;Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo teórica 61,74 segundos.
+
+#### Montagem 
+<img src="../assets/circuitoRC.jpg">
+Componentes:
+
+-> 1 - Resistor 47KΩ
+
+-> 1 - Resistor 68KΩ
+
+-> 1 - Capacitor 2200μF
+
+-> 3 Jumpers macho-macho
 
 ### Comparação dos Dados Experimentais e Teóricos
 
