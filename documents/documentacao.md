@@ -1079,53 +1079,38 @@ III) Testando com o resistor que temos disponível: 47KΩ
 
  $$ τ = 2,2*10^{-3} * 27,79*10^{3} $$
 
-$$ τ ~= 61,14 segundos $$
+$$ τ ~= 61,14 s $$
 
-&emsp;Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo teórica 61,74 segundos.
+&emsp;Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo $\tau=$ 61,74 segundos.
 
 #### Montagem 
+
+<p align="center"> Figura 31 - Circuito físico</p>
 <img src="../assets/circuitoRC.jpg">
-Componentes:
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
 
--> 1 - Resistor 47KΩ
+A montagem do circuito $RC$ foi feita utilizando os seguintes componentes:
 
--> 1 - Resistor 68KΩ
+* 1 - Resistor 47KΩ
 
--> 1 - Capacitor 2200μF
+* 1 - Resistor 68KΩ
 
--> 3 Jumpers macho-macho
+* 1 - Capacitor 2200μF
+
+* 3 Jumpers macho-macho
 
 ### Comparação dos Dados Experimentais e Teóricos
 
 &emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo:
 
-<p align="center"> Figura 31 - Gráfico de Tensão (V) por Tempo (S)</p>
+<p align="center"> Figura 32 - Gráfico de Tensão (V) por Tempo (S)</p>
 <img src="../assets/grafico-tensao.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
 &emsp;Os dados experimentais são os pontos vermelhos do _scatterplot_, e os dados teóricos são representados pela curva azul descrita pela equação apresentada na seção de Fundamentação Teórica. Visualmente, é possível notar que os dados experimentais seguem a tendência da curva teórica, um crescimento muito parecido com o logístico, conforme é esperado em um processo de carga de um capacitor em um circuito $RC$.
 
-### Interpretação dos Resultados
+### Conclusão e Interpretação dos Resultados
 
 &emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. As pequenas variações e desalinhamentos dos dados experimentais são comuns e geralmente associados a fatores de tolerância dos componentes e ruídos de leitura do sistema.
-### Projeto e cálculo
-Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
-I) Calculamos a resistência equivalente do circuito com as informações que temos<br>
-Req = $\frac{68*10^{3}*R2}{R2+68*10^{3}}$<br>
-II) Agora, calculamos a R2 com base na constante de tempo = 60 segundos<br>
-$\tau = C * Req$ <br>
-$\ 60 = 2,2*10^{-3} $ * $\frac{68*10^{3}*R2}{R2+68*10^{3}} $ <br>
-$\frac{6*10}{2,2*10^{-3}} $ = $\frac{68*10^{3}*R2}{R2+68*10^{3}} $<br>
-$\frac{6*10^{4}}{2,2} $ = $\frac{68*10^{3}*R2}{R2+68*10^{3}} $<br>
-$\ 6*10^{4}*R2 + 408* 10^{7} = 149,6*10^{3}*R2$<br>
-$\ 149,6*10^{3}*R2 - 60*10^{3}*R2 = 408*10^{7}$<br>
-$\ 89,6*10^{3}*R2 = 408*10^{7}$<br>
-R2 = $\frac{408*10^{7}}{89,6*10^{3}}$<br>
-R2 ~= $\ 45,5Ω$<br>
-III) Testando com o resistor que temos disponível: 47KΩ
-Req = $\frac{68*10^{3}*47*10^{3}}{47*10^{3}+68*10^{3}} $<br>
-Req ~= $\ 27,79KΩ $<br>
-$\tau = 2,2*10^{-3} * 27,79*10^{3}$ <br>
-$\tau ~= 61,14 s$<br>
-Como a margem de erro é de 10 segundos e $61,14-60 < 10$, podemos utilizar o resistor de 47KΩ e temos como constante de tempo $\tau=61,74$ segundos.
