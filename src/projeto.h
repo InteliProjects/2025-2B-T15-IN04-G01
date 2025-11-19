@@ -37,7 +37,6 @@ uint8_t pinPiezoeletricoZ = 36;
 const uint8_t botaoSelecionaPista = 13;
 const uint8_t botaoConfirmaPista = 14;
 const uint8_t botaoFinalizaTeste = 27;
-const uint8_t pinoPiezo = 34;
 
 int estadoAtualBotaoFinalizaTeste = LOW;
 int estadoAnteriorBotaoFinalizaTeste = LOW;
