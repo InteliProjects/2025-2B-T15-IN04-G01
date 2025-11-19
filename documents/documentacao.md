@@ -1012,12 +1012,33 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
-| **#** | **Configuração do ambiente**                                                                                                             | **Ação do usuário**                                                                | **Resposta esperada do sistema**                                                                                                                  |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 01          | ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização |
+&nbsp;&nbsp;&nbsp;&nbsp;Após as etapas iniciais de teste realizadas anteriormente, esta seção tem como objetivo apresentar os testes realizados no protótipo do projeto desenvolvido na sprint 3, utilizando os protocolos MQTT e I2C responsável por estabelecer a conexão com a tela LCD presente no protótipo. Para analisar os testes realizados é importante compreender as funcionalidades dos respectivos protocolos utilizados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, é possível compreender o MQTT como um protocolo de publicação e assinatura, projetado para conectar dispositivos IoT, fornecendo um meio escalável e confiável de conexão entre dispositivos por meio da internet. Já o protocolo I2C funciona fornecendo comunicação serial síncrona e de baixa velocidade utilizado para realizar a conexão de periféricos em sistemas embarcados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;As situações descritas abarcam diferentes formas de utilização do sistema de forma manual, tendo como objetivo avaliar as funcionalidades dos sensores, exibição das informações coletadas e a capacidade do sistema de detectar ruídos corretamente e enviar os dados obtidos durante os percursos de teste. 
+
+Os resultados dos casos de teste realizados podem ser visualizados na tabela abaixo:
+
+
+<div align = "center">
+    <p>Quadro x - casos de teste do protótipo com protocolo MQTT e I2C </p>
+
+| # | Configuração do ambiente | Ação do usuário | Resposta esperada do sistema |
+|---|---|---|---|
+| 1 | ESP32 conectados com os protocolos MQTT e I2C via circuito. | Usuário aciona o microcontrolador para iniciar coleta de dados em tempo real do sistema | O sistema inicia a leitura dos dados e transporta os dados coletados pelo protocolo MQTT para exibição no visualizador de dados em tempo real. |
+| 2 | Rede wi-fi instável, ESP32 configurado com armazenamento local via cartão microSD para contingência | Usuário inicia o sistema para executar o teste em movimento, apesar da instabilidade da rede. | O sistema armazena o conjunto de dados coletados durante o trajeto através de um cartão microSD e publica os dados via MQTT para visualização dos dados após reconexão wi-fi. |
+| 3 | Sistema físico conectado, botão ligar/desligar funcional acoplado ao dispositivo | Usuário aperta botão de ligar para iniciar o teste | Ao pressionar o botão, é possível visualizar via LCD as opções para selecionar o tipo de pista e iniciar o teste. |
+| 4 | Sistema físico conectado com botão de selecionar pista acoplado ao dispositivo | Usuário aperta botão para navegar entre as opções | Ao pressionar o botão, é possível navegar entre as opções disponíveis para selecionar a pista desejada |
+| 5 | Sistema físico conectado com botão de confirmar seleção da pista acoplado ao dispositivo | Usuário aperta o botão confirmar a seleção da pista desejada | Ao pressionar o botão, a pista presente na tela LCD é selecionada para iniciar o teste. Após a seleção o teste começa e se inicia a captação dos dados que serão enviados para a análise. |
+| 6 | Cartão micro SD conectado no ESP32 para coleta e armazenamento temporário dos dados com armazenamento cheio. | Usuário inicia teste, porém sistema pausa a coleta. | É indicado na tela que o teste não pode ser realizado pois o microSD está cheio, indicando a necessidade de realizar a troca por um novo cartão. |
+| 7 | Caso de falha no botão de selecionar pista acoplado ao dispositivo no momento de utilização. | Usuário pressiona botão para navegar entre as pistas porém o mesmo não exibe funcionamento adequado de primeira, sendo necessário pressionar mais de uma vez. | Após o botão selecionado novamente, o sistema reconhece a ação que está sendo executada, restabelecendo a navegação entre as pistas. |
+| 8 | Caso de falha onde o botão de confirmação de pista acoplado ao dispositivo não funciona como o esperado | Usuário ao confirmar a pista desejada para iniciar o teste identificou que o botão não se encontra em pleno funcionamento sendo necessário pressionar mais de uma vez | Após pressionar o botão novamente, a pista desejada é selecionada e o sistema reconhece a ação que o usuário está tentando realizar. |
+| 9 | Circuito conectado via MQTT com plataforma ubidots para visualização dos dados captados pelo acelerômetro e piezoelétrico.| Usuário acessa plataforma ubidots e realiza a visualização dos dados captados pelos sensores presentes no dispositivo. | Após realizar acesso na plataforma do ubidots, é possível visualizar os dados captados pelos sensores para análise das informações. |
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div> <br>
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
