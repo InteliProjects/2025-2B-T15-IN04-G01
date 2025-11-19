@@ -1046,6 +1046,13 @@ $$
 
 
 ### Calculos + Montagem do circuito
+&emsp;Os cálculos de resistência de constante de tempo foram feitos sobre o seguinte circuito:
+
+<p align="center"> Figura 30 - Diagrama do circuito</p>
+<img src="../assets/circuito.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
 &emsp;Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
 I) Calculamos a resistência equivalente do circuito com as informações que temos
 
@@ -1081,7 +1088,7 @@ III) Testando com o resistor que temos disponível: 47KΩ
 
 $$ τ ~= 61,14 s $$
 
-&emsp;Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo $\tau=$ 61,74 segundos.
+&emsp;Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo experimental $\tau= 61,14$ segundos.
 
 #### Montagem 
 
@@ -1105,7 +1112,7 @@ A montagem do circuito $RC$ foi feita utilizando os seguintes componentes:
 &emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo:
 
 <p align="center"> Figura 32 - Gráfico de Tensão (V) por Tempo (S)</p>
-<img src="../assets/grafico-tensao.png">
+<img src="../assets/grafico-corrigido.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
@@ -1113,4 +1120,6 @@ A montagem do circuito $RC$ foi feita utilizando os seguintes componentes:
 
 ### Conclusão e Interpretação dos Resultados
 
-&emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. As pequenas variações e desalinhamentos dos dados experimentais são comuns e geralmente associados a fatores de tolerância dos componentes e ruídos de leitura do sistema.
+&emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. A constante de tempo experimental $\tau=61,14s$ também se encontra bem próxima da constante teórica $\tau=60s$, estando dentro da margem de erro de $10s$. 
+
+&emsp;No gráfico é possível notar que a curva experimental encontra-se sistemáticamente abaixo da curva teórica a partir de um certo $t$ pequeno. Esse tipo de situação sugere que componentes reais ou influências externas estão afetando o sistema. Um possível motivo para a leve imprecisão dos dados experimentais é o fato do capacitor eletrolítico não ser um isolante perfeito, resultando numa pequena corrente que "vaza" através do dielétrico do capacitor. Isso cria um divisor de tensão com o resistor de carga, fazendo com que o capacitor nunca alcance sua tensão máxima, pois parte da energia está sendo vazada, e consequentemente, fazendo com que a curva experimental fique mais baixa que a teórica.
