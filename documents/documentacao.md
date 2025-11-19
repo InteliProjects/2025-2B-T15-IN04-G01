@@ -1013,7 +1013,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Após as etapas iniciais de teste realizadas anteriormente, esta seção tem como objetivo apresentar os testes realizados no protótipo do projeto desenvolvido na sprint 3, utilizando os protocolos MQTT e I2C. Para analisar os testes realizados é importante compreender as funcionalidades dos respectivos protocolos utilizados.
+&nbsp;&nbsp;&nbsp;&nbsp;Após as etapas iniciais de teste realizadas anteriormente, esta seção tem como objetivo apresentar os testes realizados no protótipo do projeto desenvolvido na sprint 3, utilizando os protocolos MQTT e I2C responsável por estabelecer a conexão com a tela LCD presente no protótipo. Para analisar os testes realizados é importante compreender as funcionalidades dos respectivos protocolos utilizados.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, é possível compreender o MQTT como um protocolo de publicação e assinatura, projetado para conectar dispositivos IoT, fornecendo um meio escalável e confiável de conexão entre dispositivos por meio da internet. Já o protocolo I2C funciona fornecendo comunicação serial síncrona e de baixa velocidade utilizado para realizar a conexão de periféricos em sistemas embarcados.
 
@@ -1023,7 +1023,7 @@ Os resultados dos casos de teste realizados podem ser visualizados na tabela aba
 
 
 <div align = "center">
-    <p>Quadro x - casos de teste do protótipo com protocolo MQTT e I2C (offline)</p>
+    <p>Quadro x - casos de teste do protótipo com protocolo MQTT e I2C </p>
 
 | # | Configuração do ambiente | Ação do usuário | Resposta esperada do sistema |
 |---|---|---|---|
@@ -1033,8 +1033,9 @@ Os resultados dos casos de teste realizados podem ser visualizados na tabela aba
 | 4 | Sistema físico conectado com botão de selecionar pista acoplado ao dispositivo | Usuário aperta botão para navegar entre as opções | Ao pressionar o botão, é possível navegar entre as opções disponíveis para selecionar a pista desejada |
 | 5 | Sistema físico conectado com botão de confirmar seleção da pista acoplado ao dispositivo | Usuário aperta o botão confirmar a seleção da pista desejada | Ao pressionar o botão, a pista presente na tela LCD é selecionada para iniciar o teste. Após a seleção o teste começa e se inicia a captação dos dados que serão enviados para a análise. |
 | 6 | Cartão micro SD conectado no ESP32 para coleta e armazenamento temporário dos dados com armazenamento cheio. | Usuário inicia teste, porém sistema pausa a coleta. | É indicado na tela que o teste não pode ser realizado pois o microSD está cheio, indicando a necessidade de realizar a troca por um novo cartão. |
-| 7 | Botão de selecionar pista acoplado ao dispositivo apresenta delay | Usuário pressiona botão para navegar entre as pistas porém o mesmo não exibe funcionamento adequado de primeira, sendo necessário pressionar mais de uma vez | Após o botão selecionado novamente, o sistema reconhece a ação que está sendo executada, restabelecendo a navegação entre as pistas. |
-| 8 | Botão de confirmação de pista acoplado ao dispositivo com delay | Usuário ao confirmar a pista desejada para iniciar o teste identificou que o botão não se encontra em pleno funcionamento sendo necessário pressionar mais de uma vez | Após pressionar o botão novamente, a pista desejada é selecionada e o sistema reconhece a ação que o usuário está tentando realizar. |
+| 7 | Caso de falha no botão de selecionar pista acoplado ao dispositivo no momento de utilização. | Usuário pressiona botão para navegar entre as pistas porém o mesmo não exibe funcionamento adequado de primeira, sendo necessário pressionar mais de uma vez. | Após o botão selecionado novamente, o sistema reconhece a ação que está sendo executada, restabelecendo a navegação entre as pistas. |
+| 8 | Caso de falha onde o botão de confirmação de pista acoplado ao dispositivo não funciona como o esperado | Usuário ao confirmar a pista desejada para iniciar o teste identificou que o botão não se encontra em pleno funcionamento sendo necessário pressionar mais de uma vez | Após pressionar o botão novamente, a pista desejada é selecionada e o sistema reconhece a ação que o usuário está tentando realizar. |
+| 9 | Circuito conectado via MQTT com plataforma ubidots para visualização dos dados captados pelo acelerômetro e piezoelétrico.| Usuário acessa plataforma ubidots e realiza a visualização dos dados captados pelos sensores presentes no dispositivo. | Após realizar acesso na plataforma do ubidots, é possível visualizar os dados captados pelos sensores para análise das informações. |
 
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div> <br>
