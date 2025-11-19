@@ -912,13 +912,46 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 
 &ensp; Dessa forma, podemos concluir que a relação entre os requisitos funcionais e não funcionais para o desenvolvimento não somente para a arquitetura da solução do dispositivo da solução Barbegazi, mas também para a solução final do projeto é de extrema importancia. Este planejamento prévio auxilia principalmente no desencadeamento do progresso da solução e também como forma de explicação para o cliente final, por ser de fácil entendimento. 
 
-&ensp; A seguir, você encontrará o nosso diagrama da solução de forma esclarecedora:
+&ensp; A seguir, você encontrará o nosso informativo da solução de forma esclarecedora:
 
+##### Arquitetura da Solução
 
+<p align="center"> Figura X - Informativo da arquitetura da solução </p>
 
+![informativo](../assets/informativo-solução.jpg)
 
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
 
+<br>
 
+&ensp; O informativo acima fala sobre funcionamento do ecossitema da solução, porém, para melhor entendimento do informativo, detalhamos alguns pontos a seguir:
+
+- Dispositivo IoT:
+
+&ensp; O dispositivo IoT trata-se do dispositivo da solução desenvolvida neste módulo. Dentre os componentes estão:
+
+ - Microcontrolador (ESP32): Miconcontrolador que gerencia todo o circuito, realizando a leitura e o processamento dos dados coletados por meio dos sensores, a interface com o usuário (por meio do Display LCD e os botões), além de cuidar do armazenamento em SD e transmissão dos dados via protocolo MQTT e broker.
+ - Sensor piezoelétrico: O sensor piezoelétrico converte a vibração mecânica em energia elétrica, coletando assim os dados necessários para verificação quantitativa e qualitativa dos ruídos presentes no veículo.
+ - Sensor de aceleração (Acelerômetro): Capta dados de vibrações e aceleração do veículo em três eixos (x, y e z), ajudando a realizar a diferenciação entre a vibração e o ruído estrutural.
+ - Cartão microSD (Cartão SD): Armazena temporariamente os dados enquanto o ESP32 não encontra conexão a rede Wi-Fi para que sejam enviados à nuvem.
+ - Display LCD: Mostra visualmente as opções de circuito existentes, estado do teste (não iniciado/iniciado/finalizado), mostra visualmente os dados que são coletados.
+ - Botões: Atualmente possuimos três tipos de botões: um botão para iniciar/parar o teste, um botão para trocar o circuito (percurso) do teste e um botão para confirmar a seleção do circuito.
+
+- Broker: 
+
+&ensp; O broker é um intermédio do protocolo MQTT que se comunica com a plataforma de armazenamento e visualização dos dados coletados.
+
+- Servidor em nuvem e visualizador de dados:
+
+&ensp; Será utilizado a plataforma de software Ubidots para realizar o armazenamento, a etapa de visualização dos dados coletados em forma de gráficos e a exportação dos dados coletados. 
+
+- Dispositivos:
+
+&ensp; Se trata da realização da etapa de visualização e exportação dos dados coletados por meio do dispositivo da solução.
+
+- Usuário: 
+
+&ensp; Se trata de como
 
 ### 3.3.4. Arquitetura do Protótipo(sprint 4)
 
@@ -943,9 +976,9 @@ Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, 
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
-_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). `<br>`
+_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. `<br>`
+Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
 
 A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada._
 
