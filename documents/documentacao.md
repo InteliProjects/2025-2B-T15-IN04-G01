@@ -951,7 +951,7 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 
 - Usuário: 
 
-&ensp; Se trata de como
+&ensp; Se trata do usuário final da solução, no nosso caso: o engenheiro de simulação, e a forma que ele pode interagir com os dados coletados pelo dispositivo da solução (visualizar na plataforma ou exportar os dados).   
 
 ### 3.3.4. Arquitetura do Protótipo(sprint 4)
 
