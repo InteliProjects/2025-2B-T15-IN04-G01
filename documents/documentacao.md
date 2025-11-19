@@ -894,15 +894,15 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 - RF03: Se trata de como o usuário pode realizar a interação com o dispositivo da solução por meio do display LCD.
 - RF04: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste utilizando o botão de troca.
 - RF05: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste utilizando o botão de seleção de circuito.
+- RF06: Se trata de como o usuário inicia/finaliza o dispositivo da solução, utilizando o botão de iniciar o teste após o posicionamento do dispositivo e finalizar a coleta de dados após o piloto finalizar o teste. 
+- RF07: Se trata da forma que o ESP32 no dispositivo da solução deve se comunicar com a platforma em nuvem utilizando o protocolo MQTT (via Broker).
+- RF08: Se trata do armazenamento temporário dos dados coletados por meio da solução no cartão micro SD. 
+- RF09: Se trata da visualização de dados que foram coletados por meio dos sensores e que serão enviados para a plataforma em nuvem (Ubidots), mais especificamente sobre os gráficos de visualização dos dados.
+- RF10: Se trata da exportação dos dados que já estarão presentes na plataforma de visualização. 
 
 
 
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
+
 
 ### 3.3.4. Arquitetura do Protótipo(sprint 4)
 
