@@ -674,6 +674,8 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &ensp; A seguir, o detalhamento dos requisitos funcionais é apresentado como: 
 
+<br>
+
 ###### [RF01]
 
  &ensp; Os dados de ruídos mecânicos devem ser captados por meio do sensor piezoelétrico e do sensor de acelereção.
@@ -681,39 +683,83 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 - Nível de prioridade: Essencial.
 - Regra de negócio: Captação de ruídos mecânicos.
 
+<br>
+
 ###### [RF02]
 
 &ensp; O dispositivo da solução deve ofertar pelo menos três tipos diferentes de circuitos de realização de teste.
 
-- Nível de prioridade:
-- Regra de negócio: 
+- Nível de prioridade: Essencial.
+- Regra de negócio: Distinção dos dados coletados.
+
+<br>
 
 ###### [RF03]
 
-&ensp; O dispositivo da solução deve ser integrado a um Display LDC para facilitar a interação do usuário com a solução.
+&ensp; O dispositivo da solução deve ser integrado a um Display LCD para permitir a interação do usuário com a solução. 
 
-- Nível de prioridade: 
-- Regra de Negócios:
+- Nível de prioridade: Importante.
+- Regra de Negócios: Experiência do usuário.
+
+<br>
 
 ###### [RF04]
 
-&ensp; 
+&ensp; O dispositivo de solução deve ser integrado a um botão de troca de percurso (pista).
 
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Distinção dos dados coletados.
 
-| **RF#** | **Descrição**                                                                                                                                              | **Regra de negócio**                      |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------ |
-| RF01          | O dispositivo da solução deve captar ruídos mecânicos por meio do sensor piezoelétrico.                                                                       | Captação de ruídos mecânicos                 |
-| RF02          | O dispositivo da solução deve ser capaz de captar a aceleração do veículo por meio do acelerômetro.                                                          | Captação da aceleração do carro              |
-| RF03          | O dispositivo da solução deve ser capaz de identificar a força do atrito entre as peças mecânicas do veículo.                                                | Monitoramento do desempenho mecânico das peças |
-| RF04          | O dispositivo da solução deve funcionar em diferentes tipos de pista.                                                                                            | Monitoramento de peças                          |
-| RF05          | O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT para uma plataforma de serviço de nuvem.                                         | Envio de dados coletados                         |
-| RF06          | Os dados coletados pela solução devem ser armazenados em nuvem para futuro processamento e assim futuramente possam ser utilizados para outros modelos de carro. | Armazenamento de dados                           |
-| RF07          | O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.                                                  | Disponibilização de relatório                 |
-| RF08          | O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.                                                                     | Captação de ruído mecânico                   |
-| RF09          | A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.                                                                           | Visualização do relatório                     |
+<br>
 
-<p>Fonte: material produzido pelos autores (2025).</p>
-</div>
+###### [RF05]
+
+&ensp; O dispositivo de solução deve ser integrado a um botão de seleção de percurso (pista).
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Distinção dos dados coletados.
+
+<br>
+
+###### [RF06]
+
+&ensp; O dispositivo de solução deve ser integrado a um botão que encerre a captação de dados, quando o usuário finalizar o teste.
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Envio de dados coletados.
+
+<br>
+
+###### [RF07]
+&ensp; O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT (Broker) para uma plataforma de serviço de nuvem para armazenamento e visualização de dados.
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Envio de dados coletados.
+
+<br>
+
+###### [RF08]
+&ensp; O dispositivo da solução deve conter um método de armazenamento de dados alternativo em caso do microcontrolador não encontrar conexão Wi-Fi disponível no momento do realização do teste. 
+
+- Nível de prioridade: Importante.
+- Regra de Negócios: Armazenamento de dados coletados.
+
+<br>
+
+###### [RF09]
+&ensp; A plataforma de visualização de dados deve conter gráficos intuitivos que demonstrem os dados captados pelos sensores.  
+
+- Nível de prioridade: Importante. 
+- Regra de Negócios: Visualização dos dados.
+
+<br>
+
+###### [RF10]
+&ensp; A plataforma de visualização de dados deve permitir a exportação dos dados coletados durante o teste.  
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Exportação dos dados coletados.
+
 <br>
 
 
