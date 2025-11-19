@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 dados = pd.read_csv("assets/dados/dados-exp.csv")
 
 df_experimental = dados.drop(['V_teo (V)'], axis=1)
-df_experimental["Tempo (s)"] = df_experimental["Tempo (s)"] + 5.95
+df_experimental["Tempo (s)"] = df_experimental["Tempo (s)"] + 5.95 #fator de correção no tempo devido ao atraso do monitor serial no Arduino IDE
 df_teorico = dados.drop(['V_exp (V)'], axis=1)
 
 plt.figure(figsize=(9,6))

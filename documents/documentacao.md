@@ -1182,7 +1182,7 @@ void loop() {
 
 ```
 
-&emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo:
+&emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo (o código do gráfico se encontra no arquivo grafico.py):
 
 <p align="center"> Figura 32 - Gráfico de Tensão (V) por Tempo (S)</p>
 <img src="../assets/grafico-corrigido.png">
