@@ -951,7 +951,9 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 
 - Usuário: 
 
-&ensp; Se trata do usuário final da solução, no nosso caso: o engenheiro de simulação, e a forma que ele pode interagir com os dados coletados pelo dispositivo da solução (visualizar na plataforma ou exportar os dados).   
+&ensp; Se trata do usuário final da solução, no nosso caso: o engenheiro de simulação, e a forma que ele pode interagir com os dados coletados pelo dispositivo da solução (visualizar na plataforma ou exportar os dados).
+
+&ensp; O informativo complementa o objetivo do desenvolvimento da arquitetura da solução, demonstrando passo a passo de que forma o dispositivo funcionará e se comunicará com a plataforma de visualização de dados. Em conclusão, percebe-se a utilização deste planejamento se mostrou de suma importância para prosseguir no desenvolvimento do dispositivo da solução. 
 
 ### 3.3.4. Arquitetura do Protótipo(sprint 4)
 
