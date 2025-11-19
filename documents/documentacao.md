@@ -906,7 +906,8 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 -  RNF02: O segundo requisito não funcional se trata da reposta de do botão de seleção de percuso após o usuário clicar nele. Se tratando assim da eficiência de performance.
 - RNF03: O terceiro requisito não funcional se trata da necessidade de criptografar os dados que são coletados pelos sensores quando o componente ESP32 enviar os dados via protocolo MQTT (Broker) para a plataforma de armazenamento em nuvem. 
 - RNF04: O quarto requisito não funcional se trata da necessidade de desenvolver o dispositivo da solução em um formato que possa ser facilmente conectado ao veiículo de teste. 
-- RNF05: O quinto requisito não funcional se trata da resposta do dispositivo da solução após ser conectado ao veículo, sinalizando por meio do display LCD se o dispositivo está pronto para o início do teste. 
+- RNF05: O quinto requisito não funcional se trata da resposta do dispositivo da solução após ser conectado ao veículo, sinalizando por meio do display LCD se o dispositivo está pronto para o início do teste. Indicando assim que o dispositivo deve estar disponível em até 1 minuto após a conectividade ao veículo. 
+
 
 
 
