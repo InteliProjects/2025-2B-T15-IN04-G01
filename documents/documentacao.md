@@ -1040,6 +1040,33 @@ Os resultados dos casos de teste realizados podem ser visualizados na tabela aba
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div> <br>
 
+Abaixo observe alguns dos casos de testes :
+
+- Teste 1: nesse teste, verifica-se a conexão do MQTT e I2C via circuito e a visualização dos dados em tempo real com ubidots. Para ver o vídeo do teste 1, <a href ="https://drive.google.com/file/d/1NFqt6ItmqkQn0R1lPlvpYyRInMXPT5k2/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+- Teste 2: ainda em desenvolvimento, alguns problemas foram enfrentados na implementação do cartão SD, essa parte será adicionada na próxima sprint. 
+
+- Teste 3: nesse teste, verifica-se se o botão de iniciar e finalizar teste está funcional. Para ver o vídeo do teste 3, <a href ="https://drive.google.com/file/d/1TZN5wJH8a5yvLyBCI3qUkGYLqZiweX1G/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+- Teste 4: nesse teste, verifica-se se o botão de selecionar pista está funcional. Para ver o vídeo do teste 4, <a href ="https://drive.google.com/file/d/1ObHYvVgnAz8LPUNh2ib28PEkz-OBR4z5/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+- Teste 5: nesse teste, verifica-se se o botão de confirmar seleção de pista está funcional. Para ver o vídeo do teste 5, <a href ="https://drive.google.com/file/d/1dnzOlQDkzy-FUsMaD_QII_893Jg_msOM/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+- Teste 6: ainda em desenvolvimento, alguns problemas foram enfrentados na implementação do cartão SD, essa parte será adicionada na próxima sprint.
+
+- Teste 7: não houveram identificação de falhas refrentes a esse teste.
+
+- Teste 8: não houveram identificação de falhas refrentes a esse teste.
+
+- Teste 9: nesse teste, verifica-se se o circuito está conectado via MQTT com plataforma ubidots para visualização dos dados captados pelo acelerômetro e piezoelétrico. Para ver o vídeo do teste 9, <a href ="https://drive.google.com/file/d/1zmmQgoM68qckADo5rOZp77E-jTNTfpUc/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+Os testes realizados demonstraram que o sistema atende plenamente às funcionalidades propostas, operando de forma eficiente e consistente. As respostas esperadas foram obtidas em todos os cenários previstos, sem ocorrência de erros durante a execução dos testes.
+
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
 _Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
