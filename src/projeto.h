@@ -13,7 +13,7 @@ int tipo_pista = 0;
 bool testeSendoFeito = false;
 
 const char *WIFI_SSID = "Inteli.Iot";
-const char *WIFI_PASS = "%(Yk(sxGMtvFEs.3";
+const char *WIFI_PASS = "XXXXXXXXXXX";
 
 const char *UBIDOTS_TOKEN = "BBUS-53xx3e83G1HBu0ljGUMCVANSHoFfnC";
 const char *DEVICE_LABEL = "esp32_t15_G1";
