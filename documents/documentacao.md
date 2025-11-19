@@ -1083,7 +1083,16 @@ $$
 &emsp;A constante de tempo do circuito representa o tempo necessário  para que o capacitor carregue até $63,2\%$ de sua tensão total, então o valor de $\tau$ deve ser considerávelmente maior que o tempo do bouncing para que o microcontrolador "veja" a tensão no capacitor subindo suavemente, já que os sinais do bouncing serão rápidos demais para deixar o capacitor descarregar de forma significativa. Mas se o $\tau$ escolhido for muito alto, o botão parecerá atrasado para o usuário, então o valor deve ser testado e escolhido com cuidado.
 
 
-### Calculos + Montagem do circuito
+### Cálculos e Montagem do Circuito
+&emsp;Os cálculos de resistência de constante de tempo foram feitos sobre o seguinte circuito:
+
+<p align="center"> Figura 30 - Diagrama do circuito</p>
+<div align = "center">
+   <img src="../assets/circuito.png">
+</div>
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
 &emsp;Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
 I) Calculamos a resistência equivalente do circuito com as informações que temos
 
@@ -1117,53 +1126,113 @@ III) Testando com o resistor que temos disponível: 47KΩ
 
  $$ τ = 2,2*10^{-3} * 27,79*10^{3} $$
 
-$$ τ ~= 61,14 segundos $$
+$$ τ ~= 61,14 s $$
 
-&emsp;Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo teórica 61,74 segundos.
+&emsp;Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo experimental $\tau= 61,14$ segundos.
 
 #### Montagem 
+
+<p align="center"> Figura 31 - Circuito físico</p>
 <img src="../assets/circuitoRC.jpg">
-Componentes:
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
 
--> 1 - Resistor 47KΩ
+A montagem do circuito $RC$ foi feita utilizando os seguintes componentes:
 
--> 1 - Resistor 68KΩ
+* 1 - Resistor 47KΩ
 
--> 1 - Capacitor 2200μF
+* 1 - Resistor 68KΩ
 
--> 3 Jumpers macho-macho
+* 1 - Capacitor 2200μF
+
+* 3 Jumpers macho-macho
 
 ### Comparação dos Dados Experimentais e Teóricos
 
-&emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo:
+&emsp;A coleta foi feita analisando 20 pontos de dados igualmente espaçados no primeiro minuto, 20 pontos de dados entre o primeiro e o terceiro minuto, e 10 pontos entre o terceiro e o quinto minuto. Segue o código da coleta:
 
-<p align="center"> Figura 31 - Gráfico de Tensão (V) por Tempo (S)</p>
-<img src="../assets/grafico-tensao.png">
+```c++
+// Pinos do circuito
+const int pinoCarga = 8;    
+const int pinoLeitura = A0; 
+
+// Variáveis de tempo
+unsigned long tempoInicial;
+float tensaoCapacitor;
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(pinoCarga, OUTPUT);
+  digitalWrite(pinoCarga, LOW); // Começa descarregado
+  delay(1000);
+
+  Serial.println("Iniciando carregamento do capacitor...");
+  digitalWrite(pinoCarga, HIGH);
+  tempoInicial = millis();
+
+  Serial.println("Tempo (s)\tTensao (V)");
+}
+
+void loop() {
+  unsigned long tempoAtual = millis() - tempoInicial;
+  float tempoSegundos = tempoAtual / 1000.0;
+
+  static int etapa = 0;
+  static unsigned long proximaLeitura = 0;
+  static int contador = 0;
+
+  // Define o intervalo de amostragem conforme a etapa
+  unsigned long intervalo = 0;
+
+  if (etapa == 0) {              // 0 a 1 min → 20 pontos
+    intervalo = 60000UL / 20;    // 3000 ms entre cada ponto
+  } else if (etapa == 1) {       // 1 a 3 min → 20 pontos
+    intervalo = (120000UL) / 20; // 6000 ms entre cada ponto
+  } else if (etapa == 2) {       // 3 a 5 min → 10 pontos
+    intervalo = (120000UL) / 10; // 12000 ms entre cada ponto
+  }
+
+  // Faz a leitura no tempo certo
+  if (millis() - tempoInicial >= proximaLeitura) {
+
+    int leituraADC = analogRead(pinoLeitura);
+    tensaoCapacitor = leituraADC * (5.0 / 1023.0);
+
+    Serial.print(tempoSegundos, 2);
+    Serial.print("\t");
+    Serial.println(tensaoCapacitor, 3);
+
+    contador++;
+    proximaLeitura += intervalo;
+
+    if ((etapa == 0 && contador == 20) ||
+        (etapa == 1 && contador == 40) ||
+        (etapa == 2 && contador == 50)) {
+
+      etapa++;
+    }
+
+    // Encerra após 50 leituras
+    if (contador >= 50) {
+      Serial.println("Coleta finalizada!");
+      while (true);
+    }
+  }
+}
+
+```
+
+&emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo (o código do gráfico se encontra no arquivo grafico.py):
+
+<p align="center"> Figura 32 - Gráfico de Tensão (V) por Tempo (S)</p>
+<img src="../assets/grafico-corrigido.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
 &emsp;Os dados experimentais são os pontos vermelhos do _scatterplot_, e os dados teóricos são representados pela curva azul descrita pela equação apresentada na seção de Fundamentação Teórica. Visualmente, é possível notar que os dados experimentais seguem a tendência da curva teórica, um crescimento muito parecido com o logístico, conforme é esperado em um processo de carga de um capacitor em um circuito $RC$.
 
-### Interpretação dos Resultados
+### Conclusão e Interpretação dos Resultados
 
-&emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. As pequenas variações e desalinhamentos dos dados experimentais são comuns e geralmente associados a fatores de tolerância dos componentes e ruídos de leitura do sistema.
-### Projeto e cálculo
-Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
-I) Calculamos a resistência equivalente do circuito com as informações que temos<br>
-Req = $\frac{68*10^{3}*R2}{R2+68*10^{3}}$<br>
-II) Agora, calculamos a R2 com base na constante de tempo = 60 segundos<br>
-$\tau = C * Req$ <br>
-$\ 60 = 2,2*10^{-3} $ * $\frac{68*10^{3}*R2}{R2+68*10^{3}} $ <br>
-$\frac{6*10}{2,2*10^{-3}} $ = $\frac{68*10^{3}*R2}{R2+68*10^{3}} $<br>
-$\frac{6*10^{4}}{2,2} $ = $\frac{68*10^{3}*R2}{R2+68*10^{3}} $<br>
-$\ 6*10^{4}*R2 + 408* 10^{7} = 149,6*10^{3}*R2$<br>
-$\ 149,6*10^{3}*R2 - 60*10^{3}*R2 = 408*10^{7}$<br>
-$\ 89,6*10^{3}*R2 = 408*10^{7}$<br>
-R2 = $\frac{408*10^{7}}{89,6*10^{3}}$<br>
-R2 ~= $\ 45,5Ω$<br>
-III) Testando com o resistor que temos disponível: 47KΩ
-Req = $\frac{68*10^{3}*47*10^{3}}{47*10^{3}+68*10^{3}} $<br>
-Req ~= $\ 27,79KΩ $<br>
-$\tau = 2,2*10^{-3} * 27,79*10^{3}$ <br>
-$\tau ~= 61,14 s$<br>
-Como a margem de erro é de 10 segundos e $61,14-60 < 10$, podemos utilizar o resistor de 47KΩ e temos como constante de tempo $\tau=61,74$ segundos.
+&emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. A constante de tempo experimental $\tau=61,14s$ também se encontra bem próxima da constante teórica $\tau=60s$, estando dentro da margem de erro de $10s$. 
+
+&emsp;No gráfico é possível notar que a curva experimental encontra-se sistemáticamente abaixo da curva teórica a partir de um certo $t$ pequeno. Esse tipo de situação sugere que componentes reais ou influências externas estão afetando o sistema. Um possível motivo para a leve imprecisão dos dados experimentais é o fato do capacitor eletrolítico não ser um isolante perfeito, resultando numa pequena corrente que "vaza" através do dielétrico do capacitor. Isso cria um divisor de tensão com o resistor de carga, fazendo com que o capacitor nunca alcance sua tensão máxima, pois parte da energia está sendo vazada, e consequentemente, fazendo com que a curva experimental fique mais baixa que a teórica.
