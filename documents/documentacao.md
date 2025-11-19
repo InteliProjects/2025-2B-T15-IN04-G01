@@ -892,8 +892,9 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 - RF01: Se trata da forma que os sensores implementados serão utilizados no dispositivo da solução.
 - RF02: Se trata da quantidade ideal de pistas que devem ser mostradas no display LCD.
 - RF03: Se trata de como o usuário pode realizar a interação com o dispositivo da solução por meio do display LCD.
-- RF04: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste.
-- RF05: 
+- RF04: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste utilizando o botão de troca.
+- RF05: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste utilizando o botão de seleção de circuito.
+
 
 
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
