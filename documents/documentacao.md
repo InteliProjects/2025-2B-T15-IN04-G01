@@ -1045,11 +1045,13 @@ $$
 &emsp;A constante de tempo do circuito representa o tempo necessário  para que o capacitor carregue até $63,2\%$ de sua tensão total, então o valor de $\tau$ deve ser considerávelmente maior que o tempo do bouncing para que o microcontrolador "veja" a tensão no capacitor subindo suavemente, já que os sinais do bouncing serão rápidos demais para deixar o capacitor descarregar de forma significativa. Mas se o $\tau$ escolhido for muito alto, o botão parecerá atrasado para o usuário, então o valor deve ser testado e escolhido com cuidado.
 
 
-### Calculos + Montagem do circuito
+### Cálculos e Montagem do Circuito
 &emsp;Os cálculos de resistência de constante de tempo foram feitos sobre o seguinte circuito:
 
 <p align="center"> Figura 30 - Diagrama do circuito</p>
-<img src="../assets/circuito.png">
+<div align = "center">
+   <img src="../assets/circuito.png">
+</div>
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
