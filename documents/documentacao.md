@@ -900,6 +900,14 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 - RF09: Se trata da visualização de dados que foram coletados por meio dos sensores e que serão enviados para a plataforma em nuvem (Ubidots), mais especificamente sobre os gráficos de visualização dos dados.
 - RF10: Se trata da exportação dos dados que já estarão presentes na plataforma de visualização. 
 
+&ensp; Trantando agora sobre a relação dos requisitos não funcionais com os componentes apresentados no quadro 5. 
+
+- RNF01: O primeiro requisito não funcional se trata da necessidade do carregamento dos dados coletados pelos sensores num tempo de até 1 minuto, se tratando então da eficiência de performance do dispositivo de solução. 
+-  RNF02: O segundo requisito não funcional se trata da reposta de do botão de seleção de percuso após o usuário clicar nele. Se tratando assim da eficiência de performance.
+- RNF03: O terceiro requisito não funcional se trata da necessidade de criptografar os dados que são coletados pelos sensores quando o componente ESP32 enviar os dados via protocolo MQTT (Broker) para a plataforma de armazenamento em nuvem. 
+- RNF04: O quarto requisito não funcional se trata da necessidade de desenvolver o dispositivo da solução em um formato que possa ser facilmente conectado ao veiículo de teste. 
+- RNF05: O quinto requisito não funcional se trata da resposta do dispositivo da solução após ser conectado ao veículo, sinalizando por meio do display LCD se o dispositivo está pronto para o início do teste. 
+
 
 
 
