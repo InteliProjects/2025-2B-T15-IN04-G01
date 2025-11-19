@@ -75,7 +75,7 @@
 
 _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
 
-# `<a name="c3"></a>`3. Desenvolvimento e Resultados
+# <a name="c3"></a> 3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
@@ -889,7 +889,11 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 
 &ensp; Agora que você conhece mais sobre os componentes utilizados no projeto Barbegazi, é fundamental que compreenda em que parte dos requisitos funcionais cada um deles se encaixam e como compôem a solução. A seguir, confira os requisitos levantados na seção 3.3.1:
 
-- RF01: 
+- RF01: Se trata da forma que os sensores implementados serão utilizados no dispositivo da solução.
+- RF02: Se trata da quantidade ideal de pistas que devem ser mostradas no display LCD.
+- RF03: Se trata de como o usuário pode realizar a interação com o dispositivo da solução por meio do display LCD.
+- RF04: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste.
+- RF05: 
 
 
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
