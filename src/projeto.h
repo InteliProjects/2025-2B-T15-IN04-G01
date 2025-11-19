@@ -3,170 +3,222 @@
 #include <Adafruit_Sensor.h>
 #include <math.h>
 #include <LiquidCrystal_I2C.h>
-Adafruit_MPU6050 acelerometro;
-LiquidCrystal_I2C lcd(0x27, 20, 4); 
+#include "UbidotsEsp32Mqtt.h"
 
-bool tipo_escolhido =  false;
+Adafruit_MPU6050 acelerometro;
+LiquidCrystal_I2C lcd(0x27, 20, 4);
+
+bool tipo_escolhido = false;
 int tipo_pista = 0;
 bool testeSendoFeito = false;
 
-//Variáveis para controle de tempo.
-unsigned long ultimo_tempo_botao = 0;
-unsigned long ultimo_tempo_recarga = 0;
-const unsigned long delay_debounce = 300; 
+const char *WIFI_SSID = "Inteli.Iot";
+const char *WIFI_PASS = "%(Yk(sxGMtvFEs.3";
 
-//Pinos dos botões.
+const char *UBIDOTS_TOKEN = "BBUS-53xx3e83G1HBu0ljGUMCVANSHoFfnC";
+const char *DEVICE_LABEL = "esp32_t15_G1";
+const char *VARIABLE_LABEL1 = "acelerometro";
+const char *VARIABLE_LABEL2 = "piezoeletricoY";
+const char *VARIABLE_LABEL3 = "piezoeletricoXdir";
+const char *VARIABLE_LABEL4 = "piezoeletricoXesq";
+const char *VARIABLE_LABEL5 = "piezoeletricoZ";
+const char *CLIENT_ID = "mari";
+
+Ubidots ubidots(UBIDOTS_TOKEN, CLIENT_ID);
+
+const int PUBLISH_FREQUENCY = 3000;
+unsigned long timer;
+
+uint8_t pinPiezoeletricoY = 34;
+uint8_t pinPiezoeletricoXdir = 33;
+uint8_t pinPiezoeletricoXesq = 35;
+uint8_t pinPiezoeletricoZ = 36;
+
 const uint8_t botaoSelecionaPista = 13;
 const uint8_t botaoConfirmaPista = 14;
 const uint8_t botaoFinalizaTeste = 27;
 const uint8_t pinoPiezo = 34;
 
-//Estado dos botões (início e finalização do teste).
 int estadoAtualBotaoFinalizaTeste = LOW;
 int estadoAnteriorBotaoFinalizaTeste = LOW;
 
-class Leds{
+unsigned long ultimo_tempo = 0;
+unsigned long ultimo_tempo_botao = 0;       // <-- ADICIONADO
+const unsigned long delay_debounce = 300;
+unsigned long tempo_atual_recarga = millis();
+unsigned long ultimo_tempo_recarga = 0;
+
+//====================================================
+// CALLBACK UBIDOTS
+//====================================================
+void callback(char *topic, byte *payload, unsigned int length)
+{
+  Serial.print("Message arrived [");
+  Serial.print(topic);
+  Serial.print("] ");
+  for (int i = 0; i < length; i++) {
+    Serial.print((char)payload[i]);
+  }
+  Serial.println();
+}
+
+//====================================================
+// CLASSE LED
+//====================================================
+class Leds {
   private:
     int _led;
   public:
-    Leds(int pino) {
-      _led = pino;
-      // configura os pinos
+    Leds(int luzled) {
+      _led = luzled;
       pinMode(_led, OUTPUT);
     }
-    // função que desabilita os leds
-    void desabilitarLed(){
+    void desabilitarLed() {
       digitalWrite(_led, LOW);
     }
-    void ligaLed(){
+    void ligaLed() {
       digitalWrite(_led, HIGH);
     }
 };
 
-Leds led(18); 
-
+Leds led(18);
 
 void setup() {
   Serial.begin(115200);
-  Wire.begin(21, 22); 
-  //Inicializando o acelerômetro.
-  if (!acelerometro.begin()) {
-    Serial.println("Erro ao inicializar o acelerômetro, meu caro dev!");
-    while (1);
-  }
 
-  //Configurando os botões de selecionar e confirmar pista e de finalizar teste.
+  Wire.begin(21, 22);
+  acelerometro.begin();
+
   pinMode(botaoSelecionaPista, INPUT_PULLUP);
   pinMode(botaoConfirmaPista, INPUT_PULLUP);
   pinMode(botaoFinalizaTeste, INPUT_PULLUP);
 
-  //Inicializando o LCD.
-  lcd.init();       
-  lcd.backlight();   
+  lcd.init();
+  lcd.backlight();
   lcd.clear();
   lcd.setCursor(0, 0);
   lcd.print("Clique no botao");
   lcd.setCursor(0, 1);
   lcd.print("para iniciar");
-  Serial.println("Sistema pronto.");
+
+  ubidots.setDebug(true);
+  ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+  ubidots.setCallback(callback);
+  ubidots.setup();
+  ubidots.reconnect();
+
+  pinMode(pinPiezoeletricoY, INPUT);
+  pinMode(pinPiezoeletricoXdir, INPUT);
+  pinMode(pinPiezoeletricoXesq, INPUT);
+  pinMode(pinPiezoeletricoZ, INPUT);
+
+  timer = millis();
 }
 
-
 void loop() {
-  //Leitura do botão de finalização do teste.
+
+  // --- BOTÃO FINALIZA TESTE ---
   estadoAtualBotaoFinalizaTeste = digitalRead(botaoFinalizaTeste);
 
-  //Verificando se o botão de teste está ativado.
   if (estadoAtualBotaoFinalizaTeste != estadoAnteriorBotaoFinalizaTeste) {
-    if (estadoAtualBotaoFinalizaTeste == LOW) {
-      unsigned long agora = millis();
-      if (agora - ultimo_tempo_botao > delay_debounce) {
-        testeSendoFeito = !testeSendoFeito;
-        lcd.clear();
-        if (testeSendoFeito) {
-          lcd.print("Teste iniciado!");
-          Serial.println("Teste iniciado!");
-        } else {
-          lcd.print("Teste finalizado!");
-          Serial.println("Teste finalizado!");
-          tipo_escolhido = false;
-          led.desabilitarLed();
-        }
-        ultimo_tempo_botao = agora;
+    unsigned long agora = millis();
+
+    if (estadoAtualBotaoFinalizaTeste == LOW && (agora - ultimo_tempo_botao > delay_debounce)) {
+
+      testeSendoFeito = !testeSendoFeito;
+      lcd.clear();
+
+      if (testeSendoFeito) {
+        lcd.print("Teste iniciado!");
+        Serial.println("Teste iniciado!");
+      } else {
+        lcd.print("Teste finalizado!");
+        Serial.println("Teste finalizado!");
+        tipo_escolhido = false;
+        led.desabilitarLed();
       }
+      ultimo_tempo_botao = agora;
     }
   }
   estadoAnteriorBotaoFinalizaTeste = estadoAtualBotaoFinalizaTeste;
 
-  //Se o teste estiver ativo.
+
   if (testeSendoFeito) {
     led.ligaLed();
 
-    //Escolha do tipo de pista.
+    // -------- ESCOLHA DA PISTA --------
     if (!tipo_escolhido) {
+
       lcd.setCursor(0, 0);
-      lcd.print("Escolha pista:   ");
+      lcd.print("Escolha pista:  ");
+
       lcd.setCursor(0, 1);
-      if (tipo_pista == 0) {
-        lcd.print("Pista lisa       ");
-      } else {
-        lcd.print("Paralelepipedo   ");
+      if (tipo_pista == 0) lcd.print("Pista lisa      ");
+      else lcd.print("Paralelepipedo  ");
+
+      unsigned long agora = millis();
+
+      // Alterna pista
+      if (digitalRead(botaoSelecionaPista) == LOW && (agora - ultimo_tempo_botao > delay_debounce)) {
+        tipo_pista ^= 1;
+        ultimo_tempo_botao = agora;
       }
 
-      //Alterna tipo de pista.
-      if (digitalRead(botaoSelecionaPista) == LOW) {
-        unsigned long agora = millis();
-        if (agora - ultimo_tempo_botao > delay_debounce) {
-          tipo_pista = tipo_pista ^ 1;
-          ultimo_tempo_botao = agora;
-          Serial.print("Tipo de pista: ");
-          Serial.println(tipo_pista == 0 ? "Lisa" : "Paralelepipedo");
-        }
-      }
-
-      //Confirmar pista.
-      if (digitalRead(botaoConfirmaPista) == LOW) {
-        unsigned long agora = millis();
-        if (agora - ultimo_tempo_botao > delay_debounce) {
-          tipo_escolhido = true;
-          lcd.clear();
-          lcd.print("Pista confirmada");
-          ultimo_tempo_botao = agora;
-          lcd.clear();
-        }
+      // Confirma pista
+      if (digitalRead(botaoConfirmaPista) == LOW && (agora - ultimo_tempo_botao > delay_debounce)) {
+        tipo_escolhido = true;
+        lcd.clear();
+        lcd.print("Pista confirmada");
+        ultimo_tempo_botao = agora;
       }
     }
 
-    //Leitura dos sensores.
-    unsigned long agora = millis();
-    if (tipo_escolhido && (agora - ultimo_tempo_recarga > 500)) {
+    // -------- PUBLICAÇÃO UBIDOTS --------
+    if (!ubidots.connected()) ubidots.reconnect();
+
+    if (millis() - timer > PUBLISH_FREQUENCY) {
+
       sensors_event_t a, g, temp;
       acelerometro.getEvent(&a, &g, &temp);
 
-      //Aceleração nos três eixos.
-      float ax = fabs(a.acceleration.x);
-      float ay = fabs(a.acceleration.y);
-      float az = fabs(a.acceleration.z);
+      float value1 = fabs(a.acceleration.x);
+      float value2 = analogRead(pinPiezoeletricoY);
+      float value3 = analogRead(pinPiezoeletricoXdir);
+      float value4 = analogRead(pinPiezoeletricoXesq);
+      float value5 = analogRead(pinPiezoeletricoZ);
 
+      ubidots.add(VARIABLE_LABEL1, value1);
+      ubidots.add(VARIABLE_LABEL2, value2);
+      ubidots.add(VARIABLE_LABEL3, value3);
+      ubidots.add(VARIABLE_LABEL4, value4);
+      ubidots.add(VARIABLE_LABEL5, value5);
+      ubidots.publish(DEVICE_LABEL);
+
+      timer = millis();
+    }
+
+    ubidots.loop();
+
+    // -------- ATUALIZA LCD --------
+    unsigned long agora = millis();
+    if (tipo_escolhido && (agora - ultimo_tempo_recarga > 500)) {
+
+      sensors_event_t a, g, temp;
+      acelerometro.getEvent(&a, &g, &temp);
+
+      float ax = fabs(a.acceleration.x);
       int valor_piezo = analogRead(pinoPiezo);
       float medida_piezo = (valor_piezo / 4095.0) * 100.0;
 
-      //Exibe no LCD as informações do piezo e do acelerômetro.
       lcd.setCursor(0, 0);
       lcd.print("Ac(x): ");
       lcd.print(ax, 2);
-      lcd.print(" m/s^2   ");
+      lcd.print("       ");
 
       lcd.setCursor(0, 1);
       lcd.print("Vibr: ");
       lcd.print(medida_piezo, 2);
-      lcd.print("/100    ");
-
-      //Mostrando os dados no monitor serial.
-      Serial.print("Ac(x):");
-      Serial.print(ax, 2);
-      Serial.print(" | Vibr: ");
-      Serial.println(medida_piezo, 2);
+      lcd.print("     ");
 
       ultimo_tempo_recarga = agora;
     }
