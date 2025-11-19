@@ -1109,6 +1109,79 @@ A montagem do circuito $RC$ foi feita utilizando os seguintes componentes:
 
 ### Comparação dos Dados Experimentais e Teóricos
 
+&emsp;A coleta foi feita analisando 20 pontos de dados igualmente espaçados no primeiro minuto, 20 pontos de dados entre o primeiro e o terceiro minuto, e 10 pontos entre o terceiro e o quinto minuto. Segue o código da coleta:
+
+```c++
+// Pinos do circuito
+const int pinoCarga = 8;    
+const int pinoLeitura = A0; 
+
+// Variáveis de tempo
+unsigned long tempoInicial;
+float tensaoCapacitor;
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(pinoCarga, OUTPUT);
+  digitalWrite(pinoCarga, LOW); // Começa descarregado
+  delay(1000);
+
+  Serial.println("Iniciando carregamento do capacitor...");
+  digitalWrite(pinoCarga, HIGH);
+  tempoInicial = millis();
+
+  Serial.println("Tempo (s)\tTensao (V)");
+}
+
+void loop() {
+  unsigned long tempoAtual = millis() - tempoInicial;
+  float tempoSegundos = tempoAtual / 1000.0;
+
+  static int etapa = 0;
+  static unsigned long proximaLeitura = 0;
+  static int contador = 0;
+
+  // Define o intervalo de amostragem conforme a etapa
+  unsigned long intervalo = 0;
+
+  if (etapa == 0) {              // 0 a 1 min → 20 pontos
+    intervalo = 60000UL / 20;    // 3000 ms entre cada ponto
+  } else if (etapa == 1) {       // 1 a 3 min → 20 pontos
+    intervalo = (120000UL) / 20; // 6000 ms entre cada ponto
+  } else if (etapa == 2) {       // 3 a 5 min → 10 pontos
+    intervalo = (120000UL) / 10; // 12000 ms entre cada ponto
+  }
+
+  // Faz a leitura no tempo certo
+  if (millis() - tempoInicial >= proximaLeitura) {
+
+    int leituraADC = analogRead(pinoLeitura);
+    tensaoCapacitor = leituraADC * (5.0 / 1023.0);
+
+    Serial.print(tempoSegundos, 2);
+    Serial.print("\t");
+    Serial.println(tensaoCapacitor, 3);
+
+    contador++;
+    proximaLeitura += intervalo;
+
+    if ((etapa == 0 && contador == 20) ||
+        (etapa == 1 && contador == 40) ||
+        (etapa == 2 && contador == 50)) {
+
+      etapa++;
+    }
+
+    // Encerra após 50 leituras
+    if (contador >= 50) {
+      Serial.println("Coleta finalizada!");
+      while (true);
+    }
+  }
+}
+
+```
+
 &emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo:
 
 <p align="center"> Figura 32 - Gráfico de Tensão (V) por Tempo (S)</p>
