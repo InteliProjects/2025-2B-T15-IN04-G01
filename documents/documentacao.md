@@ -578,7 +578,7 @@
 
 <div align="center">
    
-<p>Figura 14 - Rascunho storyboard (quadro 4)</p>
+<p>Figura 13 - Rascunho storyboard (quadro 4)</p>
 
    <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
    
@@ -587,11 +587,11 @@
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;Abaixo, veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara (figuras 15, 16, 17 e 18):
+&nbsp; &nbsp; &nbsp; &nbsp;Abaixo, veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara (figuras 14, 15, 16 e 17):
 
 <div align="center">
    
-<p>Figura 15 - Storyboard (quadro 1)</p>
+<p>Figura 14 - Storyboard (quadro 1)</p>
 
    <img src="../assets/storyboard1.png" alt="Storyboard 1" border="0">
    
@@ -602,7 +602,7 @@
 
 <div align="center">
    
-<p>Figura 16 - Storyboard (quadro 2)</p>
+<p>Figura 15 - Storyboard (quadro 2)</p>
 
    <img src="../assets/storyboard2.png" alt="Storyboard 2" border="0">
    
@@ -613,7 +613,7 @@
 
 <div align="center">
    
-<p>Figura 17 - Storyboard (quadro 3)</p>
+<p>Figura 16 - Storyboard (quadro 3)</p>
 
    <img src="../assets/storyboard3.png" alt="Storyboard 3" border="0">
    
@@ -624,7 +624,7 @@
 
 <div align="center">
    
-<p>Figura 18 - Storyboard (quadro 4)</p>
+<p>Figura 17- Storyboard (quadro 4)</p>
 
    <img src="../assets/storyboard4.png" alt="Storyboard 4" border="0">
    
@@ -642,7 +642,7 @@
 
 <div align="center">
    
-<p>Figura 19 - Storyboard Final (quadro 1)</p>
+<p>Figura 18 - Storyboard Final (quadro 1)</p>
 
    <img src="../assets/storyboardfinal1.png" alt="Storyboard 1" border="0">
    
@@ -655,7 +655,7 @@
 
 <div align="center">
    
-<p>Figura 20 - Storyboard Final (quadro 2)</p>
+<p>Figura 19 - Storyboard Final (quadro 2)</p>
 
    <img src="../assets/storyboardfinal2.png" alt="Storyboard 2" border="0">
    
@@ -668,7 +668,7 @@
 
 <div align="center">
    
-<p>Figura 21 - Storyboard Final (quadro 3)</p>
+<p>Figura 20 - Storyboard Final (quadro 3)</p>
 
    <img src="../assets/storyboardfinal3.png" alt="Storyboard 3" border="0">
    
@@ -681,7 +681,7 @@
 
 <div align="center">
    
-<p>Figura 22 - Storyboard Final (quadro 4)</p>
+<p>Figura 21 - Storyboard Final (quadro 4)</p>
 
    <img src="../assets/storyboardfinal4.png" alt="Storyboard 4" border="0">
    
@@ -893,7 +893,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ### 3.3.3. Arquitetura da Solução 
 
-_Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
+_Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google.com/file/d/1unDRJFQtDY8xlimPlI-ucusC9HI5Nf7-/view?usp=sharing )_
 
 &ensp; A arquitetura da solução se trata do planejamento da execução de um projeto. Esta é uma metodologia muito utilizada não só por arquitetos de construções civís, como também por arquitetos de software como orientação de implementação de uma solução. No caso deste presente projeto também não se faz diferente, antes da implementação física do projeto, foi necessário que realizemos o planejamento da arquitetura da solução, bem como a associação da utilidade de cada componente escolhido e de cada requisito funcional e não funcional levantado nas sessões anteriores. 
 
@@ -951,7 +951,7 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 
 ##### Arquitetura da Solução
 
-<p align="center"> Figura X - Informativo da arquitetura da solução </p>
+<p align="center"> Figura 22 - Informativo da arquitetura da solução </p>
 
 ![informativo](../assets/informativo-solução.jpg)
 
@@ -1086,7 +1086,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 - Teste 6: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 8 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 8.`<br>`
 
-<p align="center"> Figura 26 - Teste 6</p>
+<p align="center"> Figura 28 - Teste 6</p>
 <img src="../assets/casos-de-teste/led_vermelho_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
@@ -1094,7 +1094,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 
-<p align="center"> Figura 27 - Teste 7</p>
+<p align="center"> Figura 29 - Teste 7</p>
 <img src="../assets/casos-de-teste/sistema_pausado.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
@@ -1102,7 +1102,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 
-<p align="center"> Figura 28 - Teste 8</p>
+<p align="center"> Figura 30 - Teste 8</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
@@ -1137,14 +1137,14 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 - Teste 1: nesse teste, verifica-se se há inicialização correta do sistema, o que é materializado no acender do LED.<br>
 
-<p align="center"> Figura 29 - Teste 1</p>
+<p align="center"> Figura 31 - Teste 1</p>
 <img src="../assets/casos-de-teste-sprint-2/caso-de-teste-1.jpeg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
 - Teste 2: nesse teste, averigua-se se há debounce do botão de trocar pista. O LCD alterna o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas.<br>
 
-<p align="center"> Figura 30 - Teste 2</p>
+<p align="center"> Figura 32 - Teste 2</p>
 <img src="../assets/casos-de-teste-sprint-2/caso-de-teste-2.jpeg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
@@ -1189,7 +1189,7 @@ Os resultados dos casos de teste realizados podem ser visualizados na tabela aba
 
 
 <div align = "center">
-    <p>Quadro x - casos de teste do protótipo com protocolo MQTT e I2C </p>
+    <p>Quadro 8 - casos de teste do protótipo com protocolo MQTT e I2C </p>
 
 | # | Configuração do ambiente | Ação do usuário | Resposta esperada do sistema |
 |---|---|---|---|
@@ -1244,11 +1244,11 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## `<a name="c4"></a>`4. Conclusões e Recomendações
+## <a name="c4"></a> 4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## `<a name="c5"></a>`5. Referências
+## <a name="c5"></a> 5. Referências
 
 CNN Brasil. **57% dos motoristas terão um carro elétrico nos próximos 10 anos**. São Paulo: CNN Brasil, 2024. Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/ . Acesso em: 23 out. 2025.
 
@@ -1300,7 +1300,7 @@ $$
 ### Cálculos e Montagem do Circuito
 &emsp;Os cálculos de resistência de constante de tempo foram feitos sobre o seguinte circuito:
 
-<p align="center"> Figura 30 - Diagrama do circuito</p>
+<p align="center"> Figura 33 - Diagrama do circuito</p>
 <div align = "center">
    <img src="../assets/circuito.png">
 </div>
@@ -1346,7 +1346,7 @@ $$ τ ~= 61,14 s $$
 
 #### Montagem 
 
-<p align="center"> Figura 31 - Circuito físico</p>
+<p align="center"> Figura 34 - Circuito físico</p>
 <img src="../assets/circuitoRC.jpg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
@@ -1438,7 +1438,7 @@ void loop() {
 
 &emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo (o código do gráfico se encontra no arquivo grafico.py):
 
-<p align="center"> Figura 32 - Gráfico de Tensão (V) por Tempo (S)</p>
+<p align="center"> Figura 35 - Gráfico de Tensão (V) por Tempo (S)</p>
 <img src="../assets/grafico-corrigido.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
