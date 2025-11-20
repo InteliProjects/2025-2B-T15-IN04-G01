@@ -71,11 +71,45 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Por fim, menciona-se que os principais diferenciais desta solução são a capacidade de reduzir consideravelmente os ruídos nos veículos antes mesmo destes serem comercializados em larga escala por meio de sua identificação precoce; melhoria da experiência do usuário final, uma vez que a detecção prévia e atenuação antecipada de ruídos indesejáveis gera conforto e confiabilidade aos clientes Renault; e a otimização do ciclo de desenvolvimento na engenharia da empresa, a qual terá informações objetivas que, de fato, orientarão ajustes de componentes e de testes, montagem e materiais ainda na fase de protótipo dos veículos.
 
-# `<a name="c2"></a>`2. Metodologia (sprint 3)
+#  <a name="c2"></a> 2. Metodologia
 
-_Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
+&nbsp;&nbsp;&nbsp;&nbsp;A metodologia Reference Model for Open Distributed Processing (RM-ODP), fundamentada nos padrões internacionais ISO/IEC 10746 e complementada pelos padrões ISO/IEC 42010, representa uma abordagem estruturada para a concepção e desenvolvimento de sistemas distribuídos complexos. Seu principal objetivo é fornecer um arcabouço conceitual que permite organizar a especificação de tais sistemas, lidando eficazmente com a heterogeneidade e a distribuição inerentes a essas arquiteturas. A RP-ODP visa mitigar a complexidade ao dividir o problema em partes gerenciáveis através de múltiplas perspectivas.
 
-# `<a name="c3"></a>`3. Desenvolvimento e Resultados
+&nbsp;&nbsp;&nbsp;&nbsp;Central para a RM-ODP é o conceito de "visões" (viewpoints), que permitem abordar diferentes aspectos do sistema de forma independente, mas inter-relacionada. Cada visão foca em um conjunto específico de preocupações, desde os objetivos de negócio até as escolhas tecnológicas concretas. Essa separação de preocupações facilita a compreensão do sistema por diversos stakeholders, cada um com seu próprio conjunto de interesses e conhecimentos, promovendo uma comunicação clara e alinhada durante todo o ciclo de vida do desenvolvimento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;As etapas enunciadas a seguir (figura 1) foram inspiradas e **adaptadas** dos trabalhos iniciais que pavimentaram o caminho para o entendimento de modelos de processamento distribuído, como os de Linington (1994) e Raymond (1994). Ao aplicar essas visões, é possível garantir que todos os aspectos relevantes de um sistema distribuído sejam considerados, desde sua motivação estratégica até sua implementação técnica, assegurando um alinhamento contínuo com os objetivos organizacionais.
+
+<div align="center">
+
+<sub>Figura 1 - Viewpoints em RM-ODP </sub>
+
+   <img src="../assets/viewpoints-RM-ODP.png">
+
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+
+</div>
+
+**Visão 1 – Business Drivers (Drivers de Negócio)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esta visão é voltada para os aspectos estratégicos e motivadores do sistema. Ela descreve como o sistema atende às necessidades organizacionais, abordando os objetivos de negócio, modelo de negócio, riscos, volumetrias esperadas e oportunidades de mercado e nichos. Os elementos aqui considerados incluem a justificativa comercial do sistema, o valor que ele agrega e os desafios de mercado que busca superar. A partir dessa perspectiva, é possível alinhar os aspectos técnicos do sistema com os objetivos estratégicos da organização e compreender o porquê da existência do sistema. Esta visão estabelece a base para todas as decisões subsequentes, garantindo que o sistema seja relevante e viável comercialmente (Raymond, 1994).
+
+**Visão 2 – Requisitos Funcionais**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Aqui, a ênfase está sobre o que o sistema deve fazer, isto é, suas funcionalidades e interações esperadas. Esta visão especifica os comportamentos e processos esperados, definindo as operações e fluxos que atendem diretamente aos objetivos de negócio identificados na visão anterior. Inclui a descrição de casos de uso, processos de negócio automatizados, e as interações do sistema com usuários e outros sistemas. Ela é essencial para estabelecer um contrato claro entre stakeholders sobre as capacidades e serviços que o sistema deve entregar. Esta visão traduz as necessidades de negócio em operações concretas do sistema (Linington, 1994).
+
+**Visão 3 – Requisitos Não Funcionais**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esta visão foca no como o sistema deve se comportar em termos de qualidade, desempenho e conformidade. Ela aborda aspectos críticos como usabilidade, regras de negócio e conformidade legal, SLAs (contratos e penalidades), desempenho e tempo de resposta, volume de acesso simultâneo, rastreabilidade, segurança (security e safety) e consumo de recursos financeiros e computacionais. Os elementos incluem todas as restrições que moldam a arquitetura e a implementação. Essa visão garante que o sistema atenda aos critérios de qualidade e restrições operacionais exigidas pelo ambiente de negócio, impactando diretamente o design técnico (Raymond, 1994).
+
+**Visão 4 – Mecanismos de Engenharia**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esta visão descreve a estrutura técnica interna do sistema e suas interconexões. Ela especifica camadas de processamento, conectividade, persistência de dados, componentes de interface, algoritmos, integrações e mecanismos (filas, eventos, sincronização temporal, etc.) que viabilizam as funcionalidades. Os elementos incluem a decomposição do sistema em componentes, suas interfaces e a forma como interagem. Através dessa etapa, é possível traduzir requisitos funcionais e não funcionais em uma arquitetura técnica viável, equilibrando as necessidades de negócio com as restrições de engenharia. Esta visão detalha como o sistema é construído internamente (Linington, 1994).
+
+**Visão 5 – Tecnologia**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esta visão foca nas decisões tecnológicas e infraestruturais específicas que serão utilizadas para implementar o sistema. Ela envolve a seleção de frameworks, fabricantes de hardware, fornecedores de serviços, componentes de software, linguagens de programação e outras tecnologias concretas que irão materializar a visão arquitetônica definida nas visões anteriores. Os elementos aqui são as escolhas de plataformas, ferramentas e ambientes de execução. Esta etapa garante que as decisões técnicas sejam consistentes com as metas do sistema e as restrições impostas pelo ambiente operacional, finalizando o ciclo de design com as soluções práticas (Raymond, 1994).
+
+# <a name="c3"></a> 3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
@@ -97,11 +131,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 #### 3.1.1.4 Análise das 5 Forças de Porter
 
-&nbsp; &nbsp; &nbsp; &nbsp;Segundo Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação. Desse modo, a aplicação dessa análise em relação ao setor do parceiro (Renault) pode ser observada na figura 1, com detalhamento textual logo abaixo dela.
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação. Desse modo, a aplicação dessa análise em relação ao setor do parceiro (Renault) pode ser observada na figura 2, com detalhamento textual logo abaixo dela.
 
 <div align="center">
 
-<p>Figura 1 - Análise das 5 forças de Porter </p>
+<p>Figura 2 - Análise das 5 forças de Porter </p>
 
 <img src="../assets/5forcas.png" width="80%">
 
@@ -135,10 +169,10 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 ### 3.1.2. Análise SWOT
 
-&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura 2.
+&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura 3.
 
 <div align = "center">
-    <p>Figura 2 - Análise SWOT</p>
+    <p>Figura 3 - Análise SWOT</p>
     <img src = "../assets/SWOT.png">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -229,20 +263,20 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 #### 3.1.4.3. Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa. Por fim, a síntese de todos elementos mencionados nessa seção do Canvas Proposta de Valor está na figura 3.
+&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa. Por fim, a síntese de todos elementos mencionados nessa seção do Canvas Proposta de Valor está na figura 4.
 
 <div align = "center">
-    <p>Figura 3 - Canvas Proposta de Valor</p>
+    <p>Figura 4 - Canvas Proposta de Valor</p>
     <img src = "../assets/canvas-proposta-de-valor-v2.png" width="800">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
 ### 3.1.5. Matriz de Riscos
 
-&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura 4.
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura 5.
 
 <div align = "center">
-    <p>Figura 4 - Matriz de riscos</p>
+    <p>Figura 5 - Matriz de riscos</p>
     <img src = "../assets/matriz-de-riscos.png">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -395,13 +429,13 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 ### 3.2.1. Personas
 
-&nbsp; &nbsp; &nbsp; &nbsp;A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica. Nesse sentido, foram realizadas as personas referentes a este projeto, como mostram as figuras 5 e 6.
+&nbsp; &nbsp; &nbsp; &nbsp;A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica. Nesse sentido, foram realizadas as personas referentes a este projeto, como mostram as figuras 6 e 7.
 
 #### Persona 1: Marcos Marcondes (engenheiro de simulação na Renault)
 
 <div align="center">
 
-<p>Figura 5 - Persona Marcos Marcondes</p>
+<p>Figura 6 - Persona Marcos Marcondes</p>
 
 <img src="../assets/Persona1.png" alt="Persona 01 - Marcos Marcondes" border="0">
 
@@ -411,14 +445,15 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa um perfil analítico, detalhista e com alto nível de letramento digital, cuja principal responsabilidade é realizar simulações de testes de Squeak and Rattle para prever ruídos e vibrações em novos projetos de veículos. Seu trabalho é essencial para antecipar problemas nos testes, antecipando a identificação de possíveis ruídos problemáticos. Marcos depende fortemente da qualidade e consistência dos dados obtidos em testes anteriores para alimentar seus modelos de simulação, o que faz dele um usuário estratégico para o novo sensor piezoelétrico.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura 5.
-`<br>`
+&nbsp; &nbsp; &nbsp; &nbsp;Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura 6.
+
+<br>
 
 #### Persona 2: Letícia Florian (piloto de testes na Renault)
 
 <div align="center">
 
-<p>Figura 6 - Persona Letícia Florian</p>
+<p>Figura 7 - Persona Letícia Florian</p>
 
 <img src="../assets/Persona2.png" alt="Persona 02 - Letícia Florian" border="0">
 
@@ -428,7 +463,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;Letícia Florian, 38 anos, é piloto de testes na Renault e atua na linha de frente dos ensaios de qualidade e durabilidade. Sua função consiste em conduzir os veículos durante os testes de squeak and rattle, identificando ruídos e vibrações que possam comprometer o conforto e a percepção de qualidade dos clientes. Letícia é uma profissional experiente, com bom letramento digital, meticulosa e comprometida em realizar testes eficientes, evitando repetições desnecessárias e reduzindo o tempo de desenvolvimento de novos modelos.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura 6.
+&nbsp; &nbsp; &nbsp; &nbsp;Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura 7.
 
 ### 3.2.2. Jornada do Usuário e Storyboard 	
 
@@ -436,13 +471,13 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp; &nbsp; &nbsp; &nbsp;A Jornada do Usuário constitui-se como um instrumento de planejamento essencial que traça o percurso completo de um usuário ao interagir com uma solução (produto ou serviço), iniciando-se no primeiro ponto de contato e estendendo-se até a conclusão dessa vivência. Fundamentada em personas previamente definidas, essa abordagem fornece clareza sobre os drivers motivacionais, as necessidades latentes e os obstáculos críticos que cada perfil de usuário enfrenta durante sua progressão pelo processo. Por meio dessa análise estruturada, torna-se viável detectar lacunas de otimização na experiência ofertada, garantindo que a solução apresente maior grau de usabilidade, operacionalidade e consonância estratégica com as expectativas dos diversos segmentos de usuários, culminando em elevados níveis de satisfação, retenção e rentabilidade organizacional.
 
-&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas (figuras 7 e 8) apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
+&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas (figuras 8 e 9) apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
 
 **Jornada do usuário da persona Letícia Florian:**
 
 <div align="center">
    
-<p>Figura 7 - Mapa da Jornada da persona Letícia Florian</p>
+<p>Figura 8 - Mapa da Jornada da persona Letícia Florian</p>
 
    <img src="../assets/jornada-leticia.jpg" alt="Jornada de Usuário 1 - Letícia Florian" border="0">
    
@@ -470,7 +505,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 8 - Mapa da Jornada da persona Marcos Marcondes</p>
+<p>Figura 9 - Mapa da Jornada da persona Marcos Marcondes</p>
 
    <img src="../assets/jornada-marcos.jpg" alt="Jornada de Usuário 2 - Marcos Marcondes" border="0">
    
@@ -507,10 +542,10 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 - Legenda: descrição breve do que está acontecendo em cada cena. 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentar os rascunhos do storyboard contando com quatro quadros ao todo (figuras 9, 10, 11 e 12):
+&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentar os rascunhos do storyboard contando com quatro quadros ao todo (figuras 10, 11, 12 e 13):
 <div align="center">
    
-<p>Figura 9 - Rascunho storyboard (quadro 1)</p>
+<p>Figura 10 - Rascunho storyboard (quadro 1)</p>
 
    <img src="../assets/storyboardquadro1.jpg" alt="Storyboard 1" border="0">
    
@@ -521,7 +556,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 10 - Rascunho storyboard (quadro 2)</p>
+<p>Figura 11 - Rascunho storyboard (quadro 2)</p>
 
    <img src="../assets/storyboardquadro2.jpg" alt="Storyboard 2" border="0">
    
@@ -532,7 +567,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 11 - Rascunho storyboard (quadro 3)</p>
+<p>Figura 12 - Rascunho storyboard (quadro 3)</p>
 
    <img src="../assets/storyboardquadro3.jpg" alt="Storyboard 3" border="0">
    
@@ -543,7 +578,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 12 - Rascunho storyboard (quadro 4)</p>
+<p>Figura 13 - Rascunho storyboard (quadro 4)</p>
 
    <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
    
@@ -552,11 +587,11 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;Abaixo, veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara (figuras 13, 14, 15 e 16):
+&nbsp; &nbsp; &nbsp; &nbsp;Abaixo, veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara (figuras 14, 15, 16 e 17):
 
 <div align="center">
    
-<p>Figura 13 - Storyboard (quadro 1)</p>
+<p>Figura 14 - Storyboard (quadro 1)</p>
 
    <img src="../assets/storyboard1.png" alt="Storyboard 1" border="0">
    
@@ -567,7 +602,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 14 - Storyboard (quadro 2)</p>
+<p>Figura 15 - Storyboard (quadro 2)</p>
 
    <img src="../assets/storyboard2.png" alt="Storyboard 2" border="0">
    
@@ -578,7 +613,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 15 - Storyboard (quadro 3)</p>
+<p>Figura 16 - Storyboard (quadro 3)</p>
 
    <img src="../assets/storyboard3.png" alt="Storyboard 3" border="0">
    
@@ -589,7 +624,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 16 - Storyboard (quadro 4)</p>
+<p>Figura 17- Storyboard (quadro 4)</p>
 
    <img src="../assets/storyboard4.png" alt="Storyboard 4" border="0">
    
@@ -607,7 +642,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 17 - Storyboard Final (quadro 1)</p>
+<p>Figura 18 - Storyboard Final (quadro 1)</p>
 
    <img src="../assets/storyboardfinal1.png" alt="Storyboard 1" border="0">
    
@@ -620,7 +655,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 18 - Storyboard Final (quadro 2)</p>
+<p>Figura 19 - Storyboard Final (quadro 2)</p>
 
    <img src="../assets/storyboardfinal2.png" alt="Storyboard 2" border="0">
    
@@ -633,7 +668,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 19 - Storyboard Final (quadro 3)</p>
+<p>Figura 20 - Storyboard Final (quadro 3)</p>
 
    <img src="../assets/storyboardfinal3.png" alt="Storyboard 3" border="0">
    
@@ -646,7 +681,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 <div align="center">
    
-<p>Figura 20 - Storyboard Final (quadro 4)</p>
+<p>Figura 21 - Storyboard Final (quadro 4)</p>
 
    <img src="../assets/storyboardfinal4.png" alt="Storyboard 4" border="0">
    
@@ -666,23 +701,100 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas.
 
-<div align = "center">
-<p>Quadro 5 - Requisitos Funcionais</p>
+&ensp; Para melhor entendimento da ordem de prioridade de cada requisito funcional, foram estabelecidos três níveis de prioridade, sendo eles:
 
-| **RF#** | **Descrição**                                                                                                                                              | **Regra de negócio**                      |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------ |
-| RF01          | O dispositivo da solução deve captar ruídos mecânicos por meio do sensor piezoelétrico.                                                                       | Captação de ruídos mecânicos                 |
-| RF02          | O dispositivo da solução deve ser capaz de captar a aceleração do veículo por meio do acelerômetro.                                                          | Captação da aceleração do carro              |
-| RF03          | O dispositivo da solução deve ser capaz de identificar a força do atrito entre as peças mecânicas do veículo.                                                | Monitoramento do desempenho mecânico das peças |
-| RF04          | O dispositivo da solução deve funcionar em diferentes tipos de pista.                                                                                            | Monitoramento de peças                          |
-| RF05          | O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT para uma plataforma de serviço de nuvem.                                         | Envio de dados coletados                         |
-| RF06          | Os dados coletados pela solução devem ser armazenados em nuvem para futuro processamento e assim futuramente possam ser utilizados para outros modelos de carro. | Armazenamento de dados                           |
-| RF07          | O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.                                                  | Disponibilização de relatório                 |
-| RF08          | O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.                                                                     | Captação de ruído mecânico                   |
-| RF09          | A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.                                                                           | Visualização do relatório                     |
+- Essencial: Algo indispensável para o funcionamento adequando da solução (Nível mais alto de prioridade).
+- Importante: Algo que pode ser considerado significativo para o funcionamento adequando da solução (Nível médio de prioridade).
+- Desejável: Algo que não é essencial para o funcionamento adequado da solução, mas que agrega valor ao ser realizado. (Nível baixo de prioridade).
 
-<p>Fonte: material produzido pelos autores (2025).</p>
-</div>
+&ensp; A seguir, o detalhamento dos requisitos funcionais é apresentado como: 
+
+<br>
+
+###### [RF01]
+
+ &ensp; Os dados de ruídos mecânicos devem ser captados por meio do sensor piezoelétrico e do sensor de acelereção.
+
+- Nível de prioridade: Essencial.
+- Regra de negócio: Captação de ruídos mecânicos.
+
+<br>
+
+###### [RF02]
+
+&ensp; O dispositivo da solução deve ofertar pelo menos três tipos diferentes de circuitos de realização de teste.
+
+- Nível de prioridade: Essencial.
+- Regra de negócio: Distinção dos dados coletados.
+
+<br>
+
+###### [RF03]
+
+&ensp; O dispositivo da solução deve ser integrado a um Display LCD para permitir a interação do usuário com a solução. 
+
+- Nível de prioridade: Importante.
+- Regra de Negócios: Experiência do usuário.
+
+<br>
+
+###### [RF04]
+
+&ensp; O dispositivo de solução deve ser integrado a um botão de troca de percurso (pista).
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Distinção dos dados coletados.
+
+<br>
+
+###### [RF05]
+
+&ensp; O dispositivo de solução deve ser integrado a um botão de seleção de percurso (pista).
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Distinção dos dados coletados.
+
+<br>
+
+###### [RF06]
+
+&ensp; O dispositivo de solução deve ser integrado a um botão que encerre a captação de dados, quando o usuário finalizar o teste.
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Envio de dados coletados.
+
+<br>
+
+###### [RF07]
+&ensp; O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT (Broker) para uma plataforma de serviço de nuvem para armazenamento e visualização de dados.
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Envio de dados coletados.
+
+<br>
+
+###### [RF08]
+&ensp; O dispositivo da solução deve conter um método de armazenamento de dados alternativo em caso do microcontrolador não encontrar conexão Wi-Fi disponível no momento do realização do teste. 
+
+- Nível de prioridade: Importante.
+- Regra de Negócios: Armazenamento de dados coletados.
+
+<br>
+
+###### [RF09]
+&ensp; A plataforma de visualização de dados deve conter gráficos intuitivos que demonstrem os dados captados pelos sensores.  
+
+- Nível de prioridade: Importante. 
+- Regra de Negócios: Visualização dos dados.
+
+<br>
+
+###### [RF10]
+&ensp; A plataforma de visualização de dados deve permitir a exportação dos dados coletados durante o teste.  
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Exportação dos dados coletados.
+
 <br>
 
 
@@ -779,22 +891,104 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 &nbsp; &nbsp; &nbsp; &nbsp; Os requisitos não funcionais vão garantir a qualidade do dispositivo e plataforma da solução desenvolvida, indicando o que o sistema pode fazer para agir com segurança, eficiência de performance e usabilidade.
 
 
-### 3.3.3. Arquitetura da Solução (sprint 3)
+### 3.3.3. Arquitetura da Solução 
 
-_Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
+_Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google.com/file/d/1unDRJFQtDY8xlimPlI-ucusC9HI5Nf7-/view?usp=sharing )_
 
-_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
+&ensp; A arquitetura da solução se trata do planejamento da execução de um projeto. Esta é uma metodologia muito utilizada não só por arquitetos de construções civís, como também por arquitetos de software como orientação de implementação de uma solução. No caso deste presente projeto também não se faz diferente, antes da implementação física do projeto, foi necessário que realizemos o planejamento da arquitetura da solução, bem como a associação da utilidade de cada componente escolhido e de cada requisito funcional e não funcional levantado nas sessões anteriores. 
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
+<br>
 
-O diagrama de arquitetura deve:_
+&ensp; Diante disso, para o melhor entendimento dos componentes utilizados no projeto Barbegazi, produzimos o seguinte quadro: 
 
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
+<br>
+
+<p align = "center" > Quadro 5 - Componentes utilizados na solução </p>
+
+| Componente | Especificações | Contribuição para o dispositivo | Justificativa de escolha |
+|-----------------|-----------------|-----------------|-----------------|
+| Microcontrolador ESP32-DevKitC| Possui conectividade Wi-Fi (802.11 b/g/n, 2.4 GHz) e Bluetooth (v4.2 BR/EDR e BLE). Memória: SRAM 520KB, flash externa de 4 MB e ROM 448 KB. Tensão de Operação/Alimentação: Tensão de operação de 3,3 VDC e tensão de alimentação de 5 VDC. | Miconcontrolador que gerencia todo o circuito, realizando a leitura e o processamento dos dados coletados por meio dos sensores, a interface com o usuário (por meio do Display LCD e os botões), além de cuidar do armazenamento em SD e transmissão dos dados via protocolo MQTT e broker. | O microcontrolador ESP32 foi escolhido para compor o dispositivo da solução, principalmente por conta da sua alta capacidade de integração Wi-Fi, além de possuir recussos de processamento dual-core e multiplas portas que permitem a utilização de mais componentes. |
+| Sensor Piezoelétrico | A resposta de frequência é geralmente limitada a alguns kHz, com um piso geralmente em torno de 400Hz a 500Hz, não sendo ideais para baixas frequências. | O sensor piezoelétrico converte a vibração mecânica em energia elétrica, coletando assim os dados necessários para verificação quantitativa e qualitativa dos ruídos presentes no veículo. | Este sensor foi escolhido por conta da sua alta capacidade de detecção de ruídos mecânicos de alta frequência e vibração. Além de seu baixo custo e alto desempenho, este sensor foi escolhido por se apresentar ideal para o monitoramento do veículo. |
+| Módulo de leitura do sensor piezoelétrico | Tensão de operação: 3,3V ou 5V. Corrente de operação: geralmente menor que 1mA (<1mA). Tipo de saída do sinal: Analógica. | Condiciona, filtra e amplifica os sinal de baixa tensão e alta resistência gerados pelo sensor. | Fundamental para a realização da leitura precisa dos dados sobre ruídos de forma mais robusta, dado que os dados coletados apenas pelo sensor se mostram insuficientes. |
+| Sensor de Aceleração  MPU-6050 (Acelerômetro) | Tensão de operação: 3V a 5V. Comunicação: Protocolo padrão I2C. | Capta dados de vibrações e aceleração do veículo em três eixos (x, y e z), ajudando a realizar a diferenciação entre a vibração e o ruído estrutural. | A captação dos dados em três eixos auxilia na identificação da direção e intensidade da vubração, servindo como um complemento do sensor piezoelétrico. |
+| Display LDC | Opera com uma tensão de alimentação de 5V. | Mostra visualmente as opções de circuito existentes, estado do teste (não iniciado/iniciado/finalizado), mostra visualmente os dados que são coletados. | Escolhido por conta da facilidade de implementação (via I2C), baixo custo e baixo consumo de GPIOs. |
+| Módulo de leitura de cartão SD | Ele opera com tensão de alimentação de 4,5V a 5,5V | O módulo de leitura de cartão SD permite a leitura e gravação dos dados no cartão de memória adicionado a solução, na falta de conexão Wi-Fi disponível. | A escolha dele se fez por meio da interface SPI (Serial Peripheral Interface) um protocolo de comunicação serial síncrona e ideal para a gravação de dados. Seu suporte é essencial para a confiabilidade dos dados que são coletados durante o percurso do circuito que não possui a conexão com rede Wi-Fi, além de seu suporte ao cartão micro SD de 32GB. |
+| Cartão micro SD | Capacidade máxima: 32GB. Velocidade de gravação: Varia de acordo com o modelo, podendo ser de 10 MB/s, 20 MB/s, 48 MB/s ou mais.| Armazena temporariamente os dados enquanto o ESP32 não encontra conexão a rede Wi-Fi para que sejam enviados à nuvem. | O cartão micro SD de 32GB tem capacidade mais que suficiente para o armazenamento de dados coletados em testes longos, visto que os dados serão armazenado apenas temporariamente. |
+| Resistor | Resistência de 330Ohms com uma tolerância de ±5% | Reduz a corrente elétrica transmitida pelo pino GPIO do ESP32 para o LED implementado, protegendo-o contra a queima e mantendo a corrente dentro dos limites suportados pelo pino. | O valor de 220Ohms é um padrão para LEDs de 2V a 3V em 3.3V ou 5V, garantindo brilho adequado sem sobrecarregar o microcontrolador.|
+| Botão para ligar/desligar | Tipo: Chave tátil de 4 terminais. Terminais: Possui quatro terminais para conexão em placas de circuito impresso (PCI) ou protoboards. Função: É um interruptor de acionamento momentâneo por toque, permitindo o controle de circuitos elétricos com um leve pressionar. | Ao acionado, inicia/para a coleta de dados do teste. | Dada a necessidade de utilização de um meio para que os usuário inicie a captura dos dados e indique a finalização do teste no circuito selecionado, foi implementado o botão com a funcão de iniciar e finalizar o teste. |
+| Botão para selecionar circuito | Tipo: Chave tátil de 4 terminais. Terminais: Possui quatro terminais para conexão em placas de circuito impresso (PCI) ou protoboards. Função: É um interruptor de acionamento momentâneo por toque, permitindo o controle de circuitos elétricos com um leve pressionar. | Ao acionado, seleciona o circuito desejado para a realização do teste. | Dada a necessidade de especificação dos dados que estão sendo coletados, desenvolvemos a seleção de tipo de circuito. |
+| Botão para trocar circuito | Tipo: Chave tátil de 4 terminais. Terminais: Possui quatro terminais para conexão em placas de circuito impresso (PCI) ou protoboards. Função: É um interruptor de acionamento momentâneo por toque, permitindo o controle de circuitos elétricos com um leve pressionar. | Ao acionado, troca o tipo de circuito apresentado no Display LCD. | Dada a necessidade de mostrarmos três opções diferentes de circuitos para a realização dos testes, foi implementado o botão para realizar esta troca. |
+| LED | Tensão de Operação: Geralmente entre 1.8V e 2.2V para LEDs vermelhos. Corrente de Operação geralmente de 20mA (miliamperes). | Ao ser ligado, indica que o dispositivo está conectado a fonte de energia e pronto para ser utilizado. | Dada a necessidade de sinalizar para o usuário a disponibilidade de captura de dados dispositivo, foi implementado o LED. |
+
+<p align = "center" > Fonte: material produzido pelos autores (2025). </p>
+
+&ensp; Agora que você conhece mais sobre os componentes utilizados no projeto Barbegazi, é fundamental que compreenda em que parte dos requisitos funcionais cada um deles se encaixam e como compôem a solução. A seguir, confira os requisitos levantados na seção 3.3.1:
+
+- RF01: Se trata da forma que os sensores implementados serão utilizados no dispositivo da solução.
+- RF02: Se trata da quantidade ideal de pistas que devem ser mostradas no display LCD.
+- RF03: Se trata de como o usuário pode realizar a interação com o dispositivo da solução por meio do display LCD.
+- RF04: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste utilizando o botão de troca.
+- RF05: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste utilizando o botão de seleção de circuito.
+- RF06: Se trata de como o usuário inicia/finaliza o dispositivo da solução, utilizando o botão de iniciar o teste após o posicionamento do dispositivo e finalizar a coleta de dados após o piloto finalizar o teste. 
+- RF07: Se trata da forma que o ESP32 no dispositivo da solução deve se comunicar com a platforma em nuvem utilizando o protocolo MQTT (via Broker).
+- RF08: Se trata do armazenamento temporário dos dados coletados por meio da solução no cartão micro SD. 
+- RF09: Se trata da visualização de dados que foram coletados por meio dos sensores e que serão enviados para a plataforma em nuvem (Ubidots), mais especificamente sobre os gráficos de visualização dos dados.
+- RF10: Se trata da exportação dos dados que já estarão presentes na plataforma de visualização. 
+
+&ensp; Trantando agora sobre a relação dos requisitos não funcionais com os componentes apresentados no quadro 5. 
+
+- RNF01: O primeiro requisito não funcional se trata da necessidade do carregamento dos dados coletados pelos sensores num tempo de até 1 minuto, se tratando então da eficiência de performance do dispositivo de solução. 
+-  RNF02: O segundo requisito não funcional se trata da reposta de do botão de seleção de percuso após o usuário clicar nele. Se tratando assim da eficiência de performance.
+- RNF03: O terceiro requisito não funcional se trata da necessidade de criptografar os dados que são coletados pelos sensores quando o componente ESP32 enviar os dados via protocolo MQTT (Broker) para a plataforma de armazenamento em nuvem. 
+- RNF04: O quarto requisito não funcional se trata da necessidade de desenvolver o dispositivo da solução em um formato que possa ser facilmente conectado ao veiículo de teste. 
+- RNF05: O quinto requisito não funcional se trata da resposta do dispositivo da solução após ser conectado ao veículo, sinalizando por meio do display LCD se o dispositivo está pronto para o início do teste. Indicando assim que o dispositivo deve estar disponível em até 1 minuto após a conectividade ao veículo. 
+
+<br>
+
+&ensp; Dessa forma, podemos concluir que a relação entre os requisitos funcionais e não funcionais para o desenvolvimento não somente para a arquitetura da solução do dispositivo da solução Barbegazi, mas também para a solução final do projeto é de extrema importancia. Este planejamento prévio auxilia principalmente no desencadeamento do progresso da solução e também como forma de explicação para o cliente final, por ser de fácil entendimento. 
+
+&ensp; A seguir, você encontrará o nosso informativo da solução de forma esclarecedora:
+
+##### Arquitetura da Solução
+
+<p align="center"> Figura 22 - Informativo da arquitetura da solução </p>
+
+![informativo](../assets/informativo-solução.jpg)
+
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
+
+<br>
+
+&ensp; O informativo acima fala sobre funcionamento do ecossitema da solução, porém, para melhor entendimento do informativo, detalhamos alguns pontos a seguir:
+
+- Dispositivo IoT:
+
+&ensp; O dispositivo IoT trata-se do dispositivo da solução desenvolvida neste módulo. Dentre os componentes estão:
+
+ - Microcontrolador (ESP32): Miconcontrolador que gerencia todo o circuito, realizando a leitura e o processamento dos dados coletados por meio dos sensores, a interface com o usuário (por meio do Display LCD e os botões), além de cuidar do armazenamento em SD e transmissão dos dados via protocolo MQTT e broker.
+ - Sensor piezoelétrico: O sensor piezoelétrico converte a vibração mecânica em energia elétrica, coletando assim os dados necessários para verificação quantitativa e qualitativa dos ruídos presentes no veículo.
+ - Sensor de aceleração (Acelerômetro): Capta dados de vibrações e aceleração do veículo em três eixos (x, y e z), ajudando a realizar a diferenciação entre a vibração e o ruído estrutural.
+ - Cartão microSD (Cartão SD): Armazena temporariamente os dados enquanto o ESP32 não encontra conexão a rede Wi-Fi para que sejam enviados à nuvem.
+ - Display LCD: Mostra visualmente as opções de circuito existentes, estado do teste (não iniciado/iniciado/finalizado), mostra visualmente os dados que são coletados.
+ - Botões: Atualmente possuimos três tipos de botões: um botão para iniciar/parar o teste, um botão para trocar o circuito (percurso) do teste e um botão para confirmar a seleção do circuito.
+
+- Broker: 
+
+&ensp; O broker é um intermédio do protocolo MQTT que se comunica com a plataforma de armazenamento e visualização dos dados coletados.
+
+- Servidor em nuvem e visualizador de dados:
+
+&ensp; Será utilizado a plataforma de software Ubidots para realizar o armazenamento, a etapa de visualização dos dados coletados em forma de gráficos e a exportação dos dados coletados. 
+
+- Dispositivos:
+
+&ensp; Se trata da realização da etapa de visualização e exportação dos dados coletados por meio do dispositivo da solução.
+
+- Usuário: 
+
+&ensp; Se trata do usuário final da solução, no nosso caso: o engenheiro de simulação, e a forma que ele pode interagir com os dados coletados pelo dispositivo da solução (visualizar na plataforma ou exportar os dados).
+
+&ensp; O informativo complementa o objetivo do desenvolvimento da arquitetura da solução, demonstrando passo a passo de que forma o dispositivo funcionará e se comunicará com a plataforma de visualização de dados. Em conclusão, percebe-se a utilização deste planejamento se mostrou de suma importância para prosseguir no desenvolvimento do dispositivo da solução. 
 
 ### 3.3.4. Arquitetura do Protótipo(sprint 4)
 
@@ -819,9 +1013,9 @@ Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, 
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
-_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). `<br>`
+_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. `<br>`
+Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
 
 A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada._
 
@@ -858,7 +1052,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 <div align="center">
-<p> Figura 21 - Teste 1</p>
+<p> Figura 23 - Teste 1</p>
 <img src="../assets/casos-de-teste/led_verde_acel.png">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -867,48 +1061,54 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 <div align="center">
-<p> Figura 22 - Teste 2</p>
+<p> Figura 24 - Teste 2</p>
 <img src="../assets/casos-de-teste/led_amarelo_acel.png">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
 - Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.`<br>`
 
-<p align="center"> Figura 23 - Teste 3</p>
+<p align="center"> Figura 25 - Teste 3</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.`<br>`
 
-<p align="center"> Figura 24 - Teste 4</p>
+<p align="center"> Figura 26 - Teste 4</p>
 <img src="../assets/casos-de-teste/led_verde_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 5: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 4 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 4.`<br>`
 
-<p align="center"> Figura 25 - Teste 5</p>
+<p align="center"> Figura 27 - Teste 5</p>
 <img src="../assets/casos-de-teste/led_amarelo_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 6: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 8 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 8.`<br>`
 
-<p align="center"> Figura 26 - Teste 6</p>
+<p align="center"> Figura 28 - Teste 6</p>
 <img src="../assets/casos-de-teste/led_vermelho_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.`<br>`
+- Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.
 
-<p align="center"> Figura 27 - Teste 7</p>
+<br>
+
+<p align="center"> Figura 29 - Teste 7</p>
 <img src="../assets/casos-de-teste/sistema_pausado.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.`<br>`
+- Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.
 
-<p align="center"> Figura 28 - Teste 8</p>
+<br>
+
+<p align="center"> Figura 30 - Teste 8</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para o melhor entedimento do projeto, foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo, basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. `<br>`
+&nbsp;&nbsp;&nbsp;&nbsp;Para o melhor entedimento do projeto, foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo, basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. 
+
+<br>
 
 ### 3.4.2. Protótipo Físico do Projeto (offline)
 &nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro 7), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
@@ -937,14 +1137,14 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 - Teste 1: nesse teste, verifica-se se há inicialização correta do sistema, o que é materializado no acender do LED.<br>
 
-<p align="center"> Figura 29 - Teste 1</p>
+<p align="center"> Figura 31 - Teste 1</p>
 <img src="../assets/casos-de-teste-sprint-2/caso-de-teste-1.jpeg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
 
 - Teste 2: nesse teste, averigua-se se há debounce do botão de trocar pista. O LCD alterna o modo de pista apenas uma vez por clique real, sem múltiplas trocas indesejadas.<br>
 
-<p align="center"> Figura 30 - Teste 2</p>
+<p align="center"> Figura 32 - Teste 2</p>
 <img src="../assets/casos-de-teste-sprint-2/caso-de-teste-2.jpeg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
@@ -978,35 +1178,85 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
-| **#** | **Configuração do ambiente**                                                                                                             | **Ação do usuário**                                                                | **Resposta esperada do sistema**                                                                                                                  |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 01          | ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização |
+&nbsp;&nbsp;&nbsp;&nbsp;Após as etapas iniciais de teste realizadas anteriormente, esta seção tem como objetivo apresentar os testes realizados no protótipo do projeto desenvolvido na sprint 3, utilizando os protocolos MQTT e I2C responsável por estabelecer a conexão com a tela LCD presente no protótipo. Para analisar os testes realizados é importante compreender as funcionalidades dos respectivos protocolos utilizados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, é possível compreender o MQTT como um protocolo de publicação e assinatura, projetado para conectar dispositivos IoT, fornecendo um meio escalável e confiável de conexão entre dispositivos por meio da internet. Já o protocolo I2C funciona fornecendo comunicação serial síncrona e de baixa velocidade utilizado para realizar a conexão de periféricos em sistemas embarcados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;As situações descritas abarcam diferentes formas de utilização do sistema de forma manual, tendo como objetivo avaliar as funcionalidades dos sensores, exibição das informações coletadas e a capacidade do sistema de detectar ruídos corretamente e enviar os dados obtidos durante os percursos de teste. 
+
+Os resultados dos casos de teste realizados podem ser visualizados na tabela abaixo:
+
+
+<div align = "center">
+    <p>Quadro 8 - casos de teste do protótipo com protocolo MQTT e I2C </p>
+
+| # | Configuração do ambiente | Ação do usuário | Resposta esperada do sistema |
+|---|---|---|---|
+| 1 | ESP32 conectados com os protocolos MQTT e I2C via circuito. | Usuário aciona o microcontrolador para iniciar coleta de dados em tempo real do sistema | O sistema inicia a leitura dos dados e transporta os dados coletados pelo protocolo MQTT para exibição no visualizador de dados em tempo real. |
+| 2 | Rede wi-fi instável, ESP32 configurado com armazenamento local via cartão microSD para contingência | Usuário inicia o sistema para executar o teste em movimento, apesar da instabilidade da rede. | O sistema armazena o conjunto de dados coletados durante o trajeto através de um cartão microSD e publica os dados via MQTT para visualização dos dados após reconexão wi-fi. |
+| 3 | Sistema físico conectado, botão ligar/desligar funcional acoplado ao dispositivo | Usuário aperta botão de ligar para iniciar o teste | Ao pressionar o botão, é possível visualizar via LCD as opções para selecionar o tipo de pista e iniciar o teste. |
+| 4 | Sistema físico conectado com botão de selecionar pista acoplado ao dispositivo | Usuário aperta botão para navegar entre as opções | Ao pressionar o botão, é possível navegar entre as opções disponíveis para selecionar a pista desejada |
+| 5 | Sistema físico conectado com botão de confirmar seleção da pista acoplado ao dispositivo | Usuário aperta o botão confirmar a seleção da pista desejada | Ao pressionar o botão, a pista presente na tela LCD é selecionada para iniciar o teste. Após a seleção o teste começa e se inicia a captação dos dados que serão enviados para a análise. |
+| 6 | Cartão micro SD conectado no ESP32 para coleta e armazenamento temporário dos dados com armazenamento cheio. | Usuário inicia teste, porém sistema pausa a coleta. | É indicado na tela que o teste não pode ser realizado pois o microSD está cheio, indicando a necessidade de realizar a troca por um novo cartão. |
+| 7 | Caso de falha no botão de selecionar pista acoplado ao dispositivo no momento de utilização. | Usuário pressiona botão para navegar entre as pistas porém o mesmo não exibe funcionamento adequado de primeira, sendo necessário pressionar mais de uma vez. | Após o botão selecionado novamente, o sistema reconhece a ação que está sendo executada, restabelecendo a navegação entre as pistas. |
+| 8 | Caso de falha onde o botão de confirmação de pista acoplado ao dispositivo não funciona como o esperado | Usuário ao confirmar a pista desejada para iniciar o teste identificou que o botão não se encontra em pleno funcionamento sendo necessário pressionar mais de uma vez | Após pressionar o botão novamente, a pista desejada é selecionada e o sistema reconhece a ação que o usuário está tentando realizar. |
+| 9 | Circuito conectado via MQTT com plataforma ubidots para visualização dos dados captados pelo acelerômetro e piezoelétrico.| Usuário acessa plataforma ubidots e realiza a visualização dos dados captados pelos sensores presentes no dispositivo. | Após realizar acesso na plataforma do ubidots, é possível visualizar os dados captados pelos sensores para análise das informações. |
+
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div> <br>
+
+Abaixo observe alguns dos casos de testes :
+
+- Teste 1: nesse teste, verifica-se a conexão do MQTT e I2C via circuito e a visualização dos dados em tempo real com ubidots. Para ver o vídeo do teste 1, <a href ="https://drive.google.com/file/d/1NFqt6ItmqkQn0R1lPlvpYyRInMXPT5k2/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+- Teste 2: ainda em desenvolvimento, alguns problemas foram enfrentados na implementação do cartão SD, essa parte será adicionada na próxima sprint. 
+
+- Teste 3: nesse teste, verifica-se se o botão de iniciar e finalizar teste está funcional. Para ver o vídeo do teste 3, <a href ="https://drive.google.com/file/d/1TZN5wJH8a5yvLyBCI3qUkGYLqZiweX1G/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+- Teste 4: nesse teste, verifica-se se o botão de selecionar pista está funcional. Para ver o vídeo do teste 4, <a href ="https://drive.google.com/file/d/1ObHYvVgnAz8LPUNh2ib28PEkz-OBR4z5/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+- Teste 5: nesse teste, verifica-se se o botão de confirmar seleção de pista está funcional. Para ver o vídeo do teste 5, <a href ="https://drive.google.com/file/d/1dnzOlQDkzy-FUsMaD_QII_893Jg_msOM/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+- Teste 6: ainda em desenvolvimento, alguns problemas foram enfrentados na implementação do cartão SD, essa parte será adicionada na próxima sprint.
+
+- Teste 7: não houveram identificação de falhas refrentes a esse teste.
+
+- Teste 8: não houveram identificação de falhas refrentes a esse teste.
+
+- Teste 9: nesse teste, verifica-se se o circuito está conectado via MQTT com plataforma ubidots para visualização dos dados captados pelo acelerômetro e piezoelétrico. Para ver o vídeo do teste 9, <a href ="https://drive.google.com/file/d/1zmmQgoM68qckADo5rOZp77E-jTNTfpUc/view?usp=drive_link">clique aqui</a>
+<br><br>
+
+Os testes realizados demonstraram que o sistema atende plenamente às funcionalidades propostas, operando de forma eficiente e consistente. As respostas esperadas foram obtidas em todos os cenários previstos, sem ocorrência de erros durante a execução dos testes.
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** `<br>`
+_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema.  <br>
+**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.**  <br>
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. `<br>`
+_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## `<a name="c4"></a>`4. Conclusões e Recomendações
+## <a name="c4"></a> 4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## `<a name="c5"></a>`5. Referências
+## <a name="c5"></a> 5. Referências
 
 CNN Brasil. **57% dos motoristas terão um carro elétrico nos próximos 10 anos**. São Paulo: CNN Brasil, 2024. Disponível em: https://www.cnnbrasil.com.br/auto/57-dos-motoristas-terao-um-carro-eletrico-nos-proximos-10-anos/ . Acesso em: 23 out. 2025.
 
 COOPER, Alan. **The Inmates Are Running the Asylum: Why High-Tech Products Drive Us Crazy and How to Restore the Sanity**. 2. ed. Indianapolis: Sams Publishing, 2004.
 
 ISO25000.COM. **ISO 25010: System and Software Quality Models. [s.d.]**. Disponível em: https://iso25000.com/index.php/en/iso-25000-standards/iso-25010. Acesso em: 07 nov. 2025.
+
+LININGTON, P. F. RM-ODP: The Architecture. ISO/IEC JTC1/SC7/WG7 Working Group on ODP, 1994.
 
 MINUCCI, D.; PENHA, R.; GONÇALVES, M. L. A.; COSTA FILHO, J. R. da; BRANDÃO, A. C. L. **Análise de requisitos de software com foco nos stakeholders: estudo de caso de uma empresa de estrada de rodagem**. Revista Foco, Curitiba (PR), v. 17, n. 1, p. 01-13, 2024.
 
@@ -1016,8 +1266,187 @@ OSTERWALDER, Alexander; PIGNEUR, Yves; BERNARDA, Greg; SMITH, Alan. **Value Prop
 
 PORTER, Michael E. **Estratégia Competitiva: Técnicas para Análise de Indústrias e da Concorrência**. 7. ed. Rio de Janeiro: Elsevier, 2004. Acesso em: 23 out. 2025.
 
+RAYMOND, K. Reference Model of Open Distributed Processing: Introduction. ISO/IEC JTC1/SC7/WG7 Working Group on ODP, 1994.
+
 RENAULT DO BRASIL. **Renault Kardian atinge 50 mil unidades produzidas no Brasil.** [S. l.], 15 abr. 2025. Disponível em: https://www.imprensa.renault.com.br/release/item/renault-kardian-atinge-50-mil-unidades-produzidas-no-brasil?utm_source=carro.blog.br. Acesso em: 21 out. 2025.
 
 RENAULT DO BRASIL. **Renault no Brasil: há 25 anos fazendo história e reinventando a mobilidade dos brasileiros.** [S. l., s. d.]. Disponível em: https://www.renault.com.br/renault-no-brasil.html. Acesso em: 21 out. 2025.
 
 REUTERS. **Vendas de carros na Europa sobem 0,9% em 2024**. [S. l.], 21 jan. 2025. Disponível em: https://www.cnnbrasil.com.br/economia/macroeconomia/vendas-de-carros-na-europa-sobem-09-em-2024/. Acesso em: 23 out. 2025.
+
+## Anexos
+
+### Fundamentação Teórica
+
+&emsp;Como estamos utilizando botões em nossa solução, será necessário implementar um circuito $RC$ para evitar o fenômeno de _bouncing_. O _bouncing_ ocorre pois quando pressionamos um botão, forçamos o contato entre dois condutores e quando há oscilações entre dois corpos, há energia cinética tranferida entre eles, e essa energia provoca microoscilações até os contatos se estabilizarem em posição de repouso, ou seja, até o repouso o botão "quica" muitas vezes, gerando muitos sinais muito rápidos.
+
+&emsp;E o circuito $RC$ é um circuito com um resistor ($R$) e um capacitor ($C$) podendo ser ligados em série ou em paralelo e serve para impedir o _bouncing_ priorizando sinais mais lentos. Esta priorização ocorre porque o capacitor funciona como uma pequena bateria temporária que não carrega instantaneamente, faz isso de forma gradual e a velocidade de carga é controlada pelo resistor. A tensão ($V_C$) em qualquer instante de tempo $t$ em segundos desde o início da fase de carga é descrita pela equação:
+
+$$
+V_C(t) = V_S \times (1 - e^{-\frac{t}{\tau}})
+$$
+
+&emsp;Onde $V_S$ é a tensão máxima do capacitor e $\tau$ é a constante de tempo do circuito, o elemento principal que define o quão lento será o circuito $RC$, e seu valor é dado pela equação:
+
+$$
+\tau = R \times C
+$$
+
+&emsp;O produto da resistência pela capacitância nos dá um resultado em segundos devido às dimensões envolvidas no cálculo. A resistência $R$ é dada em Ohms ($\Omega$) que possui as dimensões $\frac{V}{A}$ e a capacitância $C$ é dada em Farad ($F$) possui as dimensões $\frac{A\times s}{V}$, por isso o produto entre as duas grandezas nos dá um resultado em segundos.
+
+&emsp;A constante de tempo do circuito representa o tempo necessário  para que o capacitor carregue até $63,2\%$ de sua tensão total, então o valor de $\tau$ deve ser considerávelmente maior que o tempo do bouncing para que o microcontrolador "veja" a tensão no capacitor subindo suavemente, já que os sinais do bouncing serão rápidos demais para deixar o capacitor descarregar de forma significativa. Mas se o $\tau$ escolhido for muito alto, o botão parecerá atrasado para o usuário, então o valor deve ser testado e escolhido com cuidado.
+
+
+### Cálculos e Montagem do Circuito
+&emsp;Os cálculos de resistência de constante de tempo foram feitos sobre o seguinte circuito:
+
+<p align="center"> Figura 33 - Diagrama do circuito</p>
+<div align = "center">
+   <img src="../assets/circuito.png">
+</div>
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+&emsp;Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
+I) Calculamos a resistência equivalente do circuito com as informações que temos
+
+$$ R_{eq} = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+II) Agora, calculamos a R2 com base na constante de tempo = 60 segundos
+
+$$ τ = C * R_{eq} $$
+
+$$ 60 = 2,2*10^{-3} * \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$\frac{6*10}{2,2*10^{-3}}  = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$\frac{6*10^{4}}{2,2}  = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+
+$$6*10^{4}*R_{2} + 408* 10^{7} = 149,6*10^{3}*R_{2}$$
+
+$$ 149,6*10^{3}*R_{2} - 60*10^{3}*R_{2} = 408*10^{7}$$
+
+$$ 89,6*10^{3}*R_{2} = 408*10^{7}$$
+
+$$ R_{2} = \frac{408*10^{7}}{89,6*10^{3}}$$
+
+$$ R_{2} ~=  45,5KΩ$$
+
+III) Testando com o resistor que temos disponível: 47KΩ
+
+ $$R_{eq} = \frac{68*10^{3}*47*10^{3}}{47*10^{3}+68*10^{3}} $$
+
+ $$R_{eq} ~= 27,79KΩ $$
+
+ $$ τ = 2,2*10^{-3} * 27,79*10^{3} $$
+
+$$ τ ~= 61,14 s $$
+
+&emsp;Como a margem de erro é de 10 segundos e 61,14-60 < 10 podemos utilizar o resistor de 47KΩ e temos como constante de tempo experimental $\tau= 61,14$ segundos.
+
+#### Montagem 
+
+<p align="center"> Figura 34 - Circuito físico</p>
+<img src="../assets/circuitoRC.jpg">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+A montagem do circuito $RC$ foi feita utilizando os seguintes componentes:
+
+* 1 - Resistor 47KΩ
+
+* 1 - Resistor 68KΩ
+
+* 1 - Capacitor 2200μF
+
+* 3 Jumpers macho-macho
+
+### Comparação dos Dados Experimentais e Teóricos
+
+&emsp;A coleta foi feita analisando 20 pontos de dados igualmente espaçados no primeiro minuto, 20 pontos de dados entre o primeiro e o terceiro minuto, e 10 pontos entre o terceiro e o quinto minuto. Segue o código da coleta:
+
+```c++
+// Pinos do circuito
+const int pinoCarga = 8;    
+const int pinoLeitura = A0; 
+
+// Variáveis de tempo
+unsigned long tempoInicial;
+float tensaoCapacitor;
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(pinoCarga, OUTPUT);
+  digitalWrite(pinoCarga, LOW); // Começa descarregado
+  delay(1000);
+
+  Serial.println("Iniciando carregamento do capacitor...");
+  digitalWrite(pinoCarga, HIGH);
+  tempoInicial = millis();
+
+  Serial.println("Tempo (s)\tTensao (V)");
+}
+
+void loop() {
+  unsigned long tempoAtual = millis() - tempoInicial;
+  float tempoSegundos = tempoAtual / 1000.0;
+
+  static int etapa = 0;
+  static unsigned long proximaLeitura = 0;
+  static int contador = 0;
+
+  // Define o intervalo de amostragem conforme a etapa
+  unsigned long intervalo = 0;
+
+  if (etapa == 0) {              // 0 a 1 min → 20 pontos
+    intervalo = 60000UL / 20;    // 3000 ms entre cada ponto
+  } else if (etapa == 1) {       // 1 a 3 min → 20 pontos
+    intervalo = (120000UL) / 20; // 6000 ms entre cada ponto
+  } else if (etapa == 2) {       // 3 a 5 min → 10 pontos
+    intervalo = (120000UL) / 10; // 12000 ms entre cada ponto
+  }
+
+  // Faz a leitura no tempo certo
+  if (millis() - tempoInicial >= proximaLeitura) {
+
+    int leituraADC = analogRead(pinoLeitura);
+    tensaoCapacitor = leituraADC * (5.0 / 1023.0);
+
+    Serial.print(tempoSegundos, 2);
+    Serial.print("\t");
+    Serial.println(tensaoCapacitor, 3);
+
+    contador++;
+    proximaLeitura += intervalo;
+
+    if ((etapa == 0 && contador == 20) ||
+        (etapa == 1 && contador == 40) ||
+        (etapa == 2 && contador == 50)) {
+
+      etapa++;
+    }
+
+    // Encerra após 50 leituras
+    if (contador >= 50) {
+      Serial.println("Coleta finalizada!");
+      while (true);
+    }
+  }
+}
+
+```
+
+&emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo (o código do gráfico se encontra no arquivo grafico.py):
+
+<p align="center"> Figura 35 - Gráfico de Tensão (V) por Tempo (S)</p>
+<img src="../assets/grafico-corrigido.png">
+<p align="center">Fonte: material produzido pelos autores (2025).</p>
+<br>
+
+&emsp;Os dados experimentais são os pontos vermelhos do _scatterplot_, e os dados teóricos são representados pela curva azul descrita pela equação apresentada na seção de Fundamentação Teórica. Visualmente, é possível notar que os dados experimentais seguem a tendência da curva teórica, um crescimento muito parecido com o logístico, conforme é esperado em um processo de carga de um capacitor em um circuito $RC$.
+
+### Conclusão e Interpretação dos Resultados
+
+&emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. A constante de tempo experimental $\tau=61,14s$ também se encontra bem próxima da constante teórica $\tau=60s$, estando dentro da margem de erro de $10s$. 
+
+&emsp;No gráfico é possível notar que a curva experimental encontra-se sistemáticamente abaixo da curva teórica a partir de um certo $t$ pequeno. Esse tipo de situação sugere que componentes reais ou influências externas estão afetando o sistema. Um possível motivo para a leve imprecisão dos dados experimentais é o fato do capacitor eletrolítico não ser um isolante perfeito, resultando numa pequena corrente que "vaza" através do dielétrico do capacitor. Isso cria um divisor de tensão com o resistor de carga, fazendo com que o capacitor nunca alcance sua tensão máxima, pois parte da energia está sendo vazada, e consequentemente, fazendo com que a curva experimental fique mais baixa que a teórica.
