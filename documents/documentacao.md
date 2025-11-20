@@ -109,7 +109,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Esta visão foca nas decisões tecnológicas e infraestruturais específicas que serão utilizadas para implementar o sistema. Ela envolve a seleção de frameworks, fabricantes de hardware, fornecedores de serviços, componentes de software, linguagens de programação e outras tecnologias concretas que irão materializar a visão arquitetônica definida nas visões anteriores. Os elementos aqui são as escolhas de plataformas, ferramentas e ambientes de execução. Esta etapa garante que as decisões técnicas sejam consistentes com as metas do sistema e as restrições impostas pelo ambiente operacional, finalizando o ciclo de design com as soluções práticas (Raymond, 1994).
 
-# `<a name="c3"></a>`3. Desenvolvimento e Resultados
+# <a name="c3"></a> 3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
@@ -700,23 +700,100 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas.
 
-<div align = "center">
-<p>Quadro 5 - Requisitos Funcionais</p>
+&ensp; Para melhor entendimento da ordem de prioridade de cada requisito funcional, foram estabelecidos três níveis de prioridade, sendo eles:
 
-| **RF#** | **Descrição**                                                                                                                                              | **Regra de negócio**                      |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------ |
-| RF01          | O dispositivo da solução deve captar ruídos mecânicos por meio do sensor piezoelétrico.                                                                       | Captação de ruídos mecânicos                 |
-| RF02          | O dispositivo da solução deve ser capaz de captar a aceleração do veículo por meio do acelerômetro.                                                          | Captação da aceleração do carro              |
-| RF03          | O dispositivo da solução deve ser capaz de identificar a força do atrito entre as peças mecânicas do veículo.                                                | Monitoramento do desempenho mecânico das peças |
-| RF04          | O dispositivo da solução deve funcionar em diferentes tipos de pista.                                                                                            | Monitoramento de peças                          |
-| RF05          | O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT para uma plataforma de serviço de nuvem.                                         | Envio de dados coletados                         |
-| RF06          | Os dados coletados pela solução devem ser armazenados em nuvem para futuro processamento e assim futuramente possam ser utilizados para outros modelos de carro. | Armazenamento de dados                           |
-| RF07          | O dispositivo da solução deve ter uma interface integrada para configurar a coleta dos dados durante os testes.                                                  | Disponibilização de relatório                 |
-| RF08          | O dispositivo da solução deve mostrar o nível de intensidade do ruído captado via display.                                                                     | Captação de ruído mecânico                   |
-| RF09          | A plataforma conectada ao dispositivo da solução funcionar por meio da conexão Wi-Fi.                                                                           | Visualização do relatório                     |
+- Essencial: Algo indispensável para o funcionamento adequando da solução (Nível mais alto de prioridade).
+- Importante: Algo que pode ser considerado significativo para o funcionamento adequando da solução (Nível médio de prioridade).
+- Desejável: Algo que não é essencial para o funcionamento adequado da solução, mas que agrega valor ao ser realizado. (Nível baixo de prioridade).
 
-<p>Fonte: material produzido pelos autores (2025).</p>
-</div>
+&ensp; A seguir, o detalhamento dos requisitos funcionais é apresentado como: 
+
+<br>
+
+###### [RF01]
+
+ &ensp; Os dados de ruídos mecânicos devem ser captados por meio do sensor piezoelétrico e do sensor de acelereção.
+
+- Nível de prioridade: Essencial.
+- Regra de negócio: Captação de ruídos mecânicos.
+
+<br>
+
+###### [RF02]
+
+&ensp; O dispositivo da solução deve ofertar pelo menos três tipos diferentes de circuitos de realização de teste.
+
+- Nível de prioridade: Essencial.
+- Regra de negócio: Distinção dos dados coletados.
+
+<br>
+
+###### [RF03]
+
+&ensp; O dispositivo da solução deve ser integrado a um Display LCD para permitir a interação do usuário com a solução. 
+
+- Nível de prioridade: Importante.
+- Regra de Negócios: Experiência do usuário.
+
+<br>
+
+###### [RF04]
+
+&ensp; O dispositivo de solução deve ser integrado a um botão de troca de percurso (pista).
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Distinção dos dados coletados.
+
+<br>
+
+###### [RF05]
+
+&ensp; O dispositivo de solução deve ser integrado a um botão de seleção de percurso (pista).
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Distinção dos dados coletados.
+
+<br>
+
+###### [RF06]
+
+&ensp; O dispositivo de solução deve ser integrado a um botão que encerre a captação de dados, quando o usuário finalizar o teste.
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Envio de dados coletados.
+
+<br>
+
+###### [RF07]
+&ensp; O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT (Broker) para uma plataforma de serviço de nuvem para armazenamento e visualização de dados.
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Envio de dados coletados.
+
+<br>
+
+###### [RF08]
+&ensp; O dispositivo da solução deve conter um método de armazenamento de dados alternativo em caso do microcontrolador não encontrar conexão Wi-Fi disponível no momento do realização do teste. 
+
+- Nível de prioridade: Importante.
+- Regra de Negócios: Armazenamento de dados coletados.
+
+<br>
+
+###### [RF09]
+&ensp; A plataforma de visualização de dados deve conter gráficos intuitivos que demonstrem os dados captados pelos sensores.  
+
+- Nível de prioridade: Importante. 
+- Regra de Negócios: Visualização dos dados.
+
+<br>
+
+###### [RF10]
+&ensp; A plataforma de visualização de dados deve permitir a exportação dos dados coletados durante o teste.  
+
+- Nível de prioridade: Essencial.
+- Regra de Negócios: Exportação dos dados coletados.
+
 <br>
 
 
@@ -813,22 +890,104 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 &nbsp; &nbsp; &nbsp; &nbsp; Os requisitos não funcionais vão garantir a qualidade do dispositivo e plataforma da solução desenvolvida, indicando o que o sistema pode fazer para agir com segurança, eficiência de performance e usabilidade.
 
 
-### 3.3.3. Arquitetura da Solução (sprint 3)
+### 3.3.3. Arquitetura da Solução 
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
 
-_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
+&ensp; A arquitetura da solução se trata do planejamento da execução de um projeto. Esta é uma metodologia muito utilizada não só por arquitetos de construções civís, como também por arquitetos de software como orientação de implementação de uma solução. No caso deste presente projeto também não se faz diferente, antes da implementação física do projeto, foi necessário que realizemos o planejamento da arquitetura da solução, bem como a associação da utilidade de cada componente escolhido e de cada requisito funcional e não funcional levantado nas sessões anteriores. 
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
+<br>
 
-O diagrama de arquitetura deve:_
+&ensp; Diante disso, para o melhor entendimento dos componentes utilizados no projeto Barbegazi, produzimos o seguinte quadro: 
 
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
+<br>
+
+<p align = "center" > Quadro 5 - Componentes utilizados na solução </p>
+
+| Componente | Especificações | Contribuição para o dispositivo | Justificativa de escolha |
+|-----------------|-----------------|-----------------|-----------------|
+| Microcontrolador ESP32-DevKitC| Possui conectividade Wi-Fi (802.11 b/g/n, 2.4 GHz) e Bluetooth (v4.2 BR/EDR e BLE). Memória: SRAM 520KB, flash externa de 4 MB e ROM 448 KB. Tensão de Operação/Alimentação: Tensão de operação de 3,3 VDC e tensão de alimentação de 5 VDC. | Miconcontrolador que gerencia todo o circuito, realizando a leitura e o processamento dos dados coletados por meio dos sensores, a interface com o usuário (por meio do Display LCD e os botões), além de cuidar do armazenamento em SD e transmissão dos dados via protocolo MQTT e broker. | O microcontrolador ESP32 foi escolhido para compor o dispositivo da solução, principalmente por conta da sua alta capacidade de integração Wi-Fi, além de possuir recussos de processamento dual-core e multiplas portas que permitem a utilização de mais componentes. |
+| Sensor Piezoelétrico | A resposta de frequência é geralmente limitada a alguns kHz, com um piso geralmente em torno de 400Hz a 500Hz, não sendo ideais para baixas frequências. | O sensor piezoelétrico converte a vibração mecânica em energia elétrica, coletando assim os dados necessários para verificação quantitativa e qualitativa dos ruídos presentes no veículo. | Este sensor foi escolhido por conta da sua alta capacidade de detecção de ruídos mecânicos de alta frequência e vibração. Além de seu baixo custo e alto desempenho, este sensor foi escolhido por se apresentar ideal para o monitoramento do veículo. |
+| Módulo de leitura do sensor piezoelétrico | Tensão de operação: 3,3V ou 5V. Corrente de operação: geralmente menor que 1mA (<1mA). Tipo de saída do sinal: Analógica. | Condiciona, filtra e amplifica os sinal de baixa tensão e alta resistência gerados pelo sensor. | Fundamental para a realização da leitura precisa dos dados sobre ruídos de forma mais robusta, dado que os dados coletados apenas pelo sensor se mostram insuficientes. |
+| Sensor de Aceleração  MPU-6050 (Acelerômetro) | Tensão de operação: 3V a 5V. Comunicação: Protocolo padrão I2C. | Capta dados de vibrações e aceleração do veículo em três eixos (x, y e z), ajudando a realizar a diferenciação entre a vibração e o ruído estrutural. | A captação dos dados em três eixos auxilia na identificação da direção e intensidade da vubração, servindo como um complemento do sensor piezoelétrico. |
+| Display LDC | Opera com uma tensão de alimentação de 5V. | Mostra visualmente as opções de circuito existentes, estado do teste (não iniciado/iniciado/finalizado), mostra visualmente os dados que são coletados. | Escolhido por conta da facilidade de implementação (via I2C), baixo custo e baixo consumo de GPIOs. |
+| Módulo de leitura de cartão SD | Ele opera com tensão de alimentação de 4,5V a 5,5V | O módulo de leitura de cartão SD permite a leitura e gravação dos dados no cartão de memória adicionado a solução, na falta de conexão Wi-Fi disponível. | A escolha dele se fez por meio da interface SPI (Serial Peripheral Interface) um protocolo de comunicação serial síncrona e ideal para a gravação de dados. Seu suporte é essencial para a confiabilidade dos dados que são coletados durante o percurso do circuito que não possui a conexão com rede Wi-Fi, além de seu suporte ao cartão micro SD de 32GB. |
+| Cartão micro SD | Capacidade máxima: 32GB. Velocidade de gravação: Varia de acordo com o modelo, podendo ser de 10 MB/s, 20 MB/s, 48 MB/s ou mais.| Armazena temporariamente os dados enquanto o ESP32 não encontra conexão a rede Wi-Fi para que sejam enviados à nuvem. | O cartão micro SD de 32GB tem capacidade mais que suficiente para o armazenamento de dados coletados em testes longos, visto que os dados serão armazenado apenas temporariamente. |
+| Resistor | Resistência de 330Ohms com uma tolerância de ±5% | Reduz a corrente elétrica transmitida pelo pino GPIO do ESP32 para o LED implementado, protegendo-o contra a queima e mantendo a corrente dentro dos limites suportados pelo pino. | O valor de 220Ohms é um padrão para LEDs de 2V a 3V em 3.3V ou 5V, garantindo brilho adequado sem sobrecarregar o microcontrolador.|
+| Botão para ligar/desligar | Tipo: Chave tátil de 4 terminais. Terminais: Possui quatro terminais para conexão em placas de circuito impresso (PCI) ou protoboards. Função: É um interruptor de acionamento momentâneo por toque, permitindo o controle de circuitos elétricos com um leve pressionar. | Ao acionado, inicia/para a coleta de dados do teste. | Dada a necessidade de utilização de um meio para que os usuário inicie a captura dos dados e indique a finalização do teste no circuito selecionado, foi implementado o botão com a funcão de iniciar e finalizar o teste. |
+| Botão para selecionar circuito | Tipo: Chave tátil de 4 terminais. Terminais: Possui quatro terminais para conexão em placas de circuito impresso (PCI) ou protoboards. Função: É um interruptor de acionamento momentâneo por toque, permitindo o controle de circuitos elétricos com um leve pressionar. | Ao acionado, seleciona o circuito desejado para a realização do teste. | Dada a necessidade de especificação dos dados que estão sendo coletados, desenvolvemos a seleção de tipo de circuito. |
+| Botão para trocar circuito | Tipo: Chave tátil de 4 terminais. Terminais: Possui quatro terminais para conexão em placas de circuito impresso (PCI) ou protoboards. Função: É um interruptor de acionamento momentâneo por toque, permitindo o controle de circuitos elétricos com um leve pressionar. | Ao acionado, troca o tipo de circuito apresentado no Display LCD. | Dada a necessidade de mostrarmos três opções diferentes de circuitos para a realização dos testes, foi implementado o botão para realizar esta troca. |
+| LED | Tensão de Operação: Geralmente entre 1.8V e 2.2V para LEDs vermelhos. Corrente de Operação geralmente de 20mA (miliamperes). | Ao ser ligado, indica que o dispositivo está conectado a fonte de energia e pronto para ser utilizado. | Dada a necessidade de sinalizar para o usuário a disponibilidade de captura de dados dispositivo, foi implementado o LED. |
+
+<p align = "center" > Fonte: material produzido pelos autores (2025). </p>
+
+&ensp; Agora que você conhece mais sobre os componentes utilizados no projeto Barbegazi, é fundamental que compreenda em que parte dos requisitos funcionais cada um deles se encaixam e como compôem a solução. A seguir, confira os requisitos levantados na seção 3.3.1:
+
+- RF01: Se trata da forma que os sensores implementados serão utilizados no dispositivo da solução.
+- RF02: Se trata da quantidade ideal de pistas que devem ser mostradas no display LCD.
+- RF03: Se trata de como o usuário pode realizar a interação com o dispositivo da solução por meio do display LCD.
+- RF04: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste utilizando o botão de troca.
+- RF05: Se trata de como o usuário pode auxiliar na distinção dos dados coletados, por meio da seleção de um percurso que está sendo tratado no teste utilizando o botão de seleção de circuito.
+- RF06: Se trata de como o usuário inicia/finaliza o dispositivo da solução, utilizando o botão de iniciar o teste após o posicionamento do dispositivo e finalizar a coleta de dados após o piloto finalizar o teste. 
+- RF07: Se trata da forma que o ESP32 no dispositivo da solução deve se comunicar com a platforma em nuvem utilizando o protocolo MQTT (via Broker).
+- RF08: Se trata do armazenamento temporário dos dados coletados por meio da solução no cartão micro SD. 
+- RF09: Se trata da visualização de dados que foram coletados por meio dos sensores e que serão enviados para a plataforma em nuvem (Ubidots), mais especificamente sobre os gráficos de visualização dos dados.
+- RF10: Se trata da exportação dos dados que já estarão presentes na plataforma de visualização. 
+
+&ensp; Trantando agora sobre a relação dos requisitos não funcionais com os componentes apresentados no quadro 5. 
+
+- RNF01: O primeiro requisito não funcional se trata da necessidade do carregamento dos dados coletados pelos sensores num tempo de até 1 minuto, se tratando então da eficiência de performance do dispositivo de solução. 
+-  RNF02: O segundo requisito não funcional se trata da reposta de do botão de seleção de percuso após o usuário clicar nele. Se tratando assim da eficiência de performance.
+- RNF03: O terceiro requisito não funcional se trata da necessidade de criptografar os dados que são coletados pelos sensores quando o componente ESP32 enviar os dados via protocolo MQTT (Broker) para a plataforma de armazenamento em nuvem. 
+- RNF04: O quarto requisito não funcional se trata da necessidade de desenvolver o dispositivo da solução em um formato que possa ser facilmente conectado ao veiículo de teste. 
+- RNF05: O quinto requisito não funcional se trata da resposta do dispositivo da solução após ser conectado ao veículo, sinalizando por meio do display LCD se o dispositivo está pronto para o início do teste. Indicando assim que o dispositivo deve estar disponível em até 1 minuto após a conectividade ao veículo. 
+
+<br>
+
+&ensp; Dessa forma, podemos concluir que a relação entre os requisitos funcionais e não funcionais para o desenvolvimento não somente para a arquitetura da solução do dispositivo da solução Barbegazi, mas também para a solução final do projeto é de extrema importancia. Este planejamento prévio auxilia principalmente no desencadeamento do progresso da solução e também como forma de explicação para o cliente final, por ser de fácil entendimento. 
+
+&ensp; A seguir, você encontrará o nosso informativo da solução de forma esclarecedora:
+
+##### Arquitetura da Solução
+
+<p align="center"> Figura X - Informativo da arquitetura da solução </p>
+
+![informativo](../assets/informativo-solução.jpg)
+
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
+
+<br>
+
+&ensp; O informativo acima fala sobre funcionamento do ecossitema da solução, porém, para melhor entendimento do informativo, detalhamos alguns pontos a seguir:
+
+- Dispositivo IoT:
+
+&ensp; O dispositivo IoT trata-se do dispositivo da solução desenvolvida neste módulo. Dentre os componentes estão:
+
+ - Microcontrolador (ESP32): Miconcontrolador que gerencia todo o circuito, realizando a leitura e o processamento dos dados coletados por meio dos sensores, a interface com o usuário (por meio do Display LCD e os botões), além de cuidar do armazenamento em SD e transmissão dos dados via protocolo MQTT e broker.
+ - Sensor piezoelétrico: O sensor piezoelétrico converte a vibração mecânica em energia elétrica, coletando assim os dados necessários para verificação quantitativa e qualitativa dos ruídos presentes no veículo.
+ - Sensor de aceleração (Acelerômetro): Capta dados de vibrações e aceleração do veículo em três eixos (x, y e z), ajudando a realizar a diferenciação entre a vibração e o ruído estrutural.
+ - Cartão microSD (Cartão SD): Armazena temporariamente os dados enquanto o ESP32 não encontra conexão a rede Wi-Fi para que sejam enviados à nuvem.
+ - Display LCD: Mostra visualmente as opções de circuito existentes, estado do teste (não iniciado/iniciado/finalizado), mostra visualmente os dados que são coletados.
+ - Botões: Atualmente possuimos três tipos de botões: um botão para iniciar/parar o teste, um botão para trocar o circuito (percurso) do teste e um botão para confirmar a seleção do circuito.
+
+- Broker: 
+
+&ensp; O broker é um intermédio do protocolo MQTT que se comunica com a plataforma de armazenamento e visualização dos dados coletados.
+
+- Servidor em nuvem e visualizador de dados:
+
+&ensp; Será utilizado a plataforma de software Ubidots para realizar o armazenamento, a etapa de visualização dos dados coletados em forma de gráficos e a exportação dos dados coletados. 
+
+- Dispositivos:
+
+&ensp; Se trata da realização da etapa de visualização e exportação dos dados coletados por meio do dispositivo da solução.
+
+- Usuário: 
+
+&ensp; Se trata do usuário final da solução, no nosso caso: o engenheiro de simulação, e a forma que ele pode interagir com os dados coletados pelo dispositivo da solução (visualizar na plataforma ou exportar os dados).
+
+&ensp; O informativo complementa o objetivo do desenvolvimento da arquitetura da solução, demonstrando passo a passo de que forma o dispositivo funcionará e se comunicará com a plataforma de visualização de dados. Em conclusão, percebe-se a utilização deste planejamento se mostrou de suma importância para prosseguir no desenvolvimento do dispositivo da solução. 
 
 ### 3.3.4. Arquitetura do Protótipo(sprint 4)
 
@@ -853,9 +1012,9 @@ Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, 
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
-_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). `<br>`
+_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. `<br>`
+Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
 
 A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada._
 
