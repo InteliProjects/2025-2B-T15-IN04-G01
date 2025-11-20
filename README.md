@@ -61,7 +61,7 @@ Posicione aqui um link para o Manual de Instruções. (Link do Template: https:/
 * 0.4.0 - 05/12/2025
     * 
 * 0.3.0 - 19/11/2025
-    * 
+    * **[sprint 3]**: implementação do protocolo MQTT (via Broker), metodologia RM-ODP, desenvolvimento do circuito RC e arquitetura da solução.
 * 0.2.0 - 07/11/2025
     * **[sprint 2]**: desenvolvimento do protótipo físico do projeto (offline), entendimento da jornada do usuário, criação do storyboard e elaboração requisitos não funcionais.
 * 0.1.0 - 24/10/2025

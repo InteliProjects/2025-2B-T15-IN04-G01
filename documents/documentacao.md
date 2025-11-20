@@ -71,17 +71,17 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Por fim, menciona-se que os principais diferenciais desta solução são a capacidade de reduzir consideravelmente os ruídos nos veículos antes mesmo destes serem comercializados em larga escala por meio de sua identificação precoce; melhoria da experiência do usuário final, uma vez que a detecção prévia e atenuação antecipada de ruídos indesejáveis gera conforto e confiabilidade aos clientes Renault; e a otimização do ciclo de desenvolvimento na engenharia da empresa, a qual terá informações objetivas que, de fato, orientarão ajustes de componentes e de testes, montagem e materiais ainda na fase de protótipo dos veículos.
 
-# `<a name="c2"></a>`2. Metodologia
+#  <a name="c2"></a> 2. Metodologia
 
 &nbsp;&nbsp;&nbsp;&nbsp;A metodologia Reference Model for Open Distributed Processing (RM-ODP), fundamentada nos padrões internacionais ISO/IEC 10746 e complementada pelos padrões ISO/IEC 42010, representa uma abordagem estruturada para a concepção e desenvolvimento de sistemas distribuídos complexos. Seu principal objetivo é fornecer um arcabouço conceitual que permite organizar a especificação de tais sistemas, lidando eficazmente com a heterogeneidade e a distribuição inerentes a essas arquiteturas. A RP-ODP visa mitigar a complexidade ao dividir o problema em partes gerenciáveis através de múltiplas perspectivas.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Central para a RM-ODP é o conceito de "visões" (viewpoints), que permitem abordar diferentes aspectos do sistema de forma independente, mas inter-relacionada. Cada visão foca em um conjunto específico de preocupações, desde os objetivos de negócio até as escolhas tecnológicas concretas. Essa separação de preocupações facilita a compreensão do sistema por diversos stakeholders, cada um com seu próprio conjunto de interesses e conhecimentos, promovendo uma comunicação clara e alinhada durante todo o ciclo de vida do desenvolvimento.
 
-&nbsp;&nbsp;&nbsp;&nbsp;As etapas enunciadas a seguir (figura X) foram inspiradas e **adaptadas** dos trabalhos iniciais que pavimentaram o caminho para o entendimento de modelos de processamento distribuído, como os de Linington (1994) e Raymond (1994). Ao aplicar essas visões, é possível garantir que todos os aspectos relevantes de um sistema distribuído sejam considerados, desde sua motivação estratégica até sua implementação técnica, assegurando um alinhamento contínuo com os objetivos organizacionais.
+&nbsp;&nbsp;&nbsp;&nbsp;As etapas enunciadas a seguir (figura 1) foram inspiradas e **adaptadas** dos trabalhos iniciais que pavimentaram o caminho para o entendimento de modelos de processamento distribuído, como os de Linington (1994) e Raymond (1994). Ao aplicar essas visões, é possível garantir que todos os aspectos relevantes de um sistema distribuído sejam considerados, desde sua motivação estratégica até sua implementação técnica, assegurando um alinhamento contínuo com os objetivos organizacionais.
 
 <div align="center">
 
-<sub>Figura X - Viewpoints em RM-ODP </sub>
+<sub>Figura 1 - Viewpoints em RM-ODP </sub>
 
    <img src="../assets/viewpoints-RM-ODP.png">
 
@@ -131,11 +131,11 @@
 
 #### 3.1.1.4 Análise das 5 Forças de Porter
 
-&nbsp; &nbsp; &nbsp; &nbsp;Segundo Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação. Desse modo, a aplicação dessa análise em relação ao setor do parceiro (Renault) pode ser observada na figura 1, com detalhamento textual logo abaixo dela.
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Porter (2004), a análise setorial de uma empresa e a compreensão de como a "atmosfera" da indústria afeta o seu desempenho é fundamental para desenvolver estratégias eficazes. O modelo das 5 Forças de Porter permite analisar os principais fatores que influenciam a competitividade de um negócio: rivalidade entre concorrentes, poder de barganha de fornecedores e compradores, além da ameaça de novos entrantes e produtos substitutos. Essa análise ajuda empresas como a Renault, inseridas em um setor altamente dinâmico, como o automobilístico, a entender melhor seus desafios estratégicos e identificar oportunidades de diferenciação. Desse modo, a aplicação dessa análise em relação ao setor do parceiro (Renault) pode ser observada na figura 2, com detalhamento textual logo abaixo dela.
 
 <div align="center">
 
-<p>Figura 1 - Análise das 5 forças de Porter </p>
+<p>Figura 2 - Análise das 5 forças de Porter </p>
 
 <img src="../assets/5forcas.png" width="80%">
 
@@ -169,10 +169,10 @@
 
 ### 3.1.2. Análise SWOT
 
-&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura 2.
+&nbsp;&nbsp;&nbsp;&nbsp;Uma análise SWOT é uma ferramenta de planejamento estratégico usada por uma empresa ou projeto onde se procura identificar forças (strengths), oportunidades (opportunities), fraquezas (weaknesses) e ameaças (threats). Por meio dessa análise, o empreendedor ou gestor pode organizar um plano de ação para minimizar as fraquezas e ameaças enquanto aumenta suas forças e aproveita as oportunidades, assim, incentivando uma visão mais consciente sobre a empresa/projeto. Com base nisso, realizou-se a análise SWOT do parceiro de projeto, conforme a figura 3.
 
 <div align = "center">
-    <p>Figura 2 - Análise SWOT</p>
+    <p>Figura 3 - Análise SWOT</p>
     <img src = "../assets/SWOT.png">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -263,20 +263,20 @@
 
 #### 3.1.4.3. Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa. Por fim, a síntese de todos elementos mencionados nessa seção do Canvas Proposta de Valor está na figura 3.
+&nbsp;&nbsp;&nbsp;&nbsp;A solução de IoT embarcado desenvolvida supera as barreiras dos testes físicos tradicionais ao focar na captura de dados reais para aumentar a confiabilidade das simulações virtuais. Assim, o uso desta tecnologia permite que a equipe de desenvolvimento realize testes mais precisos e eficazes, substituindo processos caros e lentos. Isso resulta em um aumento direto na confiabilidade e previsibilidade dos testes virtuais. Ademais, a proposta fortalece a percepção de qualidade da marca ao entregar veículos mais silenciosos, reduz o tempo de desenvolvimento (time-to-market) e resolve a dor crítica de ruídos não identificados, que podem causar prejuízos significativos à reputação da empresa. Por fim, a síntese de todos elementos mencionados nessa seção do Canvas Proposta de Valor está na figura 4.
 
 <div align = "center">
-    <p>Figura 3 - Canvas Proposta de Valor</p>
+    <p>Figura 4 - Canvas Proposta de Valor</p>
     <img src = "../assets/canvas-proposta-de-valor-v2.png" width="800">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
 ### 3.1.5. Matriz de Riscos
 
-&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura 4.
+&nbsp; &nbsp; &nbsp; &nbsp;Segundo Napoleão (2019), a matriz de riscos consiste em uma ferramenta de que possibilita a análise de riscos centrada em probabilidade e impacto. Dentre os riscos elencados em tal instrumento, pode-se dividi-los em duas categorias principais: ameaças (riscos com efeito negativo) e oportunidades (riscos com efeito positivo). Nesse sentido, elaborou-se a seguinte matriz de riscos referentes ao vigente projeto, conforme a figura 5.
 
 <div align = "center">
-    <p>Figura 4 - Matriz de riscos</p>
+    <p>Figura 5 - Matriz de riscos</p>
     <img src = "../assets/matriz-de-riscos.png">
     <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -429,13 +429,13 @@
 
 ### 3.2.1. Personas
 
-&nbsp; &nbsp; &nbsp; &nbsp;A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica. Nesse sentido, foram realizadas as personas referentes a este projeto, como mostram as figuras 5 e 6.
+&nbsp; &nbsp; &nbsp; &nbsp;A análise e criação de personas é uma etapa fundamental no processo de desenvolvimento de produtos e serviços centrados no usuário. Personas são representações semifictícias baseadas em dados reais que ajudam a compreender melhor os comportamentos, necessidades e motivações dos usuários (Cooper, 2004). Elas permitem que o projeto se mantenha alinhado às expectativas e desafios enfrentados por quem realmente utilizará a solução, servindo como uma ferramenta de empatia e orientação estratégica. Nesse sentido, foram realizadas as personas referentes a este projeto, como mostram as figuras 6 e 7.
 
 #### Persona 1: Marcos Marcondes (engenheiro de simulação na Renault)
 
 <div align="center">
 
-<p>Figura 5 - Persona Marcos Marcondes</p>
+<p>Figura 6 - Persona Marcos Marcondes</p>
 
 <img src="../assets/Persona1.png" alt="Persona 01 - Marcos Marcondes" border="0">
 
@@ -445,14 +445,15 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Marcos Marcondes, 32 anos, é engenheiro de simulação na Renault e representa um perfil analítico, detalhista e com alto nível de letramento digital, cuja principal responsabilidade é realizar simulações de testes de Squeak and Rattle para prever ruídos e vibrações em novos projetos de veículos. Seu trabalho é essencial para antecipar problemas nos testes, antecipando a identificação de possíveis ruídos problemáticos. Marcos depende fortemente da qualidade e consistência dos dados obtidos em testes anteriores para alimentar seus modelos de simulação, o que faz dele um usuário estratégico para o novo sensor piezoelétrico.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura 5.
-`<br>`
+&nbsp; &nbsp; &nbsp; &nbsp;Marcos é guiado pelo rigor técnico, pela busca por resultados consistentes e pela valorização de processos baseados em dados verificáveis, e sua persona contribui para definir especificações técnicas e parâmetros de desempenho do sensor. Sua necessidade de dados confiáveis aponta para a criação de um produto capaz de fornecer medições precisas e consistentes, reduzindo o tempo de ajustes e retrabalhos nas simulações. Ele orienta o projeto a priorizar a qualidade da captura e armazenamento de dados, garantindo que o sensor seja uma ferramenta estratégica para engenheiros de simulação em todo o processo de desenvolvimento de veículos conforme o quadro de solução da figura 6.
+
+<br>
 
 #### Persona 2: Letícia Florian (piloto de testes na Renault)
 
 <div align="center">
 
-<p>Figura 6 - Persona Letícia Florian</p>
+<p>Figura 7 - Persona Letícia Florian</p>
 
 <img src="../assets/Persona2.png" alt="Persona 02 - Letícia Florian" border="0">
 
@@ -462,7 +463,7 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Letícia Florian, 38 anos, é piloto de testes na Renault e atua na linha de frente dos ensaios de qualidade e durabilidade. Sua função consiste em conduzir os veículos durante os testes de squeak and rattle, identificando ruídos e vibrações que possam comprometer o conforto e a percepção de qualidade dos clientes. Letícia é uma profissional experiente, com bom letramento digital, meticulosa e comprometida em realizar testes eficientes, evitando repetições desnecessárias e reduzindo o tempo de desenvolvimento de novos modelos.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura 6.
+&nbsp; &nbsp; &nbsp; &nbsp;Letícia valoriza planejamento, praticidade e eficiência. Sua motivação está em realizar testes produtivos, que contribuam para o avanço dos projetos de engenharia e garantam a satisfação do cliente final. E sua persona contribui trazendo a a perspectiva operacional, mostrando a importância de uma tecnologia que simplifique e torne mais eficiente o processo de teste e forneça dados de alta confiabilidade diretamente do campo. Sua vivência reforça a necessidade de o sensor piezoelétrico ser integrado a uma aplicação mobile que permita o controle do início e fim do teste e a identificação das variáveis do ambiente, como o tipo de pista. Assim, ela orienta o projeto a seguir rumo a uma solução prática e intuitiva conforme o quadro de solução da figura 7.
 
 ### 3.2.2. Jornada do Usuário e Storyboard 	
 
@@ -470,13 +471,13 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;A Jornada do Usuário constitui-se como um instrumento de planejamento essencial que traça o percurso completo de um usuário ao interagir com uma solução (produto ou serviço), iniciando-se no primeiro ponto de contato e estendendo-se até a conclusão dessa vivência. Fundamentada em personas previamente definidas, essa abordagem fornece clareza sobre os drivers motivacionais, as necessidades latentes e os obstáculos críticos que cada perfil de usuário enfrenta durante sua progressão pelo processo. Por meio dessa análise estruturada, torna-se viável detectar lacunas de otimização na experiência ofertada, garantindo que a solução apresente maior grau de usabilidade, operacionalidade e consonância estratégica com as expectativas dos diversos segmentos de usuários, culminando em elevados níveis de satisfação, retenção e rentabilidade organizacional.
 
-&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas (figuras 7 e 8) apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
+&nbsp; &nbsp; &nbsp; &nbsp;No contexto específico da Renault, as jornadas do usuário funcionam como conectores entre o ecossistema IoT e a os principais usuários, orquestrando cada interação para que resulte em uma experiência coerente, relevante e intuitiva. Essas jornadas rastreiam o fluxo completo: desde o a configuração do dispositivo pelo piloto de teste, descrevendo as variáveis as quais os usuários interagem para que esses dados cheguem ao engenheiro de simulação e assim ele possa alimentar as simulações e-line. A construção das jornadas aqui documentadas (figuras 8 e 9) apoiou-se em evidências qualitativas colhidas durante workshops estratégicos com o parceiro Renault, complementadas pela análise técnica da API (TAPI) e por um processo contínuo de diálogo e validação mantido ao longo da engajamento com a equipe.
 
 **Jornada do usuário da persona Letícia Florian:**
 
 <div align="center">
    
-<p>Figura 7 - Mapa da Jornada da persona Letícia Florian</p>
+<p>Figura 8 - Mapa da Jornada da persona Letícia Florian</p>
 
    <img src="../assets/jornada-leticia.jpg" alt="Jornada de Usuário 1 - Letícia Florian" border="0">
    
@@ -504,7 +505,7 @@
 
 <div align="center">
    
-<p>Figura 8 - Mapa da Jornada da persona Marcos Marcondes</p>
+<p>Figura 9 - Mapa da Jornada da persona Marcos Marcondes</p>
 
    <img src="../assets/jornada-marcos.jpg" alt="Jornada de Usuário 2 - Marcos Marcondes" border="0">
    
@@ -541,10 +542,10 @@
 - Legenda: descrição breve do que está acontecendo em cada cena. 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentar os rascunhos do storyboard contando com quatro quadros ao todo (figuras 9, 10, 11 e 12):
+&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, vamos apresentar os rascunhos do storyboard contando com quatro quadros ao todo (figuras 10, 11, 12 e 13):
 <div align="center">
    
-<p>Figura 9 - Rascunho storyboard (quadro 1)</p>
+<p>Figura 10 - Rascunho storyboard (quadro 1)</p>
 
    <img src="../assets/storyboardquadro1.jpg" alt="Storyboard 1" border="0">
    
@@ -555,7 +556,7 @@
 
 <div align="center">
    
-<p>Figura 10 - Rascunho storyboard (quadro 2)</p>
+<p>Figura 11 - Rascunho storyboard (quadro 2)</p>
 
    <img src="../assets/storyboardquadro2.jpg" alt="Storyboard 2" border="0">
    
@@ -566,7 +567,7 @@
 
 <div align="center">
    
-<p>Figura 11 - Rascunho storyboard (quadro 3)</p>
+<p>Figura 12 - Rascunho storyboard (quadro 3)</p>
 
    <img src="../assets/storyboardquadro3.jpg" alt="Storyboard 3" border="0">
    
@@ -577,7 +578,7 @@
 
 <div align="center">
    
-<p>Figura 12 - Rascunho storyboard (quadro 4)</p>
+<p>Figura 14 - Rascunho storyboard (quadro 4)</p>
 
    <img src="../assets/storyboardquadro4.jpg" alt="Storyboard 4" border="0">
    
@@ -586,11 +587,11 @@
 </div>
 <br>
 
-&nbsp; &nbsp; &nbsp; &nbsp;Abaixo, veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara (figuras 13, 14, 15 e 16):
+&nbsp; &nbsp; &nbsp; &nbsp;Abaixo, veremos uma versão mais sofisticada do rascunho produzido, de forma mais nítida e clara (figuras 15, 16, 17 e 18):
 
 <div align="center">
    
-<p>Figura 13 - Storyboard (quadro 1)</p>
+<p>Figura 15 - Storyboard (quadro 1)</p>
 
    <img src="../assets/storyboard1.png" alt="Storyboard 1" border="0">
    
@@ -601,7 +602,7 @@
 
 <div align="center">
    
-<p>Figura 14 - Storyboard (quadro 2)</p>
+<p>Figura 16 - Storyboard (quadro 2)</p>
 
    <img src="../assets/storyboard2.png" alt="Storyboard 2" border="0">
    
@@ -612,7 +613,7 @@
 
 <div align="center">
    
-<p>Figura 15 - Storyboard (quadro 3)</p>
+<p>Figura 17 - Storyboard (quadro 3)</p>
 
    <img src="../assets/storyboard3.png" alt="Storyboard 3" border="0">
    
@@ -623,7 +624,7 @@
 
 <div align="center">
    
-<p>Figura 16 - Storyboard (quadro 4)</p>
+<p>Figura 18 - Storyboard (quadro 4)</p>
 
    <img src="../assets/storyboard4.png" alt="Storyboard 4" border="0">
    
@@ -641,7 +642,7 @@
 
 <div align="center">
    
-<p>Figura 17 - Storyboard Final (quadro 1)</p>
+<p>Figura 19 - Storyboard Final (quadro 1)</p>
 
    <img src="../assets/storyboardfinal1.png" alt="Storyboard 1" border="0">
    
@@ -654,7 +655,7 @@
 
 <div align="center">
    
-<p>Figura 18 - Storyboard Final (quadro 2)</p>
+<p>Figura 20 - Storyboard Final (quadro 2)</p>
 
    <img src="../assets/storyboardfinal2.png" alt="Storyboard 2" border="0">
    
@@ -667,7 +668,7 @@
 
 <div align="center">
    
-<p>Figura 19 - Storyboard Final (quadro 3)</p>
+<p>Figura 21 - Storyboard Final (quadro 3)</p>
 
    <img src="../assets/storyboardfinal3.png" alt="Storyboard 3" border="0">
    
@@ -680,7 +681,7 @@
 
 <div align="center">
    
-<p>Figura 20 - Storyboard Final (quadro 4)</p>
+<p>Figura 22 - Storyboard Final (quadro 4)</p>
 
    <img src="../assets/storyboardfinal4.png" alt="Storyboard 4" border="0">
    
@@ -1051,7 +1052,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 <div align="center">
-<p> Figura 21 - Teste 1</p>
+<p> Figura 23 - Teste 1</p>
 <img src="../assets/casos-de-teste/led_verde_acel.png">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
@@ -1060,26 +1061,26 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 
 <br>
 <div align="center">
-<p> Figura 22 - Teste 2</p>
+<p> Figura 24 - Teste 2</p>
 <img src="../assets/casos-de-teste/led_amarelo_acel.png">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
 - Teste 3: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 1.25 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 1.25.`<br>`
 
-<p align="center"> Figura 23 - Teste 3</p>
+<p align="center"> Figura 25 - Teste 3</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 4: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) diferente de 0 o led verde acende e somente se apaga se a medida detectada for = 0.`<br>`
 
-<p align="center"> Figura 24 - Teste 4</p>
+<p align="center"> Figura 26 - Teste 4</p>
 <img src="../assets/casos-de-teste/led_verde_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
 - Teste 5: Nesse teste, quando o sensor de aceleração detecta um valor (em módulo) maior ou igual a 4 o led amarelo acende e somente se apaga se a medida detectada for menor (em módulo) do que 4.`<br>`
 
-<p align="center"> Figura 25 - Teste 5</p>
+<p align="center"> Figura 27 - Teste 5</p>
 <img src="../assets/casos-de-teste/led_amarelo_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
@@ -1089,19 +1090,25 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 <img src="../assets/casos-de-teste/led_vermelho_piez.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.`<br>`
+- Teste 7: Nesse teste, quando o botão for clicado e o estado anterior do sistema não for pausado, todos os leds acesos serão desligados.
+
+<br>
 
 <p align="center"> Figura 27 - Teste 7</p>
 <img src="../assets/casos-de-teste/sistema_pausado.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-- Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.`<br>`
+- Teste 8: Nesse teste, quando o botão for clicado e o estado anterior do sistema pausado, todos os leds que deveriam estar acesos de acordo com o código e os valores de aceleração e vibração manterão seu funcionamento normal.
+
+<br>
 
 <p align="center"> Figura 28 - Teste 8</p>
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para o melhor entedimento do projeto, foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo, basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. `<br>`
+&nbsp;&nbsp;&nbsp;&nbsp;Para o melhor entedimento do projeto, foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo, basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. 
+
+<br>
 
 ### 3.4.2. Protótipo Físico do Projeto (offline)
 &nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro 7), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
@@ -1228,13 +1235,13 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** `<br>`
+_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema.  <br>
+**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.**  <br>
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. `<br>`
+_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
 ## `<a name="c4"></a>`4. Conclusões e Recomendações
