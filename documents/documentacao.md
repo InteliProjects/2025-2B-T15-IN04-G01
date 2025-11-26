@@ -1310,27 +1310,27 @@ $$
 &emsp;Para fazermos o cálculo da constante de tempo considerando os componentes efetivamente usados precisamos fazer os seguintes passos:
 I) Calculamos a resistência equivalente do circuito com as informações que temos
 
-$$ R_{eq} = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+$$ R_{\text{eq}} = \frac{68 \times 10^{3} \cdot R_{2}}{R_{2} + 68 \times 10^{3}} $$
 
 II) Agora, calculamos a R2 com base na constante de tempo = 60 segundos
 
-$$ τ = C * R_{eq} $$
+$$ \tau = C \cdot R_{\text{eq}} $$
 
-$$ 60 = 2,2*10^{-3} * \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+$$ 60 = 2.2 \times 10^{-3} \cdot \frac{68 \times 10^{3} \cdot R_{2}}{R_{2} + 68 \times 10^{3}} $$
 
-$$\frac{6*10}{2,2*10^{-3}}  = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+$$ \frac{6 \times 10}{2.2 \times 10^{-3}} = \frac{68 \times 10^{3} \cdot R_{2}}{R_{2} + 68 \times 10^{3}} $$
 
-$$\frac{6*10^{4}}{2,2}  = \frac{68*10^{3}*R_{2}}{R_{2}+68*10^{3}} $$
+$$ \frac{6 \times 10^{4}}{2.2} = \frac{68 \times 10^{3} \cdot R_{2}}{R_{2} + 68 \times 10^{3}} $$
 
-$$6*10^{4}*R_{2} + 408* 10^{7} = 149,6*10^{3}*R_{2}$$
+$$ 6 \times 10^{4} \cdot R_{2} + 408 \times 10^{7} = 149.6 \times 10^{3} \cdot R_{2} $$
 
-$$ 149,6*10^{3}*R_{2} - 60*10^{3}*R_{2} = 408*10^{7}$$
+$$ 149.6 \times 10^{3} \cdot R_{2} - 60 \times 10^{3} \cdot R_{2} = 408 \times 10^{7} $$
 
-$$ 89,6*10^{3}*R_{2} = 408*10^{7}$$
+$$ 89.6 \times 10^{3} \cdot R_{2} = 408 \times 10^{7} $$
 
-$$ R_{2} = \frac{408*10^{7}}{89,6*10^{3}}$$
+$$ R_{2} = \frac{408 \times 10^{7}}{89.6 \times 10^{3}} $$
 
-$$ R_{2} ~=  45,5KΩ$$
+$$ R_{2} \approx 45.5\,\text{k}\Omega $$
 
 III) Testando com o resistor que temos disponível: 47KΩ
 
