@@ -6,7 +6,7 @@
 class Acelerometro {
 public:
     //Instância do acelerômetro mpu.
-    Adafruit_MPU6050 mpu;
+    Adafruit_MPU6050 acelerometro;
 
     //DECLARAÇÃO das funções que serão usadas.
     void iniciarAcelerometro();
