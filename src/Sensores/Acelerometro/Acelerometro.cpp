@@ -1,5 +1,8 @@
 #include "Acelerometro.h"
 
+//Instância global da classe acelerômetro.
+Acelerometro acelerometroUsadoNoMainCpp;
+
 //DEFINIÇÃO das funções que são usadas no acelerômetro.
 
 //Inicializando o acelerômetro.

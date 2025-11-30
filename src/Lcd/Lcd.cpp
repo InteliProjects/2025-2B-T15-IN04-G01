@@ -1,6 +1,6 @@
 #include "Lcd.h"
 #include <Arduino.h>
-#include "Led.h"
+#include "Led/Led.h"
 
 //Instanciando o lcd.
 LiquidCrystal_I2C lcd(0x27, 20, 4);
@@ -20,7 +20,7 @@ unsigned long ultimoMomentoEmQueOBotaoFoiApertado = 0;
 const unsigned long debounce = 300;
 
 //Função para inicializar o display lcd.
-void iniciarLcd() {
+void iniciarLCD() {
     lcd.init();
     lcd.backlight();
     lcd.clear();

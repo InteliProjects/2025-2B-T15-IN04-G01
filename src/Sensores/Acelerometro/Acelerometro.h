@@ -14,3 +14,5 @@ public:
     float lerAceleracaoNoEixoY();
     float lerAceleracaoNoEixoZ();
 };
+
+extern Acelerometro acelerometroUsadoNoMainCpp;
