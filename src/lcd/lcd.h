@@ -1,0 +1,11 @@
+#pragma once
+#include <LiquidCrystal_I2C.h>
+
+//DECLARAR funções que são usadas no LCD.
+void iniciarLCD();
+void atualizarLCD(float ax, int vib);
+void gerenciarBotaoTeste();
+bool testeAtivo();
+void selecionarPista();
+bool pistaEscolhida();
+int tipoDePista();
