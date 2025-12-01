@@ -1238,7 +1238,27 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 &ensp; O protótipo físico de projeto (online), se trata da forma como a solução se comportará durante o uso deste após a implementação. Temos como objetivo apresentar ao usuário de maneira simplificada os processos que estão por trás da solução já implementada. 
 &ensp; A seguir, você encontrará os diagramas de sequência UML, assim como os diagramas de fluxo e os trechos de código que permitem que as ações descritas sejam realizadas. <br>
 
+###### Diagrama 1: visualização de dados coletados
 
+- Descrição do fluxo de visualização de dados coletados:
+
+1. Usuário —> Plataforma de Visualização de dados: Solicita a visualização dos dados coletados
+2. Plataforma de Visualização de dados —> Armazenamento em nuvem: Requisita os dados que foram coletados. 
+3. Armazenamento em nuvem —> Plataforma de Visualização de dados: Envia os dados coletados para a plataforma. 
+4. Plataforma de Visualização de Dados —> Usuário: Apresenta em forma de gráficos os dados coletados.
+
+- Trecho do código implementado:
+
+(Faltado)
+
+- Diagrama de sequência UML deste fluxo de visualização de dados:
+
+<div align= "center">
+
+ <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão desktop/notebook)
+
+ [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
+</div>
 
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
