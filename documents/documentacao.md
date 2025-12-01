@@ -1782,6 +1782,33 @@ String pegarCsvMaisRecente() {
 
 <br>
 
+###### Diagrama 5: Inicialização do teste e seleção de teste
+
+- Descrição do fluxo por trás da inicialização do teste:
+
+1. O usuário seleciona o botão de iniciar o teste —> O LED vermelho é ligado: O LED vermelho é ligado para indicar que a solução está pronta para a seleção de pista e inicialização do teste. 
+2. LED vermelho ligado —> O usuário selecionao o botão de trocar de pista: O usuário seleciona o botão de troca de pista após acionar o botão de iniciar teste. 
+3. O usuário seleciona o botão de troca de pista e acha a pista de acordo com o teste a ser executado —> O usuário seleciona o botão de seleção de pista. 
+4. Os dados da pista são enviados para o ESP32 —> Plataforma de armazenamento em nuvem.
+
+- Trecho de código que permite este fluxo: 
+
+(Faltando)
+
+- Diagrama de sequência UML do fluxo de visualização de dados:
+
+<div align= "center">
+
+ <p> Figura X - Diagrama de Sequencia Sobre a Inicialização do teste e seleção de teste. 
+
+ ![Diagrama 4](<Diagrama de sequência 4.png>)
+
+ <p> Fonte: material produzido pelos autores (2025). </p> 
+ </div>
+
+<br>
+
+
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
