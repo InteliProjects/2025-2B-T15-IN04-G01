@@ -1260,6 +1260,30 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
  [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
 </div>
 
+###### Diagrama 2: Visualização dos dados por meio de dispositivo móvel
+
+- Descrição do fluxo de visualização dos dados coletados (no caso da utilização de um dispositivo móvel)
+
+1. Usuário —> Plataforma de Visualização de dados no dispositivo móvel: Solicita a visualização dos dados coletados
+2. Plataforma de Visualização de dados no dispositivo móvel —> Armazenamento em nuvem: Requisita os dados que foram coletados. 
+3. Armazenamento em nuvem —> Plataforma de Visualização de dados no dispositivo móvel: Envia os dados coletados para a plataforma. 
+4. Plataforma de Visualização de Dados no dispositivo móvel —> Usuário: Apresenta em forma de gráficos os dados coletados.
+
+- Trecho de código que permite este fluxo: 
+
+(EM FALTA)
+
+- Diagrama de sequência UML deste fluxo de visualização de dados, desta vez para usuário que acessão por meio de dispositivo móvel:
+
+<div align= "center">
+
+ <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão dispositivo móvel)
+
+ [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
+</div>
+
+
+
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
