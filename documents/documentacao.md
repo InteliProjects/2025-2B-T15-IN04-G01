@@ -1244,6 +1244,15 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
+### 3.4.6. Teste de Guerrilha
+
+&ensp; Testes de guerrilha são testes de sotware e/ou hardware que acontecem sem a realização da escolha de qual público em específico testará a solução desenvolvida. Ao longo desta seção, você encontrará um relatório sobre a execução deste teste com a solução desenvolvida: Barbegazi. 
+
+|Resultado dos testes|
+| --------------------------------------------------------------------------- |
+| Tarefas| Nome | Personas | Etapa 1 | Etapa 2 | Etapa 3 | Etapa 4| Etapa 5 |||
+|--------| ----- | -------- | -------- | ------- | ------- | ------- | -------- |
+|  |||||||
 ## <a name="c4"></a> 4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
