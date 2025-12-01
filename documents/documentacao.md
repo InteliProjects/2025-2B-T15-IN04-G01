@@ -1284,6 +1284,21 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &ensp; Todos os quatro participantes do teste consiguiram concluir a segunda tarefa, apesar de não conseguirem finalizar o teste por conta da falta de sinalização de qual botão possuia esta funcionalidade. Assim como na conclusão da primeira tarefa, esta sinalização sobre funcionalidade do botão será implementada no case da solução. 
 
+###### Tarefa 3: Analise de dados coletados 
+
+- Descrição: Suponha que você é o engenheiro de simulação do time da Renault  responsável pelas simulações "e-line"  e quer analisar os resultados dos testes realizados pelo piloto de teste. Utilize do sistema de visualização de dados para observar o que foi coletado pela solução.
+
+- Etapas: 
+
+1. Acessar o gráfico de aceleração 
+2. Sair do gráfico de aceleração.
+3. Acessar o gráfico de ruídos.
+4. O usuário consegue extrair insights do gráfico de aceleração?
+
+- Resumo do teste: 
+
+&ensp; Esta tarefa se diz respeito a persona do (a)engenheiro (a) de simulação, onde ele acessa os dados coletados pelos sensores por meio da plataforma Ubidots. Todos os nossos participantes conseguiram visualizar bem os gráficos gerados, chegando a conclusões do que os dados coletados poderiam estar falando ao engenheiro de simulação (ex. Presença de ruídos quando o carro acelera muito). 
+
 
 
 
