@@ -1314,6 +1314,10 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &ensp; Esta tarefa se diz respeito a persona do (a)engenheiro (a) de simulação, onde ele exporta os dados coletados para alimentar a ferramenta de simulação de Squeak and Rattle. Durante a execução desta tarefa, apenas uma pessoa conseguiu concluir concluir a tarefa sem problemas, enquanto duas pessoas enfrentaram dificuldades como a confirmação da exportação do arquivo (quando pedido para o envio dos dados para o emal) e uma pessoa não conseguiu identificar onde a opção de exportação do arquivo estava localizada. Desta forma, concluímos que será necessário adicionar uma seção ao manual onde indicamos como realizar tal ação. 
 
+###### Conclusão do teste de guerrilha
+
+&ensp; Desta forma, pudemos observar que ainda há alguns pontos de melhoria da solução antes de montá-la em uma caixa, além da necessidade de sinalização de como utilizar a plataforma de vsualização de dados. 
+
 
 ## <a name="c4"></a> 4. Conclusões e Recomendações
 
