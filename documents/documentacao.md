@@ -1248,11 +1248,12 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &ensp; Testes de guerrilha são testes de sotware e/ou hardware que acontecem sem a realização da escolha de qual público em específico testará a solução desenvolvida. Ao longo desta seção, você encontrará um relatório sobre a execução deste teste com a solução desenvolvida: Barbegazi. 
 
-|Resultado dos testes|
-| --------------------------------------------------------------------------- |
-| Tarefas| Nome | Personas | Etapa 1 | Etapa 2 | Etapa 3 | Etapa 4| Etapa 5 |||
-|--------| ----- | -------- | -------- | ------- | ------- | ------- | -------- |
-|  |||||||
+&ensp; Para a condução do teste, foram elaboradas 4 tarefas norteadoras que possuiam um total de até 5 etapas cada uma. A seguir, você encontrará um breve resumo de cada etapa, bem como uma descrição do público que participou do teste. 
+
+###### Público participante:
+
+&ensp; A solução foi testada por alunos do primeiro ano da rede Inteli, ainda em protoboard, então este ponto deve ser levado em consideração durante a leitura do desenvolvimento dos resultados pertinentes aos testes.  
+
 ## <a name="c4"></a> 4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
