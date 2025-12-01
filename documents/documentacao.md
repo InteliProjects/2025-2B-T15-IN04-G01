@@ -1801,7 +1801,7 @@ String pegarCsvMaisRecente() {
 
  <p> Figura X - Diagrama de Sequencia Sobre a Inicialização do teste e seleção de teste. 
 
- ![Diagrama 4](<Diagrama de sequência 4.png>)
+ ![Diagrama de sequência 5](<Diagrama de sequencia 5.png>)
 
  <p> Fonte: material produzido pelos autores (2025). </p> 
  </div>
