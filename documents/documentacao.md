@@ -1254,6 +1254,26 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &ensp; A solução foi testada por alunos do primeiro ano da rede Inteli, ainda em protoboard, então este ponto deve ser levado em consideração durante a leitura do desenvolvimento dos resultados pertinentes aos testes.  
 
+###### Tarefa 1: Iniciar o teste 
+
+- Descrição: Imagine que você é um piloto de teste contratado pela empresa Renault, para auxiliar na etapa de coleta de dados de ruídos mecânicos, para alimentar o simulador de Squeak and Rattle. Suponha você está iniciando um teste e utilize o sistema para conseguir inicializar a coleta dos dados por meio do protótipo de solução.
+
+- Etapas: 
+
+1. Visualizar no monitor LCD a mensagem para inicialização do teste.
+2. Apertar o botão de iniciar.
+3. Visualizar a mensagem de seleção de uma opção de pista.
+4. Apertar o botão de trocar de pista. 
+5. Visualizar o tipo de pista que foi selecionada.
+6. Apertar o botão de selecionar a pista. 
+
+- Resumo do teste: 
+
+&ensp; Três das quatro pessoas que participaram do teste finalizaram esta tarefa com dificuldade. O que aconteceu foi que: por não ter identificação prévia, os usuário não sabiam em quais botões apertar para iniciar o teste, trocar e selecionar o tipo de pista. Pensando no futuro, haverá a identificação dos botões ainda no painel a ser desenvolvido. 
+
+
+
+
 ## <a name="c4"></a> 4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
