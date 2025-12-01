@@ -1233,11 +1233,13 @@ Abaixo observe alguns dos casos de testes :
 
 Os testes realizados demonstraram que o sistema atende plenamente às funcionalidades propostas, operando de forma eficiente e consistente. As respostas esperadas foram obtidas em todos os cenários previstos, sem ocorrência de erros durante a execução dos testes.
 
-### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
+### 3.4.4. Protótipo Físico do Projeto (online) 
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema.  <br>
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.**  <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+&ensp; O protótipo físico de projeto (online), se trata da forma como a solução se comportará durante o uso deste após a implementação. Temos como objetivo apresentar ao usuário de maneira simplificada os processos que estão por trás da solução já implementada. 
+&ensp; A seguir, você encontrará os diagramas de sequência UML, assim como os diagramas de fluxo e os trechos de código que permitem que as ações descritas sejam realizadas. <br>
+
+
+
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
