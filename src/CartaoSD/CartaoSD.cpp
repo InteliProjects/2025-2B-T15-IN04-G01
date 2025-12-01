@@ -29,10 +29,10 @@ bool initSD() {
 //Função para iniciar o arquivo .csv com os dados dos sensores.
 void iniciarArquivoCsv(){
     int contador = 1;
-    while (SD.exists("teste" + String(contador) + "_dados.csv")){
+    while (SD.exists("/teste" + String(contador) + "_dados.csv")){
         contador++;
     }
-    nomeDoArquivo = "teste" + String(contador) + "_dados.csv";
+    nomeDoArquivo = "/teste" + String(contador) + "_dados.csv";
 
     //Criando o arquivo mencionado anteriormente.
     File arquivo = SD.open(nomeDoArquivo, FILE_WRITE);
@@ -124,6 +124,10 @@ String pegarNomeCsv(){
 
 //Função para enviar os dados para o Ubidots.
 void enviarArquivoParaUbidots(String nome) {
+    if(!nome.startsWith("/")){
+        nome = "/" + nome;
+    }
+
     File arquivo = SD.open(nome);
     if (!arquivo) {
         Serial.println("Erro ao abrir arquivo para envio.");
@@ -201,6 +205,9 @@ String pegarCsvMaisRecente() {
 
 //Função para marcar os arquivos já enviados para o Ubidots.
 void marcarArquivoComoEnviado(String nomeAntigo){
+    if(!nomeAntigo.startsWith("/")){
+        nomeAntigo = "/" + nomeAntigo;
+    }
     String nomeNovo = nomeAntigo;
 
     //Renomeando o arquivo.
