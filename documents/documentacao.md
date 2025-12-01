@@ -1257,7 +1257,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
  <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão desktop/notebook) </p>
 
- [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
+ ![Diagrama 1](<Diagrama de sequência 1 e 2.png>)
 
  <p> Fonte: material produzido pelos autores (2025). </p>
  </div>
@@ -1281,7 +1281,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
  <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão dispositivo móvel) </p>
 
- [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
+ ![Diagrama 2](<Diagrama de sequência 1 e 2.png>)
 
  <p> Fonte: material produzido pelos autores (2025). </p> 
  </div>
@@ -1307,7 +1307,8 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
  <p> Figura X - Diagrama de Sequencia Sobre a Publicação de dados via MQTT. 
 
- [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
+ ![Diagrama 3](<Diagrama de sequência_3.png>)
+
  <p> Fonte: material produzido pelos autores (2025). </p> 
  </div>
 
@@ -1332,7 +1333,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
  <p> Figura X - Diagrama de Sequencia Sobre o Armazenamento dos dados no Cartão de Memória MicroSD. 
 
- [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
+ ![Diagrama 4](<Diagrama de sequência 4.png>)
 
  <p> Fonte: material produzido pelos autores (2025). </p> 
  </div>
