@@ -41,9 +41,15 @@ void gerenciarBotaoTeste() {
 
         //Se o teste estiver sendo feito, aparece "Teste iniciado!" no LCD. Se não, exibe que o teste terminou, reseta a escolha da pista e apaga o LED.
         if(_teste){
+             //Reinicia a pista ao iniciar um novo teste.
+             _pistaEscolhida = false;
+             _tipoPista = 0;
+             desligarLed();
              lcd.print("Teste iniciado!");
         }else{
             lcd.print("Teste finalizado!");
+            lcd.setCursor(0,1);
+            lcd.print("Salvo no cartao");
             _pistaEscolhida = false;
             desligarLed();
         }
@@ -99,11 +105,21 @@ int tipoDePista() {
 
 //Função para atualizar o LCD.
 void atualizarLCD(float ax, int vib) {
-    //Aceleração no eixo x.
-    lcd.setCursor(0,0);
-    lcd.print("Ac(x): "); lcd.print(ax, 2);
+    static unsigned long ultimoMomentoAtualizacao = 0;  
+    unsigned long agora = millis();
 
-    //Vibração (piezoelétrico).
-    lcd.setCursor(0,1);
-    lcd.print("Vibr: "); lcd.print((vib/4095.0)*100.0, 2);
+    if (_pistaEscolhida && (agora - ultimoMomentoAtualizacao) > 500) {
+        lcd.setCursor(0,0);
+        lcd.print("Ac(x): "); 
+        lcd.print(ax, 2);
+        lcd.print(" m/s2"); 
+
+        lcd.setCursor(0,1);
+        lcd.print("Vibr: "); 
+        lcd.print((vib / 4095.0) * 100.0, 2);
+        lcd.print("   ");
+        
+        ultimoMomentoAtualizacao = agora;  
+    }
 }
+

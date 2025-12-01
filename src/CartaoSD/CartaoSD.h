@@ -7,6 +7,6 @@ void iniciarArquivoCsv();
 void gravarLinhaNoCsv(float ax, int y, int dx, int ex, int z);
 bool existeArquivoParaEnviar();
 String pegarNomeCsv();
-void enviarArquivoParaUbidots(String nome);
+bool enviarArquivoParaUbidots(String nome);
 String pegarCsvMaisRecente();
 void marcarArquivoComoEnviado(String nomeAntigo);

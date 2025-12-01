@@ -28,40 +28,66 @@ bool initSD() {
 
 //Função para iniciar o arquivo .csv com os dados dos sensores.
 void iniciarArquivoCsv(){
-    int contador = 1;
-    while (SD.exists("/teste" + String(contador) + "_dados.csv")){
-        contador++;
+    int maiorIndice = -1;
+    File root = SD.open("/");
+    File arquivo = root.openNextFile();
+    String arquivoMaisRecente = "";
+
+    while(arquivo){
+        if(!arquivo.isDirectory()){
+            String nomeArquivo = String(arquivo.name());
+
+            if(nomeArquivo.startsWith("teste") && nomeArquivo.indexOf("_dados") != -1){
+                int inicio = nomeArquivo.indexOf("teste") + 5;
+                int fim = nomeArquivo.indexOf("_dados");
+                int numero = nomeArquivo.substring(inicio, fim).toInt();
+
+                if(fim > inicio && numero >= 0 && numero < 100000){
+                    if (numero > maiorIndice) {
+                        maiorIndice = numero;
+                        arquivoMaisRecente = "/" + nomeArquivo;
+                    }
+                }
+            }
+        }
+
+        File anterior = arquivo;
+        arquivo = root.openNextFile();
+        anterior.close();
     }
-    nomeDoArquivo = "/teste" + String(contador) + "_dados.csv";
 
-    //Criando o arquivo mencionado anteriormente.
-    File arquivo = SD.open(nomeDoArquivo, FILE_WRITE);
+    root.close();
 
-    //Se o arquivo existe, cria o cabeçalho do csv.
-    if(arquivo){
-        arquivo.println("Acelrômetro (eixo x), piezoeletricoY,piezoeletricoXdir,piezoeletricoXesq, piezoeletricoZ");
-        arquivo.close();
+    int novoIndiceDeArquivo = maiorIndice + 1;
+    nomeDoArquivo =  "/teste" + String(novoIndiceDeArquivo) + "_dados.csv";
+    
+    Serial.println(novoIndiceDeArquivo);
+
+    if (SD.exists(nomeDoArquivo)) {
+        SD.remove(nomeDoArquivo);
+    }
+
+    File arquivoNovo = SD.open(nomeDoArquivo, FILE_WRITE);
+
+    if(arquivoNovo){
+        arquivoNovo.println("acelerometro_x,piezo_y,piezo_xdir,piezo_xesq,piezo_z");
+        arquivoNovo.close();
+
+        Serial.println("Arquivo que foi criado: ");
+        Serial.println(nomeDoArquivo);
     }else{
         Serial.println("Não tem nenhum arquivo, meu caro dev!");
     }
-
-    //Mostrando o nome do arquivo criado.
-    Serial.println("Arquivo que foi criado: ");
-    Serial.println(nomeDoArquivo);
 }
+
 
 //Função para gravar dados dos sensores no .csv
 void gravarLinhaNoCsv(float ax, int y, int dx, int ex, int z){
-
-    //Proteção: se o nome do arquivo estiver vazio, a função é interrompida para evitar eventuais erros.
     if(nomeDoArquivo == ""){
         return;
     }
+    File arquivo = SD.open(nomeDoArquivo, FILE_APPEND);
 
-    //Abrindo o arquivo .csv
-    File arquivo = SD.open(nomeDoArquivo, FILE_WRITE);
-
-    //Se o arquivo existe, então os dados dos sensores são colocados no .csv
     if(arquivo){
         arquivo.print(ax);
         arquivo.print(",");
@@ -72,58 +98,67 @@ void gravarLinhaNoCsv(float ax, int y, int dx, int ex, int z){
         arquivo.print(ex);
         arquivo.print(",");
         arquivo.print(z);
+        arquivo.println();
         arquivo.close();
     }else{
         Serial.println("O arquivo não existe, meu caro dev!");
     }
 }
 
+
 //Função para verificar se existe o arquivo com dados para enviar posteriormente ao Ubidots.
 bool existeArquivoParaEnviar(){
     File root = SD.open("/");
     File arquivo = root.openNextFile();
+    bool existeArquivo = false;
 
     while(arquivo){
-        //Se o arquivo não é uma pasta, o nome do arquivo é pego e é verificado se já há um csv.
         if(!arquivo.isDirectory()){
             String nomeArquivo = String(arquivo.name());
 
-            if(nomeArquivo.endsWith("_dados.csv") && !nomeArquivo.endsWith("_ENVIADO_PARA_UBIDOTS.csv")){
-                return true;
+            if(nomeArquivo.endsWith("_dados.csv") && nomeArquivo.indexOf("_OK.csv") == -1){
+                existeArquivo = true;
+                arquivo.close();
+                break;
             }
         }
 
-        //Se ainda não foi achado um .csv, o código continua procurando.
+        File anterior = arquivo;
         arquivo = root.openNextFile();
+        anterior.close();
     }
 
-    return false;
+    root.close();
+    return existeArquivo;
 }
 
 //Função para retornar o próximo arquivo .csv para enviar.
 String pegarNomeCsv(){
     File root = SD.open("/");
     File arquivo = root.openNextFile();
+    String nomeEncontrado = "";
 
     while(arquivo){
-        //Se o arquivo não é uma pasta, o nome do arquivo é pego e é verificado se já há um csv.
         if(!arquivo.isDirectory()){
             String nomeArquivo = String(arquivo.name());
-
-            if(nomeArquivo.endsWith("_dados.csv") && !nomeArquivo.endsWith("_ENVIADO_PARA_UBIDOTS.csv")){
-                return nomeArquivo;
+            if(nomeArquivo.endsWith("_dados.csv") && nomeArquivo.indexOf("_OK.csv") == -1){
+                nomeEncontrado = "/" + nomeArquivo;
+                arquivo.close();
+                break;
             }
         }
 
-        //Se ainda não foi achado um .csv, o código continua procurando.
+        File anterior = arquivo;
         arquivo = root.openNextFile();
+        anterior.close();
     }
 
-    return "";
+    root.close();
+    return nomeEncontrado;
 }
 
 //Função para enviar os dados para o Ubidots.
-void enviarArquivoParaUbidots(String nome) {
+bool enviarArquivoParaUbidots(String nome) {
     if(!nome.startsWith("/")){
         nome = "/" + nome;
     }
@@ -131,38 +166,34 @@ void enviarArquivoParaUbidots(String nome) {
     File arquivo = SD.open(nome);
     if (!arquivo) {
         Serial.println("Erro ao abrir arquivo para envio.");
-        return;
+        return false;
     }
 
     while (arquivo.available()) {
         String linha = arquivo.readStringUntil('\n');
-        //Removendo \r e espaços.
         linha.trim();
 
-        //Se a linha possui menos de 3 registros, significa que ela está vazia. Logo, o código pula ela por meio do continue.
         if (linha.length() < 3) {
             continue;
         }
 
-        //Separando as colunas do .csv
         int p1 = linha.indexOf(',');
         int p2 = linha.indexOf(',', p1 + 1);
         int p3 = linha.indexOf(',', p2 + 1);
         int p4 = linha.indexOf(',', p3 + 1);
 
-        //Pegando cada dado de cada sensor separado por meio do texto entre vírgulas (por isso o subtring).
         float ax = linha.substring(0, p1).toFloat();
         int y   = linha.substring(p1 + 1, p2).toInt();
         int dx  = linha.substring(p2 + 1, p3).toInt();
         int ex  = linha.substring(p3 + 1, p4).toInt();
         int z   = linha.substring(p4 + 1).toInt();
 
-        //Publicando os dados no Ubidots.
         publicarUbidots(ax, y, dx, ex, z);
         delay(100);
     }
 
     arquivo.close();
+    return true;
 }
 
 //Função para pegar o .csv mais recente para enviar para o Ubidots.
@@ -172,51 +203,51 @@ String pegarCsvMaisRecente() {
     int maiorIndice = -1;
     String arquivoMaisRecente = "";
 
-    //Percorrendo todos os arquivos presentes no SD.
     while (arquivo) {
         if (!arquivo.isDirectory()) {
             String nome = String(arquivo.name());
 
-            if (nome.endsWith("_dados.csv") && !nome.endsWith("_ENVIADO_PARA_UBIDOTS.csv")) {
-                //Localizando o número após a palavra "teste" (que está no nome do arquivo).
+            if (nome.endsWith("_dados.csv") && nome.indexOf("_OK") == -1) {
                 int inicio = nome.indexOf("teste") + 5;
-
-                //Localizando onde o número termina antes de "_dados" (que está por padrão no nome dos arquivos).
                 int fim = nome.indexOf("_dados");
 
-                //Extraindo o número entre "teste" e "_dados".
-                int numero = nome.substring(inicio, fim).toInt();
+                if (inicio >= 0 && fim > inicio) {
+                    int numero = nome.substring(inicio, fim).toInt();
 
-                //Se esse número for maior que o maior já encontrado, então esse é o arquivo mais recente.
-                if (numero > maiorIndice) {
-                    maiorIndice = numero;
-                    arquivoMaisRecente = nome;
+                    if (numero > maiorIndice) {
+                        maiorIndice = numero;
+                        arquivoMaisRecente = "/" + nome;
+                    }
                 }
             }
         }
 
-        //Abrindo o próximo arquivo da raiz.
+        File anterior = arquivo;
         arquivo = root.openNextFile();
+        anterior.close();
     }
 
-    //Retornando o nome do arquivo mais recente.
+    root.close();
     return arquivoMaisRecente;
 }
 
 //Função para marcar os arquivos já enviados para o Ubidots.
 void marcarArquivoComoEnviado(String nomeAntigo){
-    if(!nomeAntigo.startsWith("/")){
+
+    //Garantir que o nome tenha '/'.
+    if (!nomeAntigo.startsWith("/")) {
         nomeAntigo = "/" + nomeAntigo;
     }
+
+    //Criar novo nome com barra no início.
     String nomeNovo = nomeAntigo;
+    nomeNovo.replace(".csv", "_OK.csv");
 
-    //Renomeando o arquivo.
-    nomeNovo.replace(".csv", "_ENVIADO_PARA_UBIDOTS.csv");
+    Serial.println("Renomeando: " + nomeAntigo + " -> " + nomeNovo);
 
-    //Mostrando se o arquivo foi renomeado.
-    if(SD.rename(nomeAntigo, nomeNovo)){
+    if (SD.rename(nomeAntigo.c_str(), nomeNovo.c_str())) {
         Serial.println("Arquivo marcado como enviado: " + nomeNovo);
-    }else{
+    } else {
         Serial.println("Falha ao renomear arquivo: " + nomeAntigo);
     }
 }

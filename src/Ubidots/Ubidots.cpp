@@ -4,7 +4,7 @@
 
 //Credenciais de rede (WI-FI).
 const char* WIFI_SSID = "Inteli.Iot";
-const char* WIFI_PASS = "XXXXXXXXXXXXX";
+const char* WIFI_PASS = "XXXXXXXXXXXXXXXXX";
 
 //Configurações específicas do dispositivo que o grupo criou no Ubidots.
 const char *UBIDOTS_TOKEN = "BBUS-53xx3e83G1HBu0ljGUMCVANSHoFfnC";

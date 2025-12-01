@@ -62,31 +62,33 @@ void loop() {
         return;
     }
 
-
-    //*FLUXO NORMAL DO TESTE*
-
+    //FLUXO NORMAL DO TESTE DO PROTÓTIPO BARBEGAZI.
     //Gerenciamento dos botões.
     gerenciarBotaoTeste();
 
+    //Atualizando o estado anterior imediatamente.
+    bool testeAgora = testeAtivo();
+
     //Detectando se o teste foi iniciado.
-    if (testeAtivo() && !testeEmExecucaoAnterior) {
+    if (testeAgora && !testeEmExecucaoAnterior) {
         Serial.println("Novo teste detectado. Criando CSV...");
         iniciarArquivoCsv(); 
     }
 
     //Detectando fim do teste.
-    if (!testeAtivo() && testeEmExecucaoAnterior) {
+    if (!testeAgora && testeEmExecucaoAnterior) {
         Serial.println("Teste finalizado!");
         modoEnvioAtivo = true;
         ultimaVerificacao = millis();
+        testeEmExecucaoAnterior = testeAgora;
         return;
     }
 
     //Atualizando o estado anterior.
-    testeEmExecucaoAnterior = testeAtivo();
+    testeEmExecucaoAnterior = testeAgora;
 
     // Se o teste não está ativo, o loop é encerrado.
-    if (!testeAtivo()) {
+    if (!testeAgora) {
         return;
     }
 
@@ -115,3 +117,4 @@ void loop() {
         publicarUbidots(ax, y, dx, ex, z);
     }
 }
+
