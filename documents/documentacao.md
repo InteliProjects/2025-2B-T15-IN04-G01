@@ -1299,7 +1299,20 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &ensp; Esta tarefa se diz respeito a persona do (a)engenheiro (a) de simulação, onde ele acessa os dados coletados pelos sensores por meio da plataforma Ubidots. Todos os nossos participantes conseguiram visualizar bem os gráficos gerados, chegando a conclusões do que os dados coletados poderiam estar falando ao engenheiro de simulação (ex. Presença de ruídos quando o carro acelera muito). 
 
+###### Tarefa 4: Exportar os dados 
 
+- Descrição: Suponha que você é um engenheiro de simulação e que você precisa dos dados exportados para alimentar as simulações "e-line", utilize o sistema para exportar os dados de aceleração e força para arquivos .csv e .xlsx.
+
+- Etapas: 
+
+1. Acesse um dos gráficos disponíveis na plataforma. 
+2. Encontre a opção de exportar os dados
+3. Exporte os dados do gráfico em xlsx
+4. Verifique se os dados foram exportados corretamente.
+
+- Resumo do teste: 
+
+&ensp; Esta tarefa se diz respeito a persona do (a)engenheiro (a) de simulação, onde ele exporta os dados coletados para alimentar a ferramenta de simulação de Squeak and Rattle. Durante a execução desta tarefa, apenas uma pessoa conseguiu concluir concluir a tarefa sem problemas, enquanto duas pessoas enfrentaram dificuldades como a confirmação da exportação do arquivo (quando pedido para o envio dos dados para o emal) e uma pessoa não conseguiu identificar onde a opção de exportação do arquivo estava localizada. Desta forma, concluímos que será necessário adicionar uma seção ao manual onde indicamos como realizar tal ação. 
 
 
 ## <a name="c4"></a> 4. Conclusões e Recomendações
