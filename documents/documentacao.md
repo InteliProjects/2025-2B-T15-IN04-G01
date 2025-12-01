@@ -1282,6 +1282,31 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
  [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
 </div>
 
+<br>
+
+###### Diagrama 3: Publicação de dados via MQTT
+
+- Descrição do fluxo por trás da publicação via protocolo MQTT dos dados coletados:
+
+1. Cartão SD —> ESP32: Após identificar a conexão com rede Wi-Fi, o microcontrolador recolhe os dados coletados durante o teste que foram armazenados no Cartão SD.  
+2. Microcontroladores ESP32 —> Broker MQTT: Publicar os dados via MQTT. 
+3. Broker MQTT —> Armazenamento em nuvem: Armazena os dados coletados em teste. 
+4. Armazenamento em nuvem —> Plataforma de visualização de dados: Após armazenar os dados, os dados são enviados para a plataforma de visualização graças a requisição.
+
+- Trecho de código que permite este fluxo: 
+
+(EM FALTA)
+
+- Diagrama de sequência UML do fluxo de visualização de dados:
+
+<div align= "center">
+
+ <p> Figura X - Diagrama de Sequencia Sobre a Publicação de dados via MQTT. 
+
+ [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
+</div>
+
+<br>
 
 
 
