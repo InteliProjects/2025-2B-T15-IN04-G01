@@ -1316,7 +1316,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ###### Conclusão do teste de guerrilha
 
-&ensp; Desta forma, pudemos observar que ainda há alguns pontos de melhoria da solução antes de montá-la em uma caixa, além da necessidade de sinalização de como utilizar a plataforma de vsualização de dados. 
+&ensp; Desta forma, pudemos observar que ainda há alguns pontos de melhoria da solução antes de montá-la em uma caixa, além da necessidade de sinalização de como utilizar a plataforma de vsualização de dados. Para a melhor visualização da execução do teste, gravamos alguns trechos que podem ser encontrados dentro desta pasta do Google Drive: https://drive.google.com/drive/folders/1VFtYTk79e0i29xc2zMzn4aJW-6M7Ema1?usp=sharing. Para visualizar a planilha com os resultados mais detalhados do teste, acesse o seguinte link: https://docs.google.com/spreadsheets/d/1UBzCzrALRhW_4xhJwfolIFnPQa5EK8EBW8H_TJGqCEc/edit?usp=sharing. 
 
 
 ## <a name="c4"></a> 4. Conclusões e Recomendações
