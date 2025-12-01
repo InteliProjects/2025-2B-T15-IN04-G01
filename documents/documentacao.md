@@ -1255,10 +1255,12 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 <div align= "center">
 
- <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão desktop/notebook)
+ <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão desktop/notebook) </p>
 
  [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
-</div>
+
+ <p> Fonte: material produzido pelos autores (2025). </p>
+ </div>
 
 ###### Diagrama 2: Visualização dos dados por meio de dispositivo móvel
 
@@ -1277,10 +1279,12 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 <div align= "center">
 
- <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão dispositivo móvel)
+ <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão dispositivo móvel) </p>
 
  [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
-</div>
+
+ <p> Fonte: material produzido pelos autores (2025). </p> 
+ </div>
 
 <br>
 
@@ -1304,11 +1308,36 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
  <p> Figura X - Diagrama de Sequencia Sobre a Publicação de dados via MQTT. 
 
  [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
-</div>
+ <p> Fonte: material produzido pelos autores (2025). </p> 
+ </div>
 
 <br>
 
+###### Diagrama 4: Armazenamento dos dados no Cartão SD
 
+- Descrição do fluxo por trás do armazenamento dos dados coletados:
+
+1. Sensores (Acelerômetro e Piezoelétrico) —> Microcontrolador (ESP32): Capturar os dados e enviar para o microcontrolador durante o teste. 
+2. ESP32 —> Cartão SD: Ao capturar os dados de ruídos mecânicos e não identificar conexão com rede Wi-Fi, o microcontrolador armazena temporariamente os dados no cartão de memória. 
+3. Cartão SD —> ESP32: Ao identificar conexão com rede Wi-Fi, o ESP32 recapturar os dados armazenados no cartão SD.
+4. ESP32 —> Plataforma em nuvem: Após recapturar os dados, o ESP32 armazena os dados na plataforma em nuvem.
+
+- Trecho de código que permite este fluxo: 
+
+(EM FALTA)
+
+- Diagrama de sequência UML do fluxo de visualização de dados:
+
+<div align= "center">
+
+ <p> Figura X - Diagrama de Sequencia Sobre o Armazenamento dos dados no Cartão de Memória MicroSD. 
+
+ [Diagrama de fluxo UML](Gemini_Generated_Image_805m1t805m1t805m.png)
+
+ <p> Fonte: material produzido pelos autores (2025). </p> 
+ </div>
+
+<br>
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
