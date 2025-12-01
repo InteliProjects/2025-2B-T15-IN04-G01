@@ -1271,6 +1271,19 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &ensp; Três das quatro pessoas que participaram do teste finalizaram esta tarefa com dificuldade. O que aconteceu foi que: por não ter identificação prévia, os usuário não sabiam em quais botões apertar para iniciar o teste, trocar e selecionar o tipo de pista. Pensando no futuro, haverá a identificação dos botões ainda no painel a ser desenvolvido. 
 
+###### Tarefa 2: Visualizar os dados no LCD 
+
+- Descrição: Suponha que você é um piloto de teste contratato pela empresa Renault, imagine que você configurou o sistema e iniciou o teste em um dos circuítos, observe se o sistema está funcionando a partir do visor LCD.
+
+- Etapas: 
+
+1. Verificar se os dados dos sensores aparecem no visor LCD.
+2. Selecionar o botão de finalizar o teste
+
+- Resumo do teste: 
+
+&ensp; Todos os quatro participantes do teste consiguiram concluir a segunda tarefa, apesar de não conseguirem finalizar o teste por conta da falta de sinalização de qual botão possuia esta funcionalidade. Assim como na conclusão da primeira tarefa, esta sinalização sobre funcionalidade do botão será implementada no case da solução. 
+
 
 
 
