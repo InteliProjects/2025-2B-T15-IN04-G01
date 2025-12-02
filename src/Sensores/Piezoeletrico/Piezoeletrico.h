@@ -3,7 +3,4 @@
 
 //DECLARAR funções para o piezoelétrico.
 void iniciarPiezo();
-int lerPiezoY();
-int lerPiezoXdir();
-int lerPiezoXesq();
-int lerPiezoZ();
+int lerPiezo();
