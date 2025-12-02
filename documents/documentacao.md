@@ -1295,9 +1295,9 @@ void publicarUbidots(float ax, int y, int dx, int ex, int z) {
  <p> Fonte: material produzido pelos autores (2025). </p>
 </div>
 
-###### Diagrama 2: Utilização do Sistema na Visão do Piloto de Teste
+###### Diagrama 2: Operação local e Armazenamento de dados (visão do piloto)
 
-&ensp; Este fluxo representa a interação física da solução, abrangendo as interações homem-máquina (botões, LED, e etc.), além da lógica de contingência (armazenamento no cartão SD). 
+&ensp; Este fluxo representa a interação física da solução, abrangendo as interações homem-máquina (botões, LED, e etc.), além da lógica de contingência (armazenamento no cartão SD). Logo abaixo, voocê encontrá todo o detalhamento do fluxo, bem como os trechos de código que explicitam o funcionamento e um diagrama de sequência.
 
 - Descrição do fluxo de utilização do sistemas na visão do usuário piloto de teste:
 
