@@ -1470,6 +1470,36 @@ void atualizarLCD(float ax, int vib) {
 
 ```
 
+``` .c++
+
+// Arquivo LED.h (Dentro da pasta src/firmware/LED)
+
+//Classe do LED.
+class Led{
+  private:
+    int _led;
+  public:
+    //Método construtor.
+    Led(int led); 
+
+    //Função para definir o led como input ou output.
+    void iniciarLed();
+
+    //Função para ligar o led.
+    void ligarLed();
+
+    //Função para desligar o led.
+    void desligarLed();
+};
+
+```
+
+``` .c++
+
+
+
+```
+
 - Diagrama de sequência UML deste fluxo de visualização de dados, desta vez para usuário que acessão por meio de dispositivo móvel:
 
 <div align= "center">
