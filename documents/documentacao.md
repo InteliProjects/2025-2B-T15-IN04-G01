@@ -1256,7 +1256,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ###### Tarefa 1: Iniciar o teste 
 
-- Descrição: Imagine que você é um piloto de teste contratado pela empresa Renault, para auxiliar na etapa de coleta de dados de ruídos mecânicos, para alimentar o simulador de Squeak and Rattle. Suponha você está iniciando um teste e utilize o sistema para conseguir inicializar a coleta dos dados por meio do protótipo de solução.
+- Descrição: imagine que você é um piloto de teste contratado pela empresa Renault, para auxiliar na etapa de coleta de dados de ruídos mecânicos, para alimentar o simulador de Squeak and Rattle. Suponha você está iniciando um teste e utilize o sistema para conseguir inicializar a coleta dos dados por meio do protótipo de solução.
 
 - Etapas: 
 
@@ -1273,7 +1273,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ###### Tarefa 2: Visualizar os dados no LCD 
 
-- Descrição: Suponha que você é um piloto de teste contratato pela empresa Renault, imagine que você configurou o sistema e iniciou o teste em um dos circuítos, observe se o sistema está funcionando a partir do visor LCD.
+- Descrição: suponha que você é um piloto de teste contratato pela empresa Renault, imagine que você configurou o sistema e iniciou o teste em um dos circuítos, observe se o sistema está funcionando a partir do visor LCD.
 
 - Etapas: 
 
@@ -1286,11 +1286,11 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ###### Tarefa 3: Analise de dados coletados 
 
-- Descrição: Suponha que você é o engenheiro de simulação do time da Renault responsável pelas simulações "e-line" e quer analisar os resultados dos testes realizados pelo piloto de teste. Utilize do sistema de visualização de dados para observar o que foi coletado pela solução.
+- Descrição: suponha que você é o engenheiro de simulação do time da Renault responsável pelas simulações "e-line" e quer analisar os resultados dos testes realizados pelo piloto de teste. Utilize do sistema de visualização de dados para observar o que foi coletado pela solução.
 
 - Etapas: 
 
-1. Acessar o gráfico de aceleração 
+1. Acessar o gráfico de aceleração.
 2. Sair do gráfico de aceleração.
 3. Acessar o gráfico de ruídos.
 4. O usuário consegue extrair insights do gráfico de aceleração?
@@ -1301,7 +1301,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ###### Tarefa 4: Exportar os dados 
 
-- Descrição: Suponha que você é um engenheiro de simulação e que você precisa dos dados exportados para alimentar as simulações "e-line", utilize o sistema para exportar os dados de aceleração e força para arquivos .csv e .xlsx.
+- Descrição: suponha que você é um engenheiro de simulação e que você precisa dos dados exportados para alimentar as simulações "e-line", utilize o sistema para exportar os dados de aceleração e força para arquivos .csv e .xlsx.
 
 - Etapas: 
 
