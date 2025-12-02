@@ -1244,6 +1244,81 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
+### 3.4.6. Teste de Guerrilha
+
+&ensp; Testes de guerrilha são testes de sotware e/ou hardware que acontecem sem a realização da escolha de qual público em específico testará a solução desenvolvida. Ao longo desta seção, você encontrará um relatório sobre a execução deste teste com a solução desenvolvida: Barbegazi. 
+
+&ensp; Para a condução do teste, foram elaboradas 4 tarefas norteadoras que possuiam um total de até 5 etapas cada uma. A seguir, você encontrará um breve resumo de cada etapa, bem como uma descrição do público que participou do teste. 
+
+###### Público participante:
+
+&ensp; A solução foi testada por alunos do primeiro ano da rede Inteli, ainda em protoboard, então este ponto deve ser levado em consideração durante a leitura do desenvolvimento dos resultados pertinentes aos testes.  
+
+###### Tarefa 1: Iniciar o teste 
+
+- Descrição: imagine que você é um piloto de teste contratado pela empresa Renault, para auxiliar na etapa de coleta de dados de ruídos mecânicos, para alimentar o simulador de Squeak and Rattle. Suponha você está iniciando um teste e utilize o sistema para conseguir inicializar a coleta dos dados por meio do protótipo de solução.
+
+- Etapas: 
+
+1. Visualizar no monitor LCD a mensagem para inicialização do teste.
+2. Apertar o botão de iniciar.
+3. Visualizar a mensagem de seleção de uma opção de pista.
+4. Apertar o botão de trocar de pista. 
+5. Visualizar o tipo de pista que foi selecionada.
+6. Apertar o botão de selecionar a pista. 
+
+- Resumo do teste: 
+
+&ensp; Três das quatro pessoas que participaram do teste finalizaram esta tarefa com dificuldade. O que aconteceu foi que: por não ter identificação prévia, os usuário não sabiam em quais botões apertar para iniciar o teste, trocar e selecionar o tipo de pista. Pensando no futuro, haverá a identificação dos botões ainda no painel a ser desenvolvido. 
+
+###### Tarefa 2: Visualizar os dados no LCD 
+
+- Descrição: suponha que você é um piloto de teste contratato pela empresa Renault, imagine que você configurou o sistema e iniciou o teste em um dos circuítos, observe se o sistema está funcionando a partir do visor LCD.
+
+- Etapas: 
+
+1. Verificar se os dados dos sensores aparecem no visor LCD.
+2. Selecionar o botão de finalizar o teste.
+
+- Resumo do teste: 
+
+&ensp; Todos os quatro participantes do teste conseguiram concluir a segunda tarefa, apesar de não conseguirem finalizar o teste por conta da falta de sinalização de qual botão possuía esta funcionalidade. Assim como na conclusão da primeira tarefa, esta sinalização sobre funcionalidade do botão será implementada no case da solução. 
+
+###### Tarefa 3: Analise de dados coletados 
+
+- Descrição: suponha que você é o engenheiro de simulação do time da Renault responsável pelas simulações "e-line" e quer analisar os resultados dos testes realizados pelo piloto de teste. Utilize do sistema de visualização de dados para observar o que foi coletado pela solução.
+
+- Etapas: 
+
+1. Acessar o gráfico de aceleração.
+2. Sair do gráfico de aceleração.
+3. Acessar o gráfico de ruídos.
+4. O usuário consegue extrair insights do gráfico de aceleração?
+
+- Resumo do teste: 
+
+&ensp; Esta tarefa se diz respeito a persona do(a) engenheiro(a) de simulação, onde ele acessa os dados coletados pelos sensores por meio da plataforma Ubidots. Todos os nossos participantes conseguiram visualizar bem os gráficos gerados, chegando a conclusões do que os dados coletados poderiam estar falando ao engenheiro de simulação (ex. Presença de ruídos quando o carro acelera muito). 
+
+###### Tarefa 4: Exportar os dados 
+
+- Descrição: suponha que você é um engenheiro de simulação e que você precisa dos dados exportados para alimentar as simulações "e-line", utilize o sistema para exportar os dados de aceleração e força para arquivos .csv e .xlsx.
+
+- Etapas: 
+
+1. Acesse um dos gráficos disponíveis na plataforma. 
+2. Encontre a opção de exportar os dados.
+3. Exporte os dados do gráfico em .xlsx.
+4. Verifique se os dados foram exportados corretamente.
+
+- Resumo do teste: 
+
+&ensp; Esta tarefa se diz respeito a persona do(a) engenheiro(a) de simulação, onde ele exporta os dados coletados para alimentar a ferramenta de simulação de Squeak and Rattle. Durante a execução desta tarefa, apenas uma pessoa conseguiu concluir a tarefa sem problemas, enquanto duas pessoas enfrentaram dificuldades como a confirmação da exportação do arquivo (quando pedido para o envio dos dados para o emal) e uma pessoa não conseguiu identificar onde a opção de exportação do arquivo estava localizada. Desta forma, concluímos que será necessário adicionar uma seção ao manual onde indicamos como realizar tal ação. 
+
+###### Conclusão do teste de guerrilha
+
+&ensp; Desta forma, pudemos observar que ainda há alguns pontos de melhoria da solução antes de montá-la em uma caixa, além da necessidade de sinalização de como utilizar a plataforma de vsualização de dados. Para a melhor visualização da execução do teste, gravamos alguns trechos que podem ser encontrados dentro desta pasta do Google Drive: https://drive.google.com/drive/folders/1VFtYTk79e0i29xc2zMzn4aJW-6M7Ema1?usp=sharing. Para visualizar a planilha com os resultados mais detalhados do teste, acesse o seguinte link: https://docs.google.com/spreadsheets/d/1UBzCzrALRhW_4xhJwfolIFnPQa5EK8EBW8H_TJGqCEc/edit?usp=sharing. 
+
+
 ## <a name="c4"></a> 4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
