@@ -1857,6 +1857,8 @@ void ubidotsLoop() {
 
 <br>
 
+&ensp; Desta forma, podemos concluir que a utilização do diagrama de sequência UML se mostrou de suma importância para demonstração do funcionamento do sistema desenvolvido neste módulo, bem como ilusta bem para as demais pessoas que possam ter acesso a esta presente documentação. 
+
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
