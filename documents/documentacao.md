@@ -990,21 +990,24 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 
 &ensp; O informativo complementa o objetivo do desenvolvimento da arquitetura da solução, demonstrando passo a passo de que forma o dispositivo funcionará e se comunicará com a plataforma de visualização de dados. Em conclusão, percebe-se a utilização deste planejamento se mostrou de suma importância para prosseguir no desenvolvimento do dispositivo da solução. 
 
-### 3.3.4. Arquitetura do Protótipo(sprint 4)
+### 3.3.4. Arquitetura do Protótipo
+&nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, a arquitetura do protótipo IoT consiste em como um sistema será estruturado, mostrando componentes físicos (sensores, microcontroladores etc) e sua interação com as tecnologias usadas, a exemplo de banco de dados. Nesse sentido, esta seção apresenta a arquitetura do protótipo Barbegazi, demonstrando sua estrutura de funcionamento completa, desde a obtenção dos dados por meio dos sensores e seu armazenamento em um cartão de memória até seu envio via MQTT para um dashboard no Ubidots, dashboard este que é visualizado pelo usuário. Por fim, destaca-se que foram identificadas conexões com e sem fio por meio das ligações entre os componentes e as tecnologias, com o objetivo de apresentar com mais clareza ainda a forma de funcionamento do protótipo.
 
-_Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
+&nbsp; &nbsp; &nbsp; &nbsp;Como complemento, é válido que, com base na visão de tecnologia da metodologia RM-ODP (seção 2), as principais tecnologias usadas foram:
+- C++ (linguagem de programação);
+- Platformio: interface de desenvolvimento;
+- Protocolo MQTT: envio dos dados ao Ubidots.
+- Ubidots: plataforma com broker MQTT e dashboards para visualização de dados;
+- WI-FI para envio de dados ao Ubidots;
+- Protocolos SPI e Wire (para módulo cartão SD) e I2C (para acelerômetro MPU6050 e display LCD 16x2), os quais servem para comunicação e transmissão de dados dos sensores usados.
 
-_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
-
-Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:_
-
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros._
-  _Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
+&nbsp; &nbsp; &nbsp; &nbsp;A partir de tais aspectos, a figura 23 apresenta a arquitetura do protótipo por meio de um diagrama de blocos, como se vê logo abaixo.
+<div align="center">
+   
+<p>Figura 23 - Arquitetura do protótipo a partir de um diagrama de blocos</p>
+   <img src="" alt="Diagrama de blocos" border="0">
+<p>Fonte: material produzido pelos autores (2025).</p>
+</div>
 
 | **Componente**       | **Descrição**                                                                                                                                                          | **Tipo**        |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------- |
