@@ -1238,9 +1238,11 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 &ensp; O protótipo físico de projeto (online), se trata da forma como a solução se comportará durante o uso deste após a implementação. Temos como objetivo apresentar ao usuário de maneira simplificada os processos que estão por trás da solução já implementada. 
 &ensp; A seguir, você encontrará os diagramas de sequência UML, assim como os diagramas de fluxo e os trechos de código que permitem que as ações descritas sejam realizadas. <br>
 
-###### Diagrama 1: Visualização de Dados Coletados
+###### Diagrama 1: Visualização Remota dos Dados (Fluxo Online)
 
-- Descrição do fluxo de visualização de dados coletados:
+&ensp; Este diagrama se trata da forma como o sistema se comporta com a interação do usuário Engenheiro de Simulação quando ele tentar acessar os dados mais recentes coletados. Assim, confira abaixo a descrição deste fluxo online de visualização dos dados. 
+
+- Descrição da Visualização Remota dos Dados (Fluxo Online):
 
 1. Usuário (Engenheiro de Simulação) -—> Plataforma de Visualização de Dados (Ubidots): solicita a atualização dos dados coletados.
 2. Plataforma de Visualização de Dados -—> Armazenamento em nuvem (Ubidots): requisita os dados mais recentes. 
