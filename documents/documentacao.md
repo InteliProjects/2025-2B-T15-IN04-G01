@@ -1238,14 +1238,14 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 &ensp; O protótipo físico de projeto (online), se trata da forma como a solução se comportará durante o uso deste após a implementação. Temos como objetivo apresentar ao usuário de maneira simplificada os processos que estão por trás da solução já implementada. 
 &ensp; A seguir, você encontrará os diagramas de sequência UML, assim como os diagramas de fluxo e os trechos de código que permitem que as ações descritas sejam realizadas. <br>
 
-###### Diagrama 1: visualização de dados coletados
+###### Diagrama 1: Visualização de Dados Coletados
 
 - Descrição do fluxo de visualização de dados coletados:
 
-1. Usuário —> Plataforma de Visualização de dados: Solicita a visualização dos dados coletados
-2. Plataforma de Visualização de dados —> Armazenamento em nuvem: Requisita os dados que foram coletados. 
-3. Armazenamento em nuvem —> Plataforma de Visualização de dados: Envia os dados coletados para a plataforma. 
-4. Plataforma de Visualização de Dados —> Usuário: Apresenta em forma de gráficos os dados coletados.
+1. Usuário —> Plataforma de Visualização de dados: solicita a visualização dos dados coletados
+2. Plataforma de Visualização de dados —> Armazenamento em nuvem: requisita os dados que foram coletados. 
+3. Armazenamento em nuvem —> Plataforma de Visualização de dados: envia os dados coletados para a plataforma. 
+4. Plataforma de Visualização de Dados —> Usuário: apresenta em forma de gráficos os dados coletados.
 
 - Trecho do código implementado:
  
@@ -1286,21 +1286,21 @@ void publicarUbidots(float ax, int y, int dx, int ex, int z) {
 
 <div align= "center">
 
- <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão desktop/notebook) </p>
+ <p> Figura X - Diagrama de Sêquencia sobre a Visualização de Dados Coletados (versão desktop/notebook) </p>
 
  ![Diagrama 1](<Diagrama de sequência 1 e 2.png>)
 
  <p> Fonte: material produzido pelos autores (2025). </p>
  </div>
 
-###### Diagrama 2: Visualização dos dados por meio de dispositivo móvel
+###### Diagrama 2: Visualização dos Dados por Meio de Dispositivo Móvel
 
 - Descrição do fluxo de visualização dos dados coletados (no caso da utilização de um dispositivo móvel)
 
-1. Usuário —> Plataforma de Visualização de dados no dispositivo móvel: Solicita a visualização dos dados coletados
-2. Plataforma de Visualização de dados no dispositivo móvel —> Armazenamento em nuvem: Requisita os dados que foram coletados. 
-3. Armazenamento em nuvem —> Plataforma de Visualização de dados no dispositivo móvel: Envia os dados coletados para a plataforma. 
-4. Plataforma de Visualização de Dados no dispositivo móvel —> Usuário: Apresenta em forma de gráficos os dados coletados.
+1. Usuário —> Plataforma de Visualização de dados no dispositivo móvel: solicita a visualização dos dados coletados
+2. Plataforma de Visualização de dados no dispositivo móvel —> Armazenamento em nuvem: sequisita os dados que foram coletados. 
+3. Armazenamento em nuvem —> Plataforma de Visualização de dados no dispositivo móvel: envia os dados coletados para a plataforma. 
+4. Plataforma de Visualização de Dados no dispositivo móvel —> Usuário: apresenta em forma de gráficos os dados coletados.
 
 - Trecho de código que permite este fluxo: 
 
@@ -1340,7 +1340,7 @@ void publicarUbidots(float ax, int y, int dx, int ex, int z) {
 
 <div align= "center">
 
- <p> Figura X - Diagrama de Sequencia sobre a Visualização de dados coletados (versão dispositivo móvel) </p>
+ <p> Figura X - Diagrama de Sequência sobre a Visualização de Dados Coletados (versão dispositivo móvel) </p>
 
  ![Diagrama 2](<Diagrama de sequência 1 e 2.png>)
 
@@ -1349,14 +1349,14 @@ void publicarUbidots(float ax, int y, int dx, int ex, int z) {
 
 <br>
 
-###### Diagrama 3: Publicação de dados via MQTT
+###### Diagrama 3: Publicação de Dados via MQTT
 
 - Descrição do fluxo por trás da publicação via protocolo MQTT dos dados coletados:
 
-1. Cartão SD —> ESP32: Após identificar a conexão com rede Wi-Fi, o microcontrolador recolhe os dados coletados durante o teste que foram armazenados no Cartão SD.  
-2. Microcontroladores ESP32 —> Broker MQTT: Publicar os dados via MQTT. 
-3. Broker MQTT —> Armazenamento em nuvem: Armazena os dados coletados em teste. 
-4. Armazenamento em nuvem —> Plataforma de visualização de dados: Após armazenar os dados, os dados são enviados para a plataforma de visualização graças a requisição.
+1. Cartão SD —> ESP32: após identificar a conexão com rede Wi-Fi, o microcontrolador recolhe os dados coletados durante o teste que foram armazenados no Cartão SD.  
+2. Microcontroladores ESP32 —> Broker MQTT: publicar os dados via MQTT. 
+3. Broker MQTT —> Armazenamento em nuvem: armazena os dados coletados em teste. 
+4. Armazenamento em nuvem —> Plataforma de visualização de dados: após armazenar os dados, os dados são enviados para a plataforma de visualização graças a requisição.
 
 - Trecho de código que permite este fluxo: 
 
@@ -1539,7 +1539,7 @@ String pegarCsvMaisRecente() {
 
 <div align= "center">
 
- <p> Figura X - Diagrama de Sequencia Sobre a Publicação de dados via MQTT. 
+ <p> Figura X - Diagrama de Sequência Sobre a Publicação de dados via MQTT. 
 
  ![Diagrama 3](<Diagrama de sequência_3.png>)
 
@@ -1548,14 +1548,14 @@ String pegarCsvMaisRecente() {
 
 <br>
 
-###### Diagrama 4: Armazenamento dos dados no Cartão SD
+###### Diagrama 4: Armazenamento dos Dados no Cartão SD
 
 - Descrição do fluxo por trás do armazenamento dos dados coletados:
 
-1. Sensores (Acelerômetro e Piezoelétrico) —> Microcontrolador (ESP32): Capturar os dados e enviar para o microcontrolador durante o teste. 
-2. ESP32 —> Cartão SD: Ao capturar os dados de ruídos mecânicos e não identificar conexão com rede Wi-Fi, o microcontrolador armazena temporariamente os dados no cartão de memória. 
-3. Cartão SD —> ESP32: Ao identificar conexão com rede Wi-Fi, o ESP32 recapturar os dados armazenados no cartão SD.
-4. ESP32 —> Plataforma em nuvem: Após recapturar os dados, o ESP32 armazena os dados na plataforma em nuvem.
+1. Sensores (Acelerômetro e Piezoelétrico) —> Microcontrolador (ESP32): capturar os dados e enviar para o microcontrolador durante o teste. 
+2. ESP32 —> Cartão SD: ao capturar os dados de ruídos mecânicos e não identificar conexão com rede Wi-Fi, o microcontrolador armazena temporariamente os dados no cartão de memória. 
+3. Cartão SD —> ESP32: ao identificar conexão com rede Wi-Fi, o ESP32 recapturar os dados armazenados no cartão SD.
+4. ESP32 —> Plataforma em nuvem: após recapturar os dados, o ESP32 armazena os dados na plataforma em nuvem.
 
 - Trecho de código que permite este fluxo: 
 
@@ -1782,12 +1782,12 @@ String pegarCsvMaisRecente() {
 
 <br>
 
-###### Diagrama 5: Inicialização do teste e seleção de teste
+###### Diagrama 5: Inicialização do Teste e Seleção de Teste
 
 - Descrição do fluxo por trás da inicialização do teste:
 
-1. O usuário seleciona o botão de iniciar o teste —> O LED vermelho é ligado: O LED vermelho é ligado para indicar que a solução está pronta para a seleção de pista e inicialização do teste. 
-2. LED vermelho ligado —> O usuário selecionao o botão de trocar de pista: O usuário seleciona o botão de troca de pista após acionar o botão de iniciar teste. 
+1. O usuário seleciona o botão de iniciar o teste —> O LED vermelho é ligado: o LED vermelho é ligado para indicar que a solução está pronta para a seleção de pista e inicialização do teste. 
+2. LED vermelho ligado —> O usuário selecionao o botão de trocar de pista: o usuário seleciona o botão de troca de pista após acionar o botão de iniciar teste. 
 3. O usuário seleciona o botão de troca de pista e acha a pista de acordo com o teste a ser executado —> O usuário seleciona o botão de seleção de pista. 
 4. Os dados da pista são enviados para o ESP32 —> Plataforma de armazenamento em nuvem.
 
