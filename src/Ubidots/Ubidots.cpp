@@ -14,6 +14,8 @@ const char *VARIABLE_LABEL2 = "piezoeletricoY";
 const char *VARIABLE_LABEL3 = "piezoeletricoXdir";
 const char *VARIABLE_LABEL4 = "piezoeletricoXesq";
 const char *VARIABLE_LABEL5 = "piezoeletricoZ";
+const char *VARIABLE_LABEL6 = "acelerometro_y";
+const char *VARIABLE_LABEL7 = "acelerometro_z";
 const char *CLIENT_ID = "mari";
 
 //Criando uma instância da classe Ubidots.
@@ -43,7 +45,7 @@ void iniciarUbidots() {
 }
 
 //Função para publicar os dados dos sensores no Ubidots.
-void publicarUbidots(float ax, int y, int dx, int ex, int z) {
+void publicarUbidots(float ax, int y, int dx, int ex, int z, float ay, float az) {
     //Se o Ubidots não está conectado, ele é forçado a se reconectar.
     if (!ubidots.connected()){
         ubidots.reconnect();
@@ -56,9 +58,13 @@ void publicarUbidots(float ax, int y, int dx, int ex, int z) {
         ubidots.add(VARIABLE_LABEL3, dx);
         ubidots.add(VARIABLE_LABEL4, ex);
         ubidots.add(VARIABLE_LABEL5, z);
+        ubidots.add(VARIABLE_LABEL6, ay);
+        ubidots.add(VARIABLE_LABEL7, az);
+
         ubidots.publish(DEVICE_LABEL);
         temporizadorParaPublicacao = millis();
     }
+
 }
 
 //Função para manter a comunicação com o Ubidots via MQTT de forma contínua.

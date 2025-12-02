@@ -70,9 +70,8 @@ void iniciarArquivoCsv(){
     File arquivoNovo = SD.open(nomeDoArquivo, FILE_WRITE);
 
     if(arquivoNovo){
-        arquivoNovo.println("acelerometro_x,piezo_y,piezo_xdir,piezo_xesq,piezo_z");
+        arquivoNovo.println("aceleracao_x,piezo_y,piezo_xdir,piezo_xesq,piezo_z,aceleracao_y,aceleracao_z");
         arquivoNovo.close();
-
         Serial.println("Arquivo que foi criado: ");
         Serial.println(nomeDoArquivo);
     }else{
@@ -82,7 +81,7 @@ void iniciarArquivoCsv(){
 
 
 //Função para gravar dados dos sensores no .csv
-void gravarLinhaNoCsv(float ax, int y, int dx, int ex, int z){
+void gravarLinhaNoCsv(float ax, int y, int dx, int ex, int z, float ay, float az){
     if(nomeDoArquivo == ""){
         return;
     }
@@ -98,7 +97,10 @@ void gravarLinhaNoCsv(float ax, int y, int dx, int ex, int z){
         arquivo.print(ex);
         arquivo.print(",");
         arquivo.print(z);
-        arquivo.println();
+        arquivo.print(",");
+        arquivo.print(ay);
+        arquivo.print(",");
+        arquivo.println(az);
         arquivo.close();
     }else{
         Serial.println("O arquivo não existe, meu caro dev!");
@@ -177,18 +179,22 @@ bool enviarArquivoParaUbidots(String nome) {
             continue;
         }
 
-        int p1 = linha.indexOf(',');
+         int p1 = linha.indexOf(',');
         int p2 = linha.indexOf(',', p1 + 1);
         int p3 = linha.indexOf(',', p2 + 1);
         int p4 = linha.indexOf(',', p3 + 1);
+        int p5 = linha.indexOf(',', p4 + 1);
+        int p6 = linha.indexOf(',', p5 + 1);
 
         float ax = linha.substring(0, p1).toFloat();
-        int y   = linha.substring(p1 + 1, p2).toInt();
-        int dx  = linha.substring(p2 + 1, p3).toInt();
-        int ex  = linha.substring(p3 + 1, p4).toInt();
-        int z   = linha.substring(p4 + 1).toInt();
+        int y = linha.substring(p1 + 1, p2).toInt();
+        int dx = linha.substring(p2 + 1, p3).toInt();
+        int ex = linha.substring(p3 + 1, p4).toInt();
+        int z  = linha.substring(p4 + 1, p5).toInt();
+        float ay = linha.substring(p5 + 1, p6).toFloat();
+        float az = linha.substring(p6 + 1).toFloat();
 
-        publicarUbidots(ax, y, dx, ex, z);
+        publicarUbidots(ax, y, dx, ex, z, ay, az);
         delay(100);
     }
 

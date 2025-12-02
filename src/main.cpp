@@ -101,6 +101,8 @@ void loop() {
 
     //Lendo os sensores.
     float ax = acelerometroUsadoNoMainCpp.lerAceleracaoNoEixoX();
+    float ay = acelerometroUsadoNoMainCpp.lerAceleracaoNoEixoY();
+    float az = acelerometroUsadoNoMainCpp.lerAceleracaoNoEixoZ();
     int y = lerPiezoY();
     int dx = lerPiezoXdir();
     int ex = lerPiezoXesq();
@@ -110,11 +112,11 @@ void loop() {
     atualizarLCD(ax, y);
 
     //Gravando no SD.
-    gravarLinhaNoCsv(ax, y, dx, ex, z);
+    gravarLinhaNoCsv(ax, y, dx, ex, z, ay, az);
 
     //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).
     if(WiFi.status() == WL_CONNECTED){
-        publicarUbidots(ax, y, dx, ex, z);
+        publicarUbidots(ax, y, dx, ex, z, ay, az);
     }
 }
 
