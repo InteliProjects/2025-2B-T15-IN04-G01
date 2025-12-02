@@ -4,7 +4,7 @@
 //DECLARAR função para verificar inicialização do cartão SD, para gravar dados e marcar .csv antigos como enviados (seu backup fica no cartão SD).
 bool initSD();
 void iniciarArquivoCsv();
-void gravarLinhaNoCsv(float ax, int y, int dx, int ex, int z);
+void gravarLinhaNoCsv(float ax, float piezo, float ay, float az);
 bool existeArquivoParaEnviar();
 String pegarNomeCsv();
 bool enviarArquivoParaUbidots(String nome);

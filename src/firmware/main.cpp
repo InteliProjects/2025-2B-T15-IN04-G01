@@ -18,7 +18,7 @@ unsigned long ultimaVerificacao = 0;
 //Configurações iniciais.
 void setup() {
     Serial.begin(115200);
-    iniciarLed();
+    led.iniciarLed();
     iniciarLCD();
     acelerometroUsadoNoMainCpp.iniciarAcelerometro();
     iniciarPiezo();
@@ -93,7 +93,7 @@ void loop() {
     }
 
     //Durante o teste.
-    ligarLed();
+    led.ligarLed();
     selecionarPista();
     if (!pistaEscolhida()){
         return;
@@ -101,20 +101,19 @@ void loop() {
 
     //Lendo os sensores.
     float ax = acelerometroUsadoNoMainCpp.lerAceleracaoNoEixoX();
-    int y = lerPiezoY();
-    int dx = lerPiezoXdir();
-    int ex = lerPiezoXesq();
-    int z = lerPiezoZ();
+    float ay = acelerometroUsadoNoMainCpp.lerAceleracaoNoEixoY();
+    float az = acelerometroUsadoNoMainCpp.lerAceleracaoNoEixoZ();
+    float piezo = lerPiezo();
 
     //Atualizando LCD.
-    atualizarLCD(ax, y);
+    atualizarLCD(ax, piezo);
 
     //Gravando no SD.
-    gravarLinhaNoCsv(ax, y, dx, ex, z);
+    gravarLinhaNoCsv(ax, piezo, ay, az);
 
     //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).
     if(WiFi.status() == WL_CONNECTED){
-        publicarUbidots(ax, y, dx, ex, z);
+        publicarUbidots(ax, piezo, ay, az);
     }
 }
 

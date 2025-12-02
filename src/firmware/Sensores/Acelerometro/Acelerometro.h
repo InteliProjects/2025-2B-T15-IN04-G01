@@ -15,4 +15,5 @@ public:
     float lerAceleracaoNoEixoZ();
 };
 
+//Indicando que existe uma instância externa da classe Acelerometro.
 extern Acelerometro acelerometroUsadoNoMainCpp;

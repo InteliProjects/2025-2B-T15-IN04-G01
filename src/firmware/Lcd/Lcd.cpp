@@ -1,9 +1,9 @@
 #include "Lcd.h"
 #include <Arduino.h>
-#include "Led/Led.h"
+#include "../Led/Led.h"
 
 //Instanciando o lcd.
-LiquidCrystal_I2C lcd(0x27, 20, 4);
+LiquidCrystal_I2C lcd(0x27, 16, 2);
 
 //Variáveis de controle para a escolha das pistas para o teste
 bool _teste = false;
@@ -21,10 +21,16 @@ const unsigned long debounce = 300;
 
 //Função para inicializar o display lcd.
 void iniciarLCD() {
+    //Iniciando lcd, ligando sua luz de fundo e limpando seu visor.
     lcd.init();
     lcd.backlight();
     lcd.clear();
+
+    //Posicionando o texto inicial no LCD.
+    lcd.setCursor(0,0); 
     lcd.print("Clique no botao");
+    lcd.setCursor(0,1); 
+    lcd.print("iniciar");
 
     //Configurando os botões para entrada.
     pinMode(botaoSelecionaPista, INPUT_PULLUP);
@@ -44,14 +50,14 @@ void gerenciarBotaoTeste() {
              //Reinicia a pista ao iniciar um novo teste.
              _pistaEscolhida = false;
              _tipoPista = 0;
-             desligarLed();
+             led.desligarLed();
              lcd.print("Teste iniciado!");
         }else{
             lcd.print("Teste finalizado!");
             lcd.setCursor(0,1);
             lcd.print("Salvo no cartao");
             _pistaEscolhida = false;
-            desligarLed();
+            led.desligarLed();
         }
 
         ultimoMomentoEmQueOBotaoFoiApertado = millis();
@@ -71,16 +77,35 @@ void selecionarPista() {
     }
 
     //Configurações do LCD para mostrar a parte de seleção de pista.
-    lcd.setCursor(0,0); lcd.print("Escolha pista:");
+    lcd.setCursor(0,0); 
+    lcd.print("Escolha pista:");
     lcd.setCursor(0,1); 
-    lcd.print(_tipoPista == 0 ? "Pista lisa" : "Paralelepipedo");
+    lcd.print("                ");
+    lcd.setCursor(0,1);  
 
+    //Verificação dos tipos de pista disponíveis (conforme mencionado pelo parceiro na sprint review 3).
+    switch(_tipoPista){
+        case 0:
+            lcd.print("600 m");
+            break;
+        case 1:
+            lcd.print("20 km");
+            break;
+        case 2:
+            lcd.print("Circuito livre");
+            break;
+        default:
+            lcd.print("Nenhuma pista");
+            break;
+    }
+   
+  
     //Registrando o momento atual do botão de selecionar pista.
     unsigned long momentoAtual = millis();
 
     //Alternando os tipos de pista.
     if (!digitalRead(botaoSelecionaPista) && momentoAtual - ultimoMomentoEmQueOBotaoFoiApertado > debounce) {
-        _tipoPista ^= 1;
+        _tipoPista = (_tipoPista + 1) % 3;
         ultimoMomentoEmQueOBotaoFoiApertado = momentoAtual;
     }
 
@@ -108,6 +133,7 @@ void atualizarLCD(float ax, int vib) {
     static unsigned long ultimoMomentoAtualizacao = 0;  
     unsigned long agora = millis();
 
+    //Se a pista foi escolhida, os dados de aceleração no eixo x e de vibração do piezo vão sendo atualizados no display a cada 500 ms.
     if (_pistaEscolhida && (agora - ultimoMomentoAtualizacao) > 500) {
         lcd.setCursor(0,0);
         lcd.print("Ac(x): "); 
