@@ -21,10 +21,16 @@ const unsigned long debounce = 300;
 
 //Função para inicializar o display lcd.
 void iniciarLCD() {
+    //Iniciando lcd, ligando sua luz de fundo e limpando seu visor.
     lcd.init();
     lcd.backlight();
     lcd.clear();
+
+    //Posicionando o texto inicial no LCD.
+    lcd.setCursor(0,0); 
     lcd.print("Clique no botao");
+    lcd.setCursor(0,1); 
+    lcd.print("iniciar");
 
     //Configurando os botões para entrada.
     pinMode(botaoSelecionaPista, INPUT_PULLUP);
@@ -127,6 +133,7 @@ void atualizarLCD(float ax, int vib) {
     static unsigned long ultimoMomentoAtualizacao = 0;  
     unsigned long agora = millis();
 
+    //Se a pista foi escolhida, os dados de aceleração no eixo x e de vibração do piezo vão sendo atualizados no display a cada 500 ms.
     if (_pistaEscolhida && (agora - ultimoMomentoAtualizacao) > 500) {
         lcd.setCursor(0,0);
         lcd.print("Ac(x): "); 
