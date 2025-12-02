@@ -4,15 +4,24 @@
 //Pino do LED.
 const uint8_t pinoLed = 17;
 
+//Instância do led para ser usada no main.cpp
+Led led(pinoLed);
+
 //DEFINIR as funções declaradas no arquivo Led.h
-void iniciarLed() {
-    pinMode(pinoLed, OUTPUT);
+//Chamando o método construtor da classe Led.
+Led::Led(int led){
+    _led = led;
 }
 
-void ligarLed() {
-    digitalWrite(pinoLed, HIGH);
+//Iniciando o led.
+void Led::iniciarLed() {
+    pinMode(_led, OUTPUT);
 }
 
-void desligarLed() {
-    digitalWrite(pinoLed, LOW);
+void Led::ligarLed() {
+    digitalWrite(_led, HIGH);
+}
+
+void Led::desligarLed() {
+    digitalWrite(_led, LOW);
 }
