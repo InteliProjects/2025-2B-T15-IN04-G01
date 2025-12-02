@@ -7,8 +7,8 @@ const char* WIFI_SSID = "Inteli.Iot";
 const char* WIFI_PASS = "XXXXXXXXXXXXXXXXX";
 
 //Configurações específicas do dispositivo que o grupo criou no Ubidots.
-const char *UBIDOTS_TOKEN = "BBUS-53xx3e83G1HBu0ljGUMCVANSHoFfnC";
-const char *DEVICE_LABEL = "esp32_t15_G1";
+const char *UBIDOTS_TOKEN = "BBUS-EexT5ssIh7ERLarUqaqF6BCm0O675z";
+const char *DEVICE_LABEL = "g1_t15_barbegazi";
 const char *VARIABLE_LABEL1 = "acelerometro_x";
 const char *VARIABLE_LABEL2 = "piezoeletrico";
 const char *VARIABLE_LABEL3 = "acelerometro_y";
