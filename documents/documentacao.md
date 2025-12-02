@@ -1242,10 +1242,10 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 - Descrição do fluxo de visualização de dados coletados:
 
-1. Usuário (Engenheiro de Simulação) —> Plataforma de Visualização de Dados (Ubidots): solicita a atualização dos dados coletados.
-2. Plataforma de Visualização de Dados —> Armazenamento em nuvem (Ubidots): requisita os dados mais recentes. 
-3. Armazenamento em nuvem —> Plataforma de Visualização de dados: envia os dados mais recentes para a plataforma. 
-4. Plataforma de Visualização de Dados (Ubidots )—> Usuário (Engenheiro de Simulação): apresenta, em forma de gráfico, os dados coletados.
+1. Usuário (Engenheiro de Simulação) -—> Plataforma de Visualização de Dados (Ubidots): solicita a atualização dos dados coletados.
+2. Plataforma de Visualização de Dados -—> Armazenamento em nuvem (Ubidots): requisita os dados mais recentes. 
+3. Armazenamento em Nuvem (Ubidots) -—> Plataforma de Visualização de dados (Ubidots): envia os dados mais recentes para a plataforma. 
+4. Plataforma de Visualização de Dados (Ubidots) -—> Usuário (Engenheiro de Simulação): apresenta, em forma de gráfico, os dados coletados.
 
 - Trecho do código implementado:
  
