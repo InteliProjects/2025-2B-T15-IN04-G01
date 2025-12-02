@@ -1297,6 +1297,8 @@ void publicarUbidots(float ax, int y, int dx, int ex, int z) {
 
 ###### Diagrama 2: Utilização do Sistema na Visão do Piloto de Teste
 
+&ensp; Este fluxo representa a interação física da solução, abrangendo as interações homem-máquina (botões, LED, e etc.), além da lógica de contingência (armazenamento no cartão SD). 
+
 - Descrição do fluxo de utilização do sistemas na visão do usuário piloto de teste:
 
 1. Usuário (Piloto de Teste) -—> Painel: pressiona o botão de inicializar (botão 1) o protótipo. 
