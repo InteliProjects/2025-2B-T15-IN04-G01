@@ -3,7 +3,7 @@
 #include "Led/Led.h"
 
 //Instanciando o lcd.
-LiquidCrystal_I2C lcd(0x27, 20, 4);
+LiquidCrystal_I2C lcd(0x27, 16, 2);
 
 //Variáveis de controle para a escolha das pistas para o teste
 bool _teste = false;
@@ -71,16 +71,35 @@ void selecionarPista() {
     }
 
     //Configurações do LCD para mostrar a parte de seleção de pista.
-    lcd.setCursor(0,0); lcd.print("Escolha pista:");
+    lcd.setCursor(0,0); 
+    lcd.print("Escolha pista:");
     lcd.setCursor(0,1); 
-    lcd.print(_tipoPista == 0 ? "Pista lisa" : "Paralelepipedo");
+    lcd.print("                ");
+    lcd.setCursor(0,1);  
 
+    //Verificação dos tipos de pista disponíveis (conforme mencionado pelo parceiro na sprint review 3).
+    switch(_tipoPista){
+        case 0:
+            lcd.print("600 m");
+            break;
+        case 1:
+            lcd.print("20 km");
+            break;
+        case 2:
+            lcd.print("Circuito livre");
+            break;
+        default:
+            lcd.print("Nenhuma pista");
+            break;
+    }
+   
+  
     //Registrando o momento atual do botão de selecionar pista.
     unsigned long momentoAtual = millis();
 
     //Alternando os tipos de pista.
     if (!digitalRead(botaoSelecionaPista) && momentoAtual - ultimoMomentoEmQueOBotaoFoiApertado > debounce) {
-        _tipoPista ^= 1;
+        _tipoPista = (_tipoPista + 1) % 3;
         ultimoMomentoEmQueOBotaoFoiApertado = momentoAtual;
     }
 
