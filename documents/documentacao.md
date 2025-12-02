@@ -1286,12 +1286,12 @@ void publicarUbidots(float ax, int y, int dx, int ex, int z) {
 
 <div align= "center">
 
- <p> Figura X - Diagrama de Sêquencia sobre a Visualização de Dados Coletados (versão desktop/notebook) </p>
+ <p> Figura X - Diagrama de Sêquencia sobre a Visualização de Dados Coletados </p>
 
- ![Diagrama 1](<Diagrama de sequência 1 e 2.png>)
+ ![Diagrama de Sequência 1](<../assets/DS - 1.png>)
 
  <p> Fonte: material produzido pelos autores (2025). </p>
- </div>
+</div>
 
 ###### Diagrama 2: Utilização do Sistema na Visão do Piloto de Teste
 
@@ -1328,10 +1328,10 @@ void publicarUbidots(float ax, int y, int dx, int ex, int z) {
 
  <p> Figura X - Diagrama de Sequência Sobre a Utilização do Sistema na Visão do Piloto de Teste </p>
 
- ![Diagrama 2](<Diagrama de sequência 1 e 2.png>)
+ ![Diagrama de Sequência 2](<../assets/DS - 2.png>)
 
  <p> Fonte: material produzido pelos autores (2025). </p> 
- </div>
+</div>
 
 <br>
 
