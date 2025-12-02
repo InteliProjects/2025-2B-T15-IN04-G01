@@ -1278,15 +1278,15 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 - Etapas: 
 
 1. Verificar se os dados dos sensores aparecem no visor LCD.
-2. Selecionar o botão de finalizar o teste
+2. Selecionar o botão de finalizar o teste.
 
 - Resumo do teste: 
 
-&ensp; Todos os quatro participantes do teste consiguiram concluir a segunda tarefa, apesar de não conseguirem finalizar o teste por conta da falta de sinalização de qual botão possuia esta funcionalidade. Assim como na conclusão da primeira tarefa, esta sinalização sobre funcionalidade do botão será implementada no case da solução. 
+&ensp; Todos os quatro participantes do teste consiguiram concluir a segunda tarefa, apesar de não conseguirem finalizar o teste por conta da falta de sinalização de qual botão possuía esta funcionalidade. Assim como na conclusão da primeira tarefa, esta sinalização sobre funcionalidade do botão será implementada no case da solução. 
 
 ###### Tarefa 3: Analise de dados coletados 
 
-- Descrição: Suponha que você é o engenheiro de simulação do time da Renault  responsável pelas simulações "e-line"  e quer analisar os resultados dos testes realizados pelo piloto de teste. Utilize do sistema de visualização de dados para observar o que foi coletado pela solução.
+- Descrição: Suponha que você é o engenheiro de simulação do time da Renault responsável pelas simulações "e-line" e quer analisar os resultados dos testes realizados pelo piloto de teste. Utilize do sistema de visualização de dados para observar o que foi coletado pela solução.
 
 - Etapas: 
 
@@ -1297,7 +1297,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 - Resumo do teste: 
 
-&ensp; Esta tarefa se diz respeito a persona do (a)engenheiro (a) de simulação, onde ele acessa os dados coletados pelos sensores por meio da plataforma Ubidots. Todos os nossos participantes conseguiram visualizar bem os gráficos gerados, chegando a conclusões do que os dados coletados poderiam estar falando ao engenheiro de simulação (ex. Presença de ruídos quando o carro acelera muito). 
+&ensp; Esta tarefa se diz respeito a persona do(a) engenheiro(a) de simulação, onde ele acessa os dados coletados pelos sensores por meio da plataforma Ubidots. Todos os nossos participantes conseguiram visualizar bem os gráficos gerados, chegando a conclusões do que os dados coletados poderiam estar falando ao engenheiro de simulação (ex. Presença de ruídos quando o carro acelera muito). 
 
 ###### Tarefa 4: Exportar os dados 
 
@@ -1306,13 +1306,13 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 - Etapas: 
 
 1. Acesse um dos gráficos disponíveis na plataforma. 
-2. Encontre a opção de exportar os dados
-3. Exporte os dados do gráfico em xlsx
+2. Encontre a opção de exportar os dados.
+3. Exporte os dados do gráfico em .xlsx.
 4. Verifique se os dados foram exportados corretamente.
 
 - Resumo do teste: 
 
-&ensp; Esta tarefa se diz respeito a persona do (a)engenheiro (a) de simulação, onde ele exporta os dados coletados para alimentar a ferramenta de simulação de Squeak and Rattle. Durante a execução desta tarefa, apenas uma pessoa conseguiu concluir concluir a tarefa sem problemas, enquanto duas pessoas enfrentaram dificuldades como a confirmação da exportação do arquivo (quando pedido para o envio dos dados para o emal) e uma pessoa não conseguiu identificar onde a opção de exportação do arquivo estava localizada. Desta forma, concluímos que será necessário adicionar uma seção ao manual onde indicamos como realizar tal ação. 
+&ensp; Esta tarefa se diz respeito a persona do(a) engenheiro(a) de simulação, onde ele exporta os dados coletados para alimentar a ferramenta de simulação de Squeak and Rattle. Durante a execução desta tarefa, apenas uma pessoa conseguiu concluir concluir a tarefa sem problemas, enquanto duas pessoas enfrentaram dificuldades como a confirmação da exportação do arquivo (quando pedido para o envio dos dados para o emal) e uma pessoa não conseguiu identificar onde a opção de exportação do arquivo estava localizada. Desta forma, concluímos que será necessário adicionar uma seção ao manual onde indicamos como realizar tal ação. 
 
 ###### Conclusão do teste de guerrilha
 
