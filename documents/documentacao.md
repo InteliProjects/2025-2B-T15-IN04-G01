@@ -1551,6 +1551,8 @@ int lerPiezo(){
 
 ```.c++
 
+// Arquivo CartaoSD.cpp (Dentro de src/firmware/CartaoSD) 
+
 bool initSD() {
     //Pino CS do módulo SD.
     const uint32_t CS = 5;
@@ -1771,7 +1773,76 @@ String pegarCsvMaisRecente() {
 
 ```
 
+&ensp; A seguir temos o código que permite a entrega dos dados coletados ao servidor de software Ubidots: 
 
+``` .c++
+
+// Arquivo Ubidots.cpp (Dentro de src/firmware/Ubidots)
+
+//Credenciais de rede (WI-FI).
+const char* WIFI_SSID = "Inteli.Iot";
+const char* WIFI_PASS = "XXXXXXXXXXXXXXXXX";
+
+//Configurações específicas do dispositivo que o grupo criou no Ubidots.
+const char *UBIDOTS_TOKEN = "BBUS-EexT5ssIh7ERLarUqaqF6BCm0O675z";
+const char *DEVICE_LABEL = "g1_t15_barbegazi";
+const char *VARIABLE_LABEL1 = "acelerometro_x";
+const char *VARIABLE_LABEL2 = "piezoeletrico";
+const char *VARIABLE_LABEL3 = "acelerometro_y";
+const char *VARIABLE_LABEL4 = "acelerometro_z";
+const char *CLIENT_ID = "mari";
+
+//Criando uma instância da classe Ubidots.
+Ubidots ubidots(UBIDOTS_TOKEN, CLIENT_ID);
+
+//Variáveis de controle para a publicação dos dados dos sensores no Ubidots.
+unsigned long temporizadorParaPublicacao = 0;
+const int FREQUENCIA_DE_PUBLICACAO = 3000;
+
+//Função padrão do Ubidots para realizar a comunicação via MQTT.
+void callback(char *topico, byte *dadosSensores, unsigned int tamanhoDados) {
+    Serial.print("Mensagem [");
+    Serial.print(topico);
+    Serial.print("] ");
+    for (int i = 0; i < tamanhoDados; i++) {
+        Serial.print((char)dadosSensores[i]);
+    }
+    Serial.println();
+}
+
+//Função para inicializar o Ubidots.
+void iniciarUbidots() {
+    ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+    ubidots.setCallback(callback);
+    ubidots.setup();
+    ubidots.reconnect();
+}
+
+//Função para publicar os dados dos sensores no Ubidots.
+void publicarUbidots(float ax, float piezo, float ay, float az) {
+    //Se o Ubidots não está conectado, ele é forçado a se reconectar.
+    if (!ubidots.connected()){
+        ubidots.reconnect();
+    }
+
+    //Se o intervalo de publicação de dados já passou, basicamente é iniciada uma nova publicação.
+    if (millis() - temporizadorParaPublicacao > FREQUENCIA_DE_PUBLICACAO) {
+        ubidots.add(VARIABLE_LABEL1, ax);
+        ubidots.add(VARIABLE_LABEL2, piezo);
+        ubidots.add(VARIABLE_LABEL3, ay);
+        ubidots.add(VARIABLE_LABEL4, az);
+
+        ubidots.publish(DEVICE_LABEL);
+        temporizadorParaPublicacao = millis();
+    }
+
+}
+
+//Função para manter a comunicação com o Ubidots via MQTT de forma contínua.
+void ubidotsLoop() {
+    ubidots.loop()
+
+```
 
 - Diagrama de sequência UML deste fluxo de visualização de dados, desta vez para usuário que acessão por meio de dispositivo móvel:
 
