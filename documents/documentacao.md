@@ -1498,7 +1498,7 @@ class Led{
 
 ``` .c++
 
-// Arquivo acelerometro.cpp (Dentro da pasta src/firmware)
+// Arquivo acelerometro.cpp (Dentro da pasta src/firmware/Sensores/Acelerometro)
 
 //Inicializando o acelerômetro.
 void Acelerometro::iniciarAcelerometro(){
@@ -1524,6 +1524,25 @@ float Acelerometro::lerAceleracaoNoEixoZ(){
     sensors_event_t a, g, temp;
     acelerometro.getEvent(&a, &g, &temp);
     return fabs(a.acceleration.z);
+}
+
+```
+
+``` .c++
+
+// Arquivo piezoeletrico.cpp (Dentro da pasta src/firmware/Sensores/Piezoeletrico)
+
+//Portas do piezoelétrico.
+const uint8_t pinoPiezo = 34;
+
+//Inicializando piezoelétrico.
+void iniciarPiezo() {
+    pinMode(pinoPiezo, INPUT);
+}
+
+//Função para a leitura do piezo.
+int lerPiezo(){ 
+    return analogRead(pinoPiezo); 
 }
 
 ```
