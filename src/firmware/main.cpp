@@ -15,6 +15,9 @@ bool testeEmExecucaoAnterior = false;
 bool modoEnvioAtivo = false; 
 unsigned long ultimaVerificacao = 0;
 
+//Variável de controle para verificar se o .csv foi criado.
+bool csvCriado = false;
+
 //Configurações iniciais.
 void setup() {
     Serial.begin(115200);
@@ -80,7 +83,7 @@ void loop() {
     //Detectando se o teste foi iniciado.
     if (testeAgora && !testeEmExecucaoAnterior) {
         Serial.println("Novo teste detectado. Criando CSV...");
-        iniciarArquivoCsv(); 
+        csvCriado = false;
     }
 
     //Detectando fim do teste.
@@ -105,6 +108,13 @@ void loop() {
     selecionarPista();
     if (!pistaEscolhida()){
         return;
+    }
+
+    //Se a pista foi escolhida, mas não há .csv criado, é criado um .csv
+    if (pistaEscolhida() && !csvCriado) {
+        Serial.println("Pista confirmada. Criando CSV...");
+        iniciarArquivoCsv();
+        csvCriado = true;
     }
 
     //Lendo os sensores.

@@ -128,6 +128,20 @@ int tipoDePista() {
     return _tipoPista; 
 }
 
+//Função para retornar o nome da pista.
+String obterNomePista() {
+    switch (_tipoPista) {
+        case 0:
+            return "600 m";
+        case 1:
+            return "20 km";
+        case 2:
+            return "Circuito livre";
+        default:
+            return "Nenhuma pista encontrada, meu caro dev!";
+    }
+}
+
 //Função para atualizar o LCD.
 void atualizarLCD(float ax, int vib) {
     static unsigned long ultimoMomentoAtualizacao = 0;  

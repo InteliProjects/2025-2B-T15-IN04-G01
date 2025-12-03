@@ -3,8 +3,8 @@
 #include <Arduino.h>
 
 //Credenciais de rede (WI-FI).
-const char* WIFI_SSID = "Familia Lima-2.4G";
-const char* WIFI_PASS = "10032007";
+const char* WIFI_SSID = "Inteli.Iot";
+const char* WIFI_PASS = "XXXXXXXXXXXXXXX";
 
 //Configurações específicas do dispositivo que o grupo criou no Ubidots.
 const char *UBIDOTS_TOKEN = "BBUS-EexT5ssIh7ERLarUqaqF6BCm0O675z";
@@ -44,7 +44,6 @@ void iniciarUbidots() {
     if(WiFi.status() != WL_CONNECTED && millis() - inicioTemporizadorMillis < 1000){
         Serial.print(".");
         delay(200);
-        Serial.println("Não conectado ao WI-FI. Mantendo arquivos no SD!");
     }
 
     ubidots.setCallback(callback);

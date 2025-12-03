@@ -9,3 +9,4 @@ bool testeAtivo();
 void selecionarPista();
 bool pistaEscolhida();
 int tipoDePista();
+String obterNomePista();

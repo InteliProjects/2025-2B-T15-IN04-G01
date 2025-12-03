@@ -3,6 +3,7 @@
 #include <SPI.h>
 #include <Arduino.h>
 #include "../Ubidots/Ubidots.h"
+#include "../Lcd/Lcd.h"
 
 //Variável para guardar o nome do arquivo .csv
 String nomeDoArquivo = "";
@@ -71,6 +72,9 @@ void iniciarArquivoCsv(){
     File arquivoNovo = SD.open(nomeDoArquivo, FILE_WRITE);
 
     if(arquivoNovo){
+        String pista = "Pista: " + obterNomePista();
+        arquivoNovo.println(pista);
+
         arquivoNovo.println("aceleracao_x,piezo,aceleracao_y,aceleracao_z");
         arquivoNovo.close();
         Serial.println("Arquivo que foi criado: ");
