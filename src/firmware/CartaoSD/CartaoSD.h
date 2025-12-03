@@ -1,7 +1,7 @@
 #pragma once
 #include <Arduino.h>
 
-//DECLARAR função para verificar inicialização do cartão SD, para gravar dados e marcar .csv antigos como enviados (seu backup fica no cartão SD).
+//DECLARAR funções para verificar inicialização do cartão SD, para gravar dados e marcar .csv antigos como enviados (seu backup fica no cartão SD).
 bool initSD();
 void iniciarArquivoCsv();
 void gravarLinhaNoCsv(float ax, float piezo, float ay, float az);

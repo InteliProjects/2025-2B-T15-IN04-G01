@@ -11,6 +11,7 @@ bool initSD() {
     //Pino CS do módulo SD.
     const uint32_t CS = 5;
 
+    //Print para mostrar a inicialização do SD.
     Serial.println("Iniciando SD...");
 
     //Inicializando as portas do CLK, do MISO e do MOSI (respectivamente).
@@ -22,6 +23,7 @@ bool initSD() {
         return false;
     }
 
+    //Mostrando quando o SD inicializa corretamente.
     Serial.println("SD iniciado com sucesso, meu caro dev!");
     return true;
 }
@@ -33,10 +35,10 @@ void iniciarArquivoCsv(){
     File arquivo = root.openNextFile();
     String arquivoMaisRecente = "";
 
+    //Lógica para nomeação dos arquivos .csv de teste, verificando o mais recente (o mais recente é o que é enviado para o Ubidots).
     while(arquivo){
         if(!arquivo.isDirectory()){
             String nomeArquivo = String(arquivo.name());
-
             if(nomeArquivo.startsWith("teste") && nomeArquivo.indexOf("_dados") != -1){
                 int inicio = nomeArquivo.indexOf("teste") + 5;
                 int fim = nomeArquivo.indexOf("_dados");
@@ -50,7 +52,6 @@ void iniciarArquivoCsv(){
                 }
             }
         }
-
         File anterior = arquivo;
         arquivo = root.openNextFile();
         anterior.close();
@@ -84,9 +85,12 @@ void iniciarArquivoCsv(){
 void gravarLinhaNoCsv(float ax, float piezo, float ay, float az){
     if(nomeDoArquivo == ""){
         return;
-    }
+    } 
+
+    //Abrindo o arquivo .csv
     File arquivo = SD.open(nomeDoArquivo, FILE_APPEND);
 
+    //Se o arquivo existe, é criado um .csv com os dados dos sensores. Se não, aparece que o arquivo não existe.
     if(arquivo){
         arquivo.print(ax);
         arquivo.print(",");
@@ -104,6 +108,7 @@ void gravarLinhaNoCsv(float ax, float piezo, float ay, float az){
 
 //Função para verificar se existe o arquivo com dados para enviar posteriormente ao Ubidots.
 bool existeArquivoParaEnviar(){
+    //Abrindo a raiz dos arquivos.
     File root = SD.open("/");
     File arquivo = root.openNextFile();
     bool existeArquivo = false;

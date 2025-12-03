@@ -4,7 +4,7 @@
 
 //Credenciais de rede (WI-FI).
 const char* WIFI_SSID = "Inteli.Iot";
-const char* WIFI_PASS = "XXXXXXXXXXXXXXXXX";
+const char* WIFI_PASS = "XXXXXXXXXXXXXXXXXXXX";
 
 //Configurações específicas do dispositivo que o grupo criou no Ubidots.
 const char *UBIDOTS_TOKEN = "BBUS-EexT5ssIh7ERLarUqaqF6BCm0O675z";
@@ -36,9 +36,14 @@ void callback(char *topico, byte *dadosSensores, unsigned int tamanhoDados) {
 //Função para inicializar o Ubidots.
 void iniciarUbidots() {
     ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+
+    if(WiFi.status() != WL_CONNECTED){
+        Serial.println("Não conectado ao WI-FI. Mantendo arquivos no SD!");
+    }
+
     ubidots.setCallback(callback);
     ubidots.setup();
-    ubidots.reconnect();
+    
 }
 
 //Função para publicar os dados dos sensores no Ubidots.

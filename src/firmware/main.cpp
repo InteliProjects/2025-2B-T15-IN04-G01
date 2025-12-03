@@ -19,6 +19,7 @@ unsigned long ultimaVerificacao = 0;
 void setup() {
     Serial.begin(115200);
     ledInicioTeste.iniciarLed();
+    ledWifi.iniciarLed();
     iniciarLCD();
     acelerometroUsadoNoMainCpp.iniciarAcelerometro();
     iniciarPiezo();
@@ -29,6 +30,11 @@ void setup() {
 void loop() {
     //Mantém conexão MQTT ativa.
     ubidotsLoop();
+
+    //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).
+    if(WiFi.status() == WL_CONNECTED){
+        ledWifi.ligarLed();
+    }
 
     //Modo de envio ativo após o teste terminar.
     if (modoEnvioAtivo) {
@@ -113,6 +119,7 @@ void loop() {
 
     //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).
     if(WiFi.status() == WL_CONNECTED){
+        ledWifi.ligarLed();
         publicarUbidots(ax, piezo, ay, az);
     }
 }
