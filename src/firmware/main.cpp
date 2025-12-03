@@ -23,14 +23,11 @@ void setup() {
     iniciarLCD();
     acelerometroUsadoNoMainCpp.iniciarAcelerometro();
     iniciarPiezo();
-    iniciarUbidots();
     initSD();
+    iniciarUbidots();
 }
 
 void loop() {
-    //Mantém conexão MQTT ativa.
-    ubidotsLoop();
-
     //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).
     if(WiFi.status() == WL_CONNECTED){
         ledWifi.ligarLed();
@@ -121,6 +118,9 @@ void loop() {
     if(WiFi.status() == WL_CONNECTED){
         ledWifi.ligarLed();
         publicarUbidots(ax, piezo, ay, az);
+        
+        //Mantém conexão MQTT ativa.
+        ubidotsLoop();
     }
 }
 

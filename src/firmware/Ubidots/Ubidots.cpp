@@ -4,7 +4,7 @@
 
 //Credenciais de rede (WI-FI).
 const char* WIFI_SSID = "Inteli.Iot";
-const char* WIFI_PASS = "XXXXXXXXXXXXXXXXXXXX";
+const char* WIFI_PASS = "%(Yk(sxGMtvFEs.3";
 
 //Configurações específicas do dispositivo que o grupo criou no Ubidots.
 const char *UBIDOTS_TOKEN = "BBUS-EexT5ssIh7ERLarUqaqF6BCm0O675z";
@@ -35,19 +35,29 @@ void callback(char *topico, byte *dadosSensores, unsigned int tamanhoDados) {
 
 //Função para inicializar o Ubidots.
 void iniciarUbidots() {
-    ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+    WiFi.begin(WIFI_SSID, WIFI_PASS);
 
-    if(WiFi.status() != WL_CONNECTED){
+    //Temporizador para verificar conexão WI-FI.
+    unsigned long inicioTemporizadorMillis = millis();
+
+    //Se o WI-FI não está conectado, espera dois segundos.
+    if(WiFi.status() != WL_CONNECTED && millis() - inicioTemporizadorMillis < 1000){
+        Serial.print(".");
+        delay(200);
         Serial.println("Não conectado ao WI-FI. Mantendo arquivos no SD!");
     }
 
     ubidots.setCallback(callback);
     ubidots.setup();
-    
+    ubidots.reconnect();
 }
 
 //Função para publicar os dados dos sensores no Ubidots.
 void publicarUbidots(float ax, float piezo, float ay, float az) {
+    if(WiFi.status() != WL_CONNECTED){
+        return;
+    }
+
     //Se o Ubidots não está conectado, ele é forçado a se reconectar.
     if (!ubidots.connected()){
         ubidots.reconnect();
@@ -68,5 +78,7 @@ void publicarUbidots(float ax, float piezo, float ay, float az) {
 
 //Função para manter a comunicação com o Ubidots via MQTT de forma contínua.
 void ubidotsLoop() {
-    ubidots.loop();
+    if(WiFi.status() != WL_CONNECTED){
+        ubidots.loop();
+    }
 }
