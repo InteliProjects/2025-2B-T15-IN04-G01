@@ -990,7 +990,7 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 
 &ensp; O informativo complementa o objetivo do desenvolvimento da arquitetura da solução, demonstrando passo a passo de que forma o dispositivo funcionará e se comunicará com a plataforma de visualização de dados. Em conclusão, percebe-se a utilização deste planejamento se mostrou de suma importância para prosseguir no desenvolvimento do dispositivo da solução. 
 
-### 3.3.4. Arquitetura do Protótipo
+### 3.3.4. Arquitetura do protótipo
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, a arquitetura do protótipo IoT consiste em como um sistema será estruturado, mostrando componentes físicos (sensores, microcontroladores etc) e sua interação com as tecnologias usadas, a exemplo de banco de dados. Nesse sentido, esta seção apresenta a arquitetura do protótipo Barbegazi, demonstrando sua estrutura de funcionamento completa, desde a obtenção dos dados por meio dos sensores e seu armazenamento em um cartão de memória até seu envio via MQTT para um dashboard no Ubidots, dashboard este que é visualizado pelo usuário. Por fim, destaca-se que foram identificadas conexões com e sem fio por meio das ligações entre os componentes e as tecnologias, com o objetivo de apresentar com mais clareza ainda a forma de funcionamento do protótipo.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Primeiramente, pode-se mencionar os seguintes componentes físicos foram utilizados no que se refere à arquitetura (quadro x):
@@ -1031,6 +1031,26 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 <p align="center"> Fonte: material produzido pelos autores (2025). </p>
 <br>
 
+#### Módulo IoT
+&nbsp; &nbsp; &nbsp; &nbsp;Basicamente, esse bloco corresponde à parte embarcada do sistema. Ela contém três botões principais: para iniciar o teste, para selecionar pista e para finalizar o teste. Além disso, ela possui os sensores acelerômetro MPU6050 e piezoelétrico (o MPU6050 usa protocolo I2C) para coleta de dados de vibração e aceleração (eixos x, y e z). Há também o módulo microSD para o salvamento desses dados de forma local, o que é realizado por meio do protocolo SPI. Por fim, há três dispositivos de saída: um LED para indicar se o teste foi iniciado, um LED para indicar se há conexão WI-FI e um display LCD com módulo I2C para mostrar opções de teste em diferentes pistas e dados de aceleração e vibração.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Para reforçar, o fluxo nessa parte é o seguinte: o piloto de teste clica no botão iniciar (nesse momento, o cartão SD é inicializado e é verificado se há conexão WI-FI), depois ele deve clicar no botão de selecionar pista e, depois disso, o LCD mostra os dados de vibração e aceleração no seu visor e esses dados são armazenados no cartão de memória (independentemente se há conexão WI-FI ou não).
+
+#### Nuvem e banco de dados
+&nbsp; &nbsp; &nbsp; &nbsp;Se houver conexão com a internet DURANTE o teste, os dados são armazenados no cartão SD e vão diretamente para o Ubidots via WI-FI e broker MQTT. Caso NÃO haja internet durante o teste, os dados ficam gravados no cartão SD e, quando uma rede WI-FI for identificada, esses dados vão para o Ubidots via WI-FI e broker MQTT.
+
+#### Dashboard
+&nbsp; &nbsp; &nbsp; &nbsp;Após o envio dos dados ao broker MQTT do Ubidots, eles são mandados e mostrados em um dashboard (conforme a figura 24).
+
+<p align="center"> Figura 24 - Dashboard do Barbegazi no Ubidots</p>
+   <img src="../assets/dashboard.png" alt = "Dashboard">
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
+<br>
+
+#### Usuários
+&nbsp; &nbsp; &nbsp; &nbsp;Os usuários finais podem visualizar os dados por meio de dispositivos mobile, desktop ou híbrido, basta ter acesso ao dashboard criado no Ubidots.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Por fim, este é o link para o vídeo demonstrativo da arquitetura do protótipo: 
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
