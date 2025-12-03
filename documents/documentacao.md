@@ -993,26 +993,42 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 ### 3.3.4. Arquitetura do Protótipo
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, a arquitetura do protótipo IoT consiste em como um sistema será estruturado, mostrando componentes físicos (sensores, microcontroladores etc) e sua interação com as tecnologias usadas, a exemplo de banco de dados. Nesse sentido, esta seção apresenta a arquitetura do protótipo Barbegazi, demonstrando sua estrutura de funcionamento completa, desde a obtenção dos dados por meio dos sensores e seu armazenamento em um cartão de memória até seu envio via MQTT para um dashboard no Ubidots, dashboard este que é visualizado pelo usuário. Por fim, destaca-se que foram identificadas conexões com e sem fio por meio das ligações entre os componentes e as tecnologias, com o objetivo de apresentar com mais clareza ainda a forma de funcionamento do protótipo.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Como complemento, é válido que, com base na visão de tecnologia da metodologia RM-ODP (seção 2), as principais tecnologias usadas foram:
-- C++ (linguagem de programação);
-- Platformio: interface de desenvolvimento;
-- Protocolo MQTT: envio dos dados ao Ubidots.
-- Ubidots: plataforma com broker MQTT e dashboards para visualização de dados;
-- WI-FI para envio de dados ao Ubidots;
-- Protocolos SPI e Wire (para módulo cartão SD) e I2C (para acelerômetro MPU6050 e display LCD 16x2), os quais servem para comunicação e transmissão de dados dos sensores usados.
+&nbsp; &nbsp; &nbsp; &nbsp;Primeiramente, pode-se mencionar os seguintes componentes físicos foram utilizados no que se refere à arquitetura (quadro x):
 
-&nbsp; &nbsp; &nbsp; &nbsp;A partir de tais aspectos, a figura 23 apresenta a arquitetura do protótipo por meio de um diagrama de blocos, como se vê logo abaixo.
-<div align="center">
-   
-<p>Figura 23 - Arquitetura do protótipo a partir de um diagrama de blocos</p>
-   <img src="" alt="Diagrama de blocos" border="0">
-<p>Fonte: material produzido pelos autores (2025).</p>
-</div>
+<p align="center"> Quadro X - Quadro dos componentes físicos usados </p>
 
-| **Componente**       | **Descrição**                                                                                                                                                          | **Tipo**        |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------- |
-| E.g. ESP32 WROOM 32 Devkit | E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos... | E.g. Microcontrolador |
-| E.g. sensor XPTO           | E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...                                                                                          | E.g. Sensor           |
+| **Componente**                     | **Descrição**                                                                                                                                                             | **Tipo**               |
+|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
+| ESP32 WROOM 32 Devkit          | Microcontrolador principal do sistema. Responsável pela coleta, processamento inicial e transmissão dos dados de vibração e aceleração via MQTT. Ele ´possui conectividade Wi-Fi integrada. | Microcontrolador   |
+| Acelerômetro MPU6050           | Sensor de aceleração e giroscópio de 3 eixos. Mede acelerações lineares e movimentos angulares utilizados para identificar padrões vibracionais correlacionados a eventos de ruído Squeak & Rattle. | Sensor             |
+| Módulo sensor piezoelétrico           | Sensor sensível a impactos e vibrações de alta frequência, atuando tua como detector de microbatidas e pequenos choques estruturais típicos de fenômenos *rattle*, complementando o acelerômetro. | Sensor             |
+| Módulo microSD (leitor SD)     | Módulo para registro local dos dados captados (em arquivos .csv), permitindo análises aprofundadas de pós-processamento, essencial para correlação vibração–ruído em ensaios automotivos. | Armazenamento      |
+| Display LCD 16×2 (I2C)         | Interface local para exibir mensagens e status do teste, auxiliando o piloto de testes durante os ensaios de vibração e na verificação do funcionamento do sistema. | Dispositivo de saída |
+| Push button – Início de teste  | Inicia a captura dos dados de vibração e aceleração durante o procedimento de Squeak & Rattle.                                                                          | Dispositivo de entrada |
+| Push Button – Seleção de pista         | Permite selecionar o tipo de pista (600m, 20 Km ou circuito livre) antes de iniciar a coleta.                                                                               | Dispositivo de entrada |
+| Push Button – Finalizar teste  | Finaliza o teste e possibilita o envio ou registro dos dados coletados.                                                                                                 | Dispositivo de entrada |
+| LED Indicador – Início de teste| Sinaliza ao piloto de teste que o teste de S&R está em andamento e que os sensores estão registrando eventos vibracionais.                                                    | Dispositivo de saída |
+| LED Indicador – Conexão Wi-Fi  | Indica o estado de conexão com a rede e com o broker MQTT, garantindo confiabilidade no envio contínuo de dados.                                                        | Dispositivo de saída |
+|
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
+
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Como complemento, é válido mencionar que, com base na visão de tecnologia da metodologia RM-ODP (seção 2), as principais tecnologias usadas foram:
+- Linguagem C++: utilizada para estruturação lógica do protótipo, armazenamento no cartão SD e envio das informações ao servidor MQTT.
+- PlatformIO: ambiente de desenvolvimento integrado (IDE) empregado para organização do projeto, controle de dependências, compilação e upload do código para o microcontrolador ESP32;
+- Protocolos MQTT: protocolo de comunicação utilizado para transmitir os dados coletados para a plataforma Ubidots com baixa latência e alta eficiência energética. Como mencionado pelo professor em sala, o MQTT opera sobre o protocolo TCP, que garante a entrega confiável, ordenada e íntegra dos pacotes de dados, característica essencial para o monitoramento preciso das medições de aceleração e vibração nos testes de Squeak and Rattle;
+- Ubidots: plataforma em nuvem responsável por receber, armazenar e disponibilizar os dados via broker MQTT, além de permitir a criação de dashboards interativos para análise dos níveis de aceleração e vibração associados ao fenômeno de Squeak and Rattle;
+- Conectividade Wi-Fi: utilizada pelo ESP32 para estabelecer comunicação com o broker MQTT no Ubidots e permitir o envio contínuo dos dados coletados durante os testes (quando há conexão WI-FI).
+- Protocolos de comunicação SPI, Wire e I2C: SPI/Wire são protocolos que foram empregados no módulo de cartão SD, garantindo escrita rápida e confiável para armazenamento local das leituras, especialmente útil quando não há conectividade com WI-FI. Já o I2C foi utilizado para comunicação com o acelerômetro MPU6050 e com o display LCD 16x2, coordenando a leitura de vibração/aceleração e a exibição de informações ao piloto de teste, respectivamente.
+
+&nbsp; &nbsp; &nbsp; &nbsp;Desse modo, realizou-se o seguinte diagrama de blocos para representar a arquitetura do protótipo (figura 23):
+
+<p align="center"> Figura 23 - Arquitetura do protótipo por meio do diagrama de blocos </p>
+   <img src="" alt = "Diagrama de blocos">
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
+<br>
+
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
