@@ -50,14 +50,14 @@ void gerenciarBotaoTeste() {
              //Reinicia a pista ao iniciar um novo teste.
              _pistaEscolhida = false;
              _tipoPista = 0;
-             led.desligarLed();
+             ledInicioTeste.desligarLed();
              lcd.print("Teste iniciado!");
         }else{
             lcd.print("Teste finalizado!");
             lcd.setCursor(0,1);
             lcd.print("Salvo no cartao");
             _pistaEscolhida = false;
-            led.desligarLed();
+            ledInicioTeste.desligarLed();
         }
 
         ultimoMomentoEmQueOBotaoFoiApertado = millis();

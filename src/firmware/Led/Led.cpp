@@ -2,10 +2,10 @@
 #include <Arduino.h>
 
 //Pino do LED.
-const uint8_t pinoLed = 17;
+const uint8_t pinoLedInicioTeste = 17;
 
 //Instância do led para ser usada no main.cpp
-Led led(pinoLed);
+Led led(pinoLedInicioTeste);
 
 //DEFINIR as funções declaradas no arquivo Led.h
 //Chamando o método construtor da classe Led.

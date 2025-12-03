@@ -18,7 +18,7 @@ unsigned long ultimaVerificacao = 0;
 //Configurações iniciais.
 void setup() {
     Serial.begin(115200);
-    led.iniciarLed();
+    ledInicioTeste.iniciarLed();
     iniciarLCD();
     acelerometroUsadoNoMainCpp.iniciarAcelerometro();
     iniciarPiezo();
@@ -93,7 +93,7 @@ void loop() {
     }
 
     //Durante o teste.
-    led.ligarLed();
+    ledInicioTeste.ligarLed();
     selecionarPista();
     if (!pistaEscolhida()){
         return;
