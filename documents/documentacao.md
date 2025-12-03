@@ -1025,7 +1025,7 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 &nbsp; &nbsp; &nbsp; &nbsp;Desse modo, realizou-se o seguinte diagrama de blocos para representar a arquitetura do protótipo (figura 23):
 
 <p align="center"> Figura 23 - Arquitetura do protótipo por meio do diagrama de blocos </p>
-   <img src="" alt = "Diagrama de blocos">
+   <img src="../assets/arquitetura_prototipo.jpg" alt = "Diagrama de blocos">
 <p align="center"> Fonte: material produzido pelos autores (2025). </p>
 <br>
 
