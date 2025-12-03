@@ -195,12 +195,12 @@ bool enviarArquivoParaUbidots(String nome) {
     return true;
 }
 
-//Função para pegar o .csv mais recente para enviar para o Ubidots.
-String pegarCsvMaisRecente() {
+//Função para pegar o .csv mais antigo para enviar para o Ubidots (em caso do teste sem internet).
+String pegarCsvMaisAntigo() {
     File root = SD.open("/");
     File arquivo = root.openNextFile();
-    int maiorIndice = -1;
-    String arquivoMaisRecente = "";
+    int menorIndice = 99999;
+    String arquivoMaisAntigo = "";
 
     while (arquivo) {
         if (!arquivo.isDirectory()) {
@@ -213,9 +213,9 @@ String pegarCsvMaisRecente() {
                 if (inicio >= 0 && fim > inicio) {
                     int numero = nome.substring(inicio, fim).toInt();
 
-                    if (numero > maiorIndice) {
-                        maiorIndice = numero;
-                        arquivoMaisRecente = "/" + nome;
+                    if (numero < menorIndice) {
+                        menorIndice = numero;
+                        arquivoMaisAntigo = "/" + nome;
                     }
                 }
             }
@@ -227,7 +227,7 @@ String pegarCsvMaisRecente() {
     }
 
     root.close();
-    return arquivoMaisRecente;
+    return arquivoMaisAntigo;
 }
 
 //Função para marcar os arquivos já enviados para o Ubidots.

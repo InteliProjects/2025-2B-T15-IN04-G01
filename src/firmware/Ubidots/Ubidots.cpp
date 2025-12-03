@@ -3,8 +3,8 @@
 #include <Arduino.h>
 
 //Credenciais de rede (WI-FI).
-const char* WIFI_SSID = "Inteli.Iot";
-const char* WIFI_PASS = "%(Yk(sxGMtvFEs.3";
+const char* WIFI_SSID = "Familia Lima-2.4G";
+const char* WIFI_PASS = "10032007";
 
 //Configurações específicas do dispositivo que o grupo criou no Ubidots.
 const char *UBIDOTS_TOKEN = "BBUS-EexT5ssIh7ERLarUqaqF6BCm0O675z";
@@ -49,7 +49,7 @@ void iniciarUbidots() {
 
     ubidots.setCallback(callback);
     ubidots.setup();
-    ubidots.reconnect();
+    //ubidots.reconnect();
 }
 
 //Função para publicar os dados dos sensores no Ubidots.
@@ -78,7 +78,7 @@ void publicarUbidots(float ax, float piezo, float ay, float az) {
 
 //Função para manter a comunicação com o Ubidots via MQTT de forma contínua.
 void ubidotsLoop() {
-    if(WiFi.status() != WL_CONNECTED){
+    if(WiFi.status() == WL_CONNECTED){
         ubidots.loop();
     }
 }

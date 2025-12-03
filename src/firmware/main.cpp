@@ -38,8 +38,10 @@ void loop() {
         if (millis() - ultimaVerificacao >= 2000) {
             ultimaVerificacao = millis();
 
+            //Printando no monitor serial se há algum arquivo .csv para enviar ao Ubidots.
             Serial.println("Verificando arquivos no SD...");
 
+            //Se não há arquivos para enviar, aparece uma mensagem indicando isso.
             if (!existeArquivoParaEnviar()) {
                 Serial.println("Não há arquivos para enviar.");
                 modoEnvioAtivo = false;
@@ -52,14 +54,17 @@ void loop() {
                 return;
             }
 
-            //Enviar dados do arquivo mais recente.
-            String nome = pegarCsvMaisRecente();
-            if (nome != "") {
-                Serial.println("Enviando arquivo mais recente para Ubidots: " + nome);
-                enviarArquivoParaUbidots(nome);
-                marcarArquivoComoEnviado(nome);
-            } else {
-                Serial.println("Nenhum arquivo CSV encontrado.");
+            //Se existe arquivo para enviar, envia os arquivos primeiro e depois coloca o mais recente.
+            if(existeArquivoParaEnviar()){
+                //Enviar dados do arquivo mais recente.
+                String nome = pegarCsvMaisAntigo();
+                if (nome != "") {
+                    Serial.println("Enviando arquivos mais antigos para Ubidots: " + nome);
+                    enviarArquivoParaUbidots(nome);
+                    marcarArquivoComoEnviado(nome);
+                } else {
+                    Serial.println("Nenhum arquivo CSV encontrado.");
+                }
             }
         }
         return;

@@ -8,5 +8,5 @@ void gravarLinhaNoCsv(float ax, float piezo, float ay, float az);
 bool existeArquivoParaEnviar();
 String pegarNomeCsv();
 bool enviarArquivoParaUbidots(String nome);
-String pegarCsvMaisRecente();
 void marcarArquivoComoEnviado(String nomeAntigo);
+String pegarCsvMaisAntigo();
