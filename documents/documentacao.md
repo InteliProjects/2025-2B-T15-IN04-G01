@@ -1539,7 +1539,7 @@ extern Led ledWifi;
 
 ```
 
-&ensp; Abaixo se encontra os códigos que possibilita a captura dos dados por meio dos sensores:
+&ensp; Abaixo se encontra os códigos que possibilita a captura dos dados por meio dos sensores implementados:
 
 ``` .c++
 
