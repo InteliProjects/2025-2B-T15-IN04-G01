@@ -1509,6 +1509,8 @@ void atualizarLCD(float ax, float ay, float az, int vib) {
 
 ```
 
+&ensp; A seguir, contamos com o arquivo que permite o funcionamento esperado dos LEDs implementados no protótipo: 
+
 ``` .c++
 
 // Arquivo LED.h (Dentro da pasta src/firmware/LED)
