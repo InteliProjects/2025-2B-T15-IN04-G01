@@ -1332,12 +1332,13 @@ void publicarUbidots(float ax, float piezo, float ay, float az) {
 12. Usuário (Piloto de Teste) --> Display LCD: visualiza a mensagem e inicia o teste. 
 13. Microcontrolador (ESP32) --> Sensores (acelerômetro e sensor piezoelétrico): assim que a coleta de dados inicia, o microcontrolador captura e armazena os dados dos sensores.
 14. Microcontrolador (ESP32) --> Cartão micro SD: o microcontrolador realiza uma cópia dos dados coletados independentemente de haver conexão com rede Wi-Fi.
-15. Usuário (Piloto de Teste) --> Painel: o piloto finaliza o teste e pressiona o botão 1. 
-16. Microcontrolador (ESP32) --> Cartão micro SD: o microcontrolador busca os dados mais recentes armazenados dentro do cartão micro SD.
-17. Microcontrolador (ESP32) --> Broker MQTT: o microcontrolador se utiliza do protocolo MQTT (QoS = 2) para envio dos dados para armazenamento na plataforma em nuvem (Ubidots).
-18. Broker MQTT --> Plataforma de Armazenamento em Nuvem (Ubidots): utilizando o protocolo MQTT (Subscriber) os dados são enviados para a plataforma de armazenamento dos dados em nuvem (Ubidots). 
-19. Plataforma de Visualização de Dados (Ubidots) --> Plataforma de Armazenamento em Nuvem (Ubidots): a plataforma de visualização está, constantemente, requerindo a atualização dos dados que estão armazenados. 
-20. Usuário (Engenheiro de Simulação) --> Plataforma de Visualização de Dados (Ubidots): o engenheiro de simulação confere os dados mais atualizados na plataforma de visualização.     
+15. Usuário (Piloto de Teste) --> Painel: o piloto finaliza o teste e pressiona o botão 1.
+16. Microcontrolador (ESP32) --> LED Verde: o LED verde é ligado quando o microcontrolador identifica a conexão com rede Wi-Fi.  
+17. Microcontrolador (ESP32) --> Cartão micro SD: o microcontrolador busca os dados mais recentes armazenados dentro do cartão micro SD.
+18. Microcontrolador (ESP32) --> Broker MQTT: o microcontrolador se utiliza do protocolo MQTT (QoS = 2) para envio dos dados para armazenamento na plataforma em nuvem (Ubidots).
+19. Broker MQTT --> Plataforma de Armazenamento em Nuvem (Ubidots): utilizando o protocolo MQTT (Subscriber) os dados são enviados para a plataforma de armazenamento dos dados em nuvem (Ubidots). 
+20. Plataforma de Visualização de Dados (Ubidots) --> Plataforma de Armazenamento em Nuvem (Ubidots): a plataforma de visualização está, constantemente, requerindo a atualização dos dados que estão armazenados. 
+21. Usuário (Engenheiro de Simulação) --> Plataforma de Visualização de Dados (Ubidots): o engenheiro de simulação confere os dados mais atualizados na plataforma de visualização.     
 
 - Trecho de código que permite este fluxo: 
 
