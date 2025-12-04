@@ -1253,6 +1253,9 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
  
 
 ``` .c++ 
+
+// Arquivo Ubidots.cpp (Dentro da pasta src/firmware/Ubidots)
+
 //Variáveis de controle para a publicação dos dados dos sensores no Ubidots.
 unsigned long temporizadorParaPublicacao = 0;
 const int FREQUENCIA_DE_PUBLICACAO = 3000;
@@ -1270,14 +1273,28 @@ void callback(char *topico, byte *dadosSensores, unsigned int tamanhoDados) {
 
 //Função para inicializar o Ubidots.
 void iniciarUbidots() {
-    ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+    WiFi.begin(WIFI_SSID, WIFI_PASS);
+
+    //Temporizador para verificar conexão WI-FI.
+    unsigned long inicioTemporizadorMillis = millis();
+
+    //Se o WI-FI não está conectado, espera dois segundos.
+    if(WiFi.status() != WL_CONNECTED && millis() - inicioTemporizadorMillis < 1000){
+        Serial.print(".");
+        delay(200);
+    }
+
     ubidots.setCallback(callback);
     ubidots.setup();
-    ubidots.reconnect();
+    //ubidots.reconnect();
 }
 
 //Função para publicar os dados dos sensores no Ubidots.
-void publicarUbidots(float ax, int y, int dx, int ex, int z) {
+void publicarUbidots(float ax, float piezo, float ay, float az) {
+    if(WiFi.status() != WL_CONNECTED){
+        return;
+    }
+
     //Se o Ubidots não está conectado, ele é forçado a se reconectar.
     if (!ubidots.connected()){
         ubidots.reconnect();
