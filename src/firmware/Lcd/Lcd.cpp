@@ -143,15 +143,18 @@ String obterNomePista() {
 }
 
 //Função para atualizar o LCD.
-void atualizarLCD(float ax, int vib) {
+void atualizarLCD(float ax, float ay, float az, int vib) {
     static unsigned long ultimoMomentoAtualizacao = 0;  
     unsigned long agora = millis();
+
+    //Mostrar média das acelerações no LCD.
+    float mediaAceleracoes = (ax + ay + az)/3;
 
     //Se a pista foi escolhida, os dados de aceleração no eixo x e de vibração do piezo vão sendo atualizados no display a cada 500 ms.
     if (_pistaEscolhida && (agora - ultimoMomentoAtualizacao) > 500) {
         lcd.setCursor(0,0);
-        lcd.print("Ac(x): "); 
-        lcd.print(ax, 2);
+        lcd.print("Acel.: "); 
+        lcd.print(mediaAceleracoes, 2);
         lcd.print(" m/s2"); 
 
         lcd.setCursor(0,1);

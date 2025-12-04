@@ -124,7 +124,7 @@ void loop() {
     float piezo = lerPiezo();
 
     //Atualizando LCD.
-    atualizarLCD(ax, piezo);
+    atualizarLCD(ax, ay, az, piezo);
 
     //Gravando no SD.
     gravarLinhaNoCsv(ax, piezo, ay, az);

@@ -3,7 +3,7 @@
 
 //DECLARAR funções que são usadas no LCD.
 void iniciarLCD();
-void atualizarLCD(float ax, int vib);
+void atualizarLCD(float ax, float ay, float az, int vib);
 void gerenciarBotaoTeste();
 bool testeAtivo();
 void selecionarPista();
