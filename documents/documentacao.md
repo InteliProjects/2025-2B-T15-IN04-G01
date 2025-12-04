@@ -999,7 +999,7 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 
 | **Componente**                     | **Descrição**                                                                                                                                                             | **Tipo**               |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
-| ESP32 WROOM 32 Devkit          | Microcontrolador principal do sistema. Responsável pela coleta, processamento inicial e transmissão dos dados de vibração e aceleração via MQTT. Ele ´possui conectividade Wi-Fi integrada. | Microcontrolador   |
+| ESP32 WROOM 32 Devkit          | Microcontrolador principal do sistema. Responsável pela coleta, processamento inicial e transmissão dos dados de vibração e aceleração via MQTT. Ele possui conectividade Wi-Fi integrada. | Microcontrolador   |
 | Acelerômetro MPU6050           | Sensor de aceleração e giroscópio de 3 eixos. Mede acelerações lineares e movimentos angulares utilizados para identificar padrões vibracionais correlacionados a eventos de ruído Squeak & Rattle. | Sensor             |
 | Módulo sensor piezoelétrico           | Sensor sensível a impactos e vibrações de alta frequência, atuando tua como detector de microbatidas e pequenos choques estruturais típicos de fenômenos rattle, complementando o acelerômetro. | Sensor             |
 | Módulo microSD (leitor SD)     | Módulo para registro local dos dados captados (em arquivos .csv), permitindo análises aprofundadas de pós-processamento, essencial para correlação vibração–ruído em ensaios automotivos. | Armazenamento local    |
@@ -1015,9 +1015,9 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 <br>
 
 &nbsp; &nbsp; &nbsp; &nbsp;Como complemento, é válido mencionar que, com base na visão de tecnologia da metodologia RM-ODP (seção 2), as principais tecnologias usadas foram:
-- Linguagem C++: utilizada para estruturação lógica do protótipo, armazenamento no cartão SD e envio das informações ao servidor MQTT.
-- PlatformIO: ambiente de desenvolvimento integrado (IDE) empregado para organização do projeto, controle de dependências, compilação e upload do código para o microcontrolador ESP32;
-- Protocolos MQTT: protocolo de comunicação utilizado para transmitir os dados coletados para a plataforma Ubidots. Como mencionado pelo professor em sala, o MQTT opera sobre o protocolo TCP, que garante a entrega confiável, ordenada e íntegra dos pacotes de dados, característica essencial para o monitoramento preciso das medições de aceleração e vibração nos testes de Squeak and Rattle;
+- Linguagem C++: utilizada para estruturação lógica do protótipo físico, armazenamento no cartão SD e envio das informações ao servidor MQTT.
+- PlatformIO: ecossistema de desenvolvimento empregado para organização do projeto, controle de dependências, compilação e upload do código para o microcontrolador ESP32;
+- Protocolo MQTT: protocolo de comunicação utilizado para transmitir os dados coletados para a plataforma Ubidots. Como mencionado pelo professor em sala, o MQTT opera sobre o protocolo TCP, que garante a entrega confiável, ordenada e íntegra dos pacotes de dados, característica essencial para o monitoramento preciso das medições de aceleração e vibração nos testes de Squeak and Rattle;
 - Ubidots: plataforma em nuvem responsável por receber, armazenar e disponibilizar os dados via broker MQTT, além de permitir a criação de dashboards interativos para análise dos níveis de aceleração e vibração associados ao fenômeno de Squeak and Rattle;
 - Conectividade Wi-Fi: utilizada pelo ESP32 para estabelecer comunicação com o broker MQTT no Ubidots e permitir o envio contínuo dos dados coletados durante os testes (quando há conexão WI-FI);
 - Protocolos de comunicação SPI e I2C: SPI é um protocolo que foi empregado no módulo de cartão SD, garantindo escrita rápida e confiável para armazenamento local das leituras, especialmente útil quando não há conectividade com WI-FI durante os testes na pista. Já o I2C foi utilizado para comunicação com o acelerômetro MPU6050 e com o display LCD 16x2, coordenando a leitura de vibração/aceleração e a exibição de informações ao piloto de teste, respectivamente.
@@ -1027,7 +1027,7 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 &nbsp; &nbsp; &nbsp; &nbsp;Desse modo, realizou-se o seguinte diagrama de blocos para representar a arquitetura do protótipo (figura 23):
 
 <p align="center"> Figura 23 - Arquitetura do protótipo por meio do diagrama de blocos </p>
-   <img src="../assets/arquitetura_prototipo.jpg" alt = "Diagrama de blocos">
+   <img src="../assets/arquitetura_prototipo_versao_final.jpg" alt = "Diagrama de blocos">
 <p align="center"> Fonte: material produzido pelos autores (2025). </p>
 <br>
 
@@ -1036,10 +1036,10 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 
 &nbsp; &nbsp; &nbsp; &nbsp;Para reforçar, o fluxo nessa parte é o seguinte: o piloto de teste clica no botão iniciar (nesse momento, o cartão SD é inicializado e é verificado se há conexão WI-FI), depois ele deve clicar no botão de selecionar pista e, depois disso, o LCD mostra os dados de vibração e aceleração no seu visor e esses dados são armazenados no cartão de memória (independentemente se há conexão WI-FI ou não).
 
-#### Nuvem e banco de dados
-&nbsp; &nbsp; &nbsp; &nbsp;Se houver conexão com a internet DURANTE o teste, os dados são armazenados no cartão SD e vão diretamente para o Ubidots via WI-FI e broker MQTT. Caso NÃO haja internet durante o teste, os dados ficam gravados no cartão SD e, quando uma rede WI-FI for identificada, esses dados vão para o Ubidots via WI-FI e broker MQTT.
+#### Backend
+&nbsp; &nbsp; &nbsp; &nbsp;Se houver conexão com a internet DURANTE o teste, os dados são armazenados no cartão SD e vão diretamente para o Ubidots via WI-FI e broker MQTT. Caso NÃO haja internet durante o teste, os dados ficam gravados no cartão SD e, quando uma rede WI-FI for identificada, esses dados vão para o Ubidots via WI-FI e broker MQTT. 
 
-#### Dashboard
+#### Frontend
 &nbsp; &nbsp; &nbsp; &nbsp;Após o envio dos dados ao broker MQTT do Ubidots, eles são mandados e mostrados em um dashboard (conforme a figura 24).
 
 <p align="center"> Figura 24 - Dashboard do Barbegazi no Ubidots</p>
@@ -1048,7 +1048,7 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 <br>
 
 #### Usuários
-&nbsp; &nbsp; &nbsp; &nbsp;Os usuários finais podem visualizar os dados por meio de dispositivos mobile, desktop ou híbrido, basta ter acesso ao dashboard criado no Ubidots.
+&nbsp; &nbsp; &nbsp; &nbsp;Os usuários finais (piloto de teste e engenheiro de simulação) podem visualizar os dados por meio de dispositivos mobile, desktop ou híbrido, basta ter acesso ao dashboard criado no Ubidots.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Por fim, este é o link para o vídeo demonstrativo da arquitetura do protótipo: 
 
