@@ -1240,7 +1240,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 ###### Diagrama 1: Visualização Remota dos Dados (Fluxo Online)
 
-&ensp; Este diagrama se trata da forma como o sistema se comporta com a interação do usuário Engenheiro de Simulação quando ele tentar acessar os dados mais recentes coletados. Assim, confira abaixo a descrição deste fluxo online de visualização dos dados. 
+&ensp; Este diagrama se trata da forma como o sistema se comporta com a interação do usuário Engenheiro de Simulação quando ele tentar acessar os dados mais recentes coletados pelo protótipo. É importante ressaltar que o a plataforma de visualização de dados está em constante busca pela atualização da apresentação dos dados, sendo assim ele também verifica se houveram dados captados que não foram adicionados a plataforma. Desta forma, confira abaixo a descrição deste fluxo online de visualização dos dados. 
 
 - Descrição da Visualização Remota dos Dados (Fluxo Online):
 
