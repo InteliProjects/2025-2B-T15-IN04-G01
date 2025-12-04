@@ -1240,6 +1240,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 ###### [Glossário]
 
 - ACK (Acknowledgment): sinal de confirmação de recebimento. Ele aparece durante a transferencia de dados.
+- QoS 2 (Quality of Service): o QoS se trata do nível de garantia que a mensagem vai chegar ao destino, sendo como um "acordo" entre quem envia e quem recebe a mensagem. O QoS 2 em específico é o mais seguro nível de confirmação de envio, pois ele se certifica de comunicar ambas as partes do envio e recebimento da mensagem.  
 
 
 &ensp; A seguir, você encontrará os diagramas de sequência UML, assim como os diagramas de fluxo e os trechos de código que permitem que as ações descritas sejam realizadas. <br>
