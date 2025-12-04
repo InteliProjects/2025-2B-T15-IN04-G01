@@ -19,4 +19,5 @@ class Led{
 };
 
 //Indicando que existe uma instância externa da classe Led.
-extern Led led;
+extern Led ledInicioTeste;
+extern Led ledWifi;

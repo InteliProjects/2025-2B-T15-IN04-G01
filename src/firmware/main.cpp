@@ -15,28 +15,36 @@ bool testeEmExecucaoAnterior = false;
 bool modoEnvioAtivo = false; 
 unsigned long ultimaVerificacao = 0;
 
+//Variável de controle para verificar se o .csv foi criado.
+bool csvCriado = false;
+
 //Configurações iniciais.
 void setup() {
     Serial.begin(115200);
-    led.iniciarLed();
+    ledInicioTeste.iniciarLed();
+    ledWifi.iniciarLed();
     iniciarLCD();
     acelerometroUsadoNoMainCpp.iniciarAcelerometro();
     iniciarPiezo();
-    iniciarUbidots();
     initSD();
+    iniciarUbidots();
 }
 
 void loop() {
-    //Mantém conexão MQTT ativa.
-    ubidotsLoop();
+    //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).
+    if(WiFi.status() == WL_CONNECTED){
+        ledWifi.ligarLed();
+    }
 
     //Modo de envio ativo após o teste terminar.
     if (modoEnvioAtivo) {
         if (millis() - ultimaVerificacao >= 2000) {
             ultimaVerificacao = millis();
 
+            //Printando no monitor serial se há algum arquivo .csv para enviar ao Ubidots.
             Serial.println("Verificando arquivos no SD...");
 
+            //Se não há arquivos para enviar, aparece uma mensagem indicando isso.
             if (!existeArquivoParaEnviar()) {
                 Serial.println("Não há arquivos para enviar.");
                 modoEnvioAtivo = false;
@@ -49,14 +57,17 @@ void loop() {
                 return;
             }
 
-            //Enviar dados do arquivo mais recente.
-            String nome = pegarCsvMaisRecente();
-            if (nome != "") {
-                Serial.println("Enviando arquivo mais recente para Ubidots: " + nome);
-                enviarArquivoParaUbidots(nome);
-                marcarArquivoComoEnviado(nome);
-            } else {
-                Serial.println("Nenhum arquivo CSV encontrado.");
+            //Se existe arquivo para enviar, envia os arquivos primeiro e depois coloca o mais recente.
+            if(existeArquivoParaEnviar()){
+                //Enviar dados do arquivo mais recente.
+                String nome = pegarCsvMaisAntigo();
+                if (nome != "") {
+                    Serial.println("Enviando arquivos mais antigos para Ubidots: " + nome);
+                    enviarArquivoParaUbidots(nome);
+                    marcarArquivoComoEnviado(nome);
+                } else {
+                    Serial.println("Nenhum arquivo CSV encontrado.");
+                }
             }
         }
         return;
@@ -72,7 +83,7 @@ void loop() {
     //Detectando se o teste foi iniciado.
     if (testeAgora && !testeEmExecucaoAnterior) {
         Serial.println("Novo teste detectado. Criando CSV...");
-        iniciarArquivoCsv(); 
+        csvCriado = false;
     }
 
     //Detectando fim do teste.
@@ -93,10 +104,17 @@ void loop() {
     }
 
     //Durante o teste.
-    led.ligarLed();
+    ledInicioTeste.ligarLed();
     selecionarPista();
     if (!pistaEscolhida()){
         return;
+    }
+
+    //Se a pista foi escolhida, mas não há .csv criado, é criado um .csv
+    if (pistaEscolhida() && !csvCriado) {
+        Serial.println("Pista confirmada. Criando CSV...");
+        iniciarArquivoCsv();
+        csvCriado = true;
     }
 
     //Lendo os sensores.
@@ -106,14 +124,18 @@ void loop() {
     float piezo = lerPiezo();
 
     //Atualizando LCD.
-    atualizarLCD(ax, piezo);
+    atualizarLCD(ax, ay, az, piezo);
 
     //Gravando no SD.
     gravarLinhaNoCsv(ax, piezo, ay, az);
 
     //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).
     if(WiFi.status() == WL_CONNECTED){
+        ledWifi.ligarLed();
         publicarUbidots(ax, piezo, ay, az);
+        
+        //Mantém conexão MQTT ativa.
+        ubidotsLoop();
     }
 }
 

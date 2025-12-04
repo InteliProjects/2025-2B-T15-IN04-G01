@@ -50,14 +50,14 @@ void gerenciarBotaoTeste() {
              //Reinicia a pista ao iniciar um novo teste.
              _pistaEscolhida = false;
              _tipoPista = 0;
-             led.desligarLed();
+             ledInicioTeste.desligarLed();
              lcd.print("Teste iniciado!");
         }else{
             lcd.print("Teste finalizado!");
             lcd.setCursor(0,1);
             lcd.print("Salvo no cartao");
             _pistaEscolhida = false;
-            led.desligarLed();
+            ledInicioTeste.desligarLed();
         }
 
         ultimoMomentoEmQueOBotaoFoiApertado = millis();
@@ -128,16 +128,33 @@ int tipoDePista() {
     return _tipoPista; 
 }
 
+//Função para retornar o nome da pista.
+String obterNomePista() {
+    switch (_tipoPista) {
+        case 0:
+            return "600 m";
+        case 1:
+            return "20 km";
+        case 2:
+            return "Circuito livre";
+        default:
+            return "Nenhuma pista encontrada, meu caro dev!";
+    }
+}
+
 //Função para atualizar o LCD.
-void atualizarLCD(float ax, int vib) {
+void atualizarLCD(float ax, float ay, float az, int vib) {
     static unsigned long ultimoMomentoAtualizacao = 0;  
     unsigned long agora = millis();
+
+    //Mostrar média das acelerações no LCD.
+    float mediaAceleracoes = (ax + ay + az)/3;
 
     //Se a pista foi escolhida, os dados de aceleração no eixo x e de vibração do piezo vão sendo atualizados no display a cada 500 ms.
     if (_pistaEscolhida && (agora - ultimoMomentoAtualizacao) > 500) {
         lcd.setCursor(0,0);
-        lcd.print("Ac(x): "); 
-        lcd.print(ax, 2);
+        lcd.print("Acel.: "); 
+        lcd.print(mediaAceleracoes, 2);
         lcd.print(" m/s2"); 
 
         lcd.setCursor(0,1);
