@@ -1329,7 +1329,8 @@ void publicarUbidots(float ax, float piezo, float ay, float az) {
 
 1. Usuário (Piloto de Teste) -—> Painel: pressiona o botão de inicializar (botão 1) o protótipo. 
 2. Painel -—> Microcontrolador (ESP32): indica que o botão de inicialização (botão 1) do protótipo foi pressionado. 
-3. Microcontrolador (ESP32) -—> LED Vermelho: o LED acende para indicar que o sistema está pronto para uso. 
+3. Microcontrolador (ESP32) -—> LED Vermelho: o LED acende para indicar que o sistema está pronto para uso.
+    - 3.1 Regra de Negócio: O LED Aceso indica estado de "PRONTO". O sistema aguarda a seleção de pista e não está gravando dados. 
 4. Microcontrolador (ESP32) -—> Display LCD: troca a mensagem da tela para indicar que está pronto para uso.
 5. Display LCD --> Usuário (Piloto de Teste): o usuário identifica por meio do painel que a solução está pronta para uso.
 6. Usuário (Piloto de Teste) --> Painel: pressiona o botão (botão 2) para troca de pista;
