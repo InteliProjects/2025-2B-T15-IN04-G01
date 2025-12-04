@@ -39,7 +39,7 @@ void iniciarArquivoCsv(){
     String arquivoMaisRecente = "";
 
     
-    //Lógica para nomeação dos arquivos .csv de teste, verificando o mais recente (o mais recente é o que é enviado para o Ubidots).
+    //Lógica para nomeação dos arquivos .csv de teste.
     //Em linhas gerais, todos os arquivos existentes são percorridos para descobrir qual é o último testeX_dados.csv
     while(arquivo){
         if(!arquivo.isDirectory()){
