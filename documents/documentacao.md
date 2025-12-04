@@ -1533,6 +1533,10 @@ class Led{
     void desligarLed();
 };
 
+//Indicando que existe uma instância externa da classe Led.
+extern Led ledInicioTeste;
+extern Led ledWifi;
+
 ```
 
 &ensp; Abaixo se encontra os códigos que possibilita a captura dos dados por meio dos sensores:
