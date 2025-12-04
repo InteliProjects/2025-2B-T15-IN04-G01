@@ -1241,7 +1241,8 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 - ACK (Acknowledgment): sinal de confirmação de recebimento. Ele aparece durante a transferencia de dados.
 - QoS 2 (Quality of Service): o QoS se trata do nível de garantia que a mensagem vai chegar ao destino, sendo como um "acordo" entre quem envia e quem recebe a mensagem. O QoS 2 em específico é o mais seguro nível de confirmação de envio, pois ele se certifica de comunicar ambas as partes do envio e recebimento da mensagem.  
-- SPI: é o protocolo de que permite a comunicação entre o microcontrolador e o módulo de cartão de memória, garantindo a possibilidade de armazenamento local de dados. 
+- SPI (Serial Peripheral Interface): é o protocolo de que permite a comunicação entre o microcontrolador e o módulo de cartão de memória, garantindo a possibilidade de armazenamento local de dados. 
+- I2C (Inter-Integrated Circuit): se trata do protocolo de comunicação que permite que o ESP32 entre em contato com o acelerômetro e o display LCD, utilizando os mesmos pinos, mas nunca perdendo informações. 
 
 
 &ensp; A seguir, você encontrará os diagramas de sequência UML, assim como os diagramas de fluxo e os trechos de código que permitem que as ações descritas sejam realizadas. <br>
