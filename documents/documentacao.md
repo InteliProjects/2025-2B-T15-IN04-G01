@@ -1944,7 +1944,7 @@ void ubidotsLoop() {
 
 <br>
 
-&ensp; Desta forma, podemos concluir que a utilização do diagrama de sequência UML se mostrou de suma importância para demonstração do funcionamento do sistema desenvolvido neste módulo, bem como ilusta bem para as demais pessoas que possam ter acesso a esta presente documentação. 
+&ensp; A implementação do protótipo validou a arquitetura proposta nas seções anteriores. Os casos de teste demonstraram que o sistema cumpre os requisitos de usabilidade e feedback: o comportamento do LED Vermelho mostrou-se eficaz para alertar o piloto sobre o estado operacional do dispositivo, evitando erros de operação durante a coleta. Além da garantia da integridade dos dados que estão sendo coletados, armazenados e compartilhados por meio dos protocolos mencionados nos diagramas. 
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
