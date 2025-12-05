@@ -1948,7 +1948,12 @@ void ubidotsLoop() {
 
 ###### [Casos de teste]
 
-&ensp; Os casos de teste tem o objetivo de validar de forma eficaz o funcionamento de soluções propostas. Nesta seção, os casos de teste foram pensados em validar de forma visual o que as personas desenvolvidas podem experienciar ao entrar em contato com a solução.  
+&ensp; Os casos de teste tem o objetivo de validar de forma eficaz o funcionamento de soluções propostas. Nesta seção, os casos de teste foram pensados em validar de forma visual o que as personas desenvolvidas podem experienciar ao entrar em contato com a solução. No quadro abaixo, você encontra a descrição e elaboração destes casos de teste:  
+
+|Caso de teste | Objetivo | Pré-condição | Passo a passo | Resultado esperado | Status |
+|-------------|-----------|---------------|---------------|--------------------|-----------|
+|O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado|  |||||
+|O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi|  |||||
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
