@@ -1946,6 +1946,10 @@ void ubidotsLoop() {
 
 &ensp; A implementação do protótipo validou a arquitetura proposta nas seções anteriores. Os casos de teste demonstraram que o sistema cumpre os requisitos de usabilidade e feedback: o comportamento do LED Vermelho mostrou-se eficaz para alertar o piloto sobre o estado operacional do dispositivo, evitando erros de operação durante a coleta. Além da garantia da integridade dos dados que estão sendo coletados, armazenados e compartilhados por meio dos protocolos mencionados nos diagramas. 
 
+###### [Casos de teste]
+
+&ensp; Os casos de teste tem o objetivo de validar de forma eficaz o funcionamento de soluções propostas. Nesta seção, os casos de teste foram pensados em validar de forma visual o que as personas desenvolvidas podem experienciar ao entrar em contato com a solução.  
+
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
