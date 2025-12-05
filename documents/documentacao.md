@@ -1952,8 +1952,8 @@ void ubidotsLoop() {
 
 |Caso de teste | Objetivo | Pré-condição | Passo a passo | Resultado esperado | Status |
 |-------------|-----------|---------------|---------------|--------------------|-----------|
-|O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado|  |||||
-|O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi|  |||||
+|O protótipo está pronto para configuração | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrico no manual de instruções, conectado a uma fonte de 5V | 1. O piloto de teste verifica de o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
+|O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi|   |||||
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
