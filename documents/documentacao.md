@@ -1961,8 +1961,14 @@ void ubidotsLoop() {
 
 <p align ="center"> Fonte: material produzido pelos autores (2025). </p>
 
-&ensp; Para validação do teste, você pode acessar os seguintes links para visualizar os vídeos de cada um dos testes propostos no quadro acima: (Link do vídeo)
+&ensp; Para validação do teste, você pode acessar os seguintes links para visualizar os vídeos de cada um dos testes propostos no quadro acima: (Link do vídeo). Para ilustrar a plataforma de visualização de dados, deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
 
+
+<p align = "center"> Figura X - Frontend Ubidots </p>
+
+![visualização de dados](../assets/dashboard.png)
+
+<p align = "center"> Fonte: material produzido pelos autores (2025). </p>
 
 
 
