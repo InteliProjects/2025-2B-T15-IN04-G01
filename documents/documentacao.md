@@ -1954,14 +1954,20 @@ void ubidotsLoop() {
 
 | # | Descrição | Objetivo | Pré-condição | Procedimento do teste | Resultado esperado | Observações |
 |----|-------------|-----------|---------------|---------------|--------------------|-----------|
-| 1 |O dispositivo está pronto para configuração | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrico no manual de instruções, conectado a uma fonte de 5V | O piloto de teste verifica de o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
-| 2 | Dispositivo conectado a rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi para que aconteça o envio dos dados coletados durante a execução do teste. | Se o dispositivo estiver conectado a rede Wi-Fi, o lED verde se apresentará ativo. | 1. o piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V. 2. estar próximo a rede Wi-Fi definida. | O LED está ativo | Sucesso |
+| 1 | O dispositivo está pronto para configuração | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado. | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrico no manual de instruções, conectado a uma fonte de 5V. | O piloto de teste verifica de o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
+| 2 | Dispositivo conectado a rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi para que aconteça o envio dos dados coletados durante a execução do teste. | Se o dispositivo estiver conectado a rede Wi-Fi, o lED verde se apresentará ativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V. 2. estar próximo a rede Wi-Fi definida. | O LED está ativo | Sucesso |
 | 3 | Dispositivo desconectado a rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste que o dispositivo não está em conexão com rede Wi-Fi. | Se o dispositivo não estiver em conexão a rede Wi-Fi, o LED verde se apresentará inativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V. 2. estar longe da rede Wi-Fi definida. | O LED está apagado | Sucesso |
 | 4 | Visualização dos dados coletados por meio da plataforma | O engenheiro de simulação visualiza e exporta os dados coletados na plataforma de visualização. | Ao findar do teste, se o dispositivo estiver conectado a rede Wi-Fi, os dados coletados serão visualizados na plataforma de visualização de dados. | O teste foi finalizado e o dispositivo está em um local de conexão de rede Wi-Fi. | Os dados foram enviados para a platforma | Sucesso |
 
 <p align ="center"> Fonte: material produzido pelos autores (2025). </p>
 
-&ensp; Para validação do teste, você pode acessar os seguintes links para visualizar os vídeos de cada um dos testes propostos no quadro acima: (Link do vídeo). Para ilustrar a plataforma de visualização de dados, deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
+&ensp; Para validação do teste, você pode acessar os seguintes links para visualizar os vídeos de cada um dos testes propostos no quadro acima: 
+
+[Caso de teste 1 e 2]: https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing
+[Caso de teste 1 e 3]: https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing
+[Caso de teste 4]: (Link do Video).
+
+ Para ilustrar a plataforma de visualização de dados (mencionado no caso de teste 4), deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
 
 
 <p align = "center"> Figura X - Frontend Ubidots </p>
@@ -1970,8 +1976,7 @@ void ubidotsLoop() {
 
 <p align = "center"> Fonte: material produzido pelos autores (2025). </p>
 
-
-
+&ensp;Desta forma, podemos concluir que a sequência de ações propostas nos diagramas UML nesta seção são verdadeiros e condizem com o que acontece em uma situação real. 
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
