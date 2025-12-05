@@ -1274,11 +1274,750 @@ Abaixo observe alguns dos casos de testes :
 
 Os testes realizados demonstraram que o sistema atende plenamente às funcionalidades propostas, operando de forma eficiente e consistente. As respostas esperadas foram obtidas em todos os cenários previstos, sem ocorrência de erros durante a execução dos testes.
 
-### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
+### 3.4.4. Protótipo Físico do Projeto (online) 
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema.  <br>
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.**  <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+&ensp; O protótipo físico do projeto (online), se trata da forma como a solução se comportará durante o uso deste após a implementação. Temos como objetivo apresentar ao usuário de maneira simplificada os processos que estão por trás da solução já implementada. Porém, antes de seguir com o planejado para esta seção, é importante que você saiba de alguns termos que aparecerão em nossos diagramas e fluxos de sequência. Estes termos estão presentes no presente glossário:
+
+###### [Glossário técnico]
+
+- ACK (Acknowledgment): sinal de confirmação de recebimento. Ele aparece durante a transferencia de dados.
+- QoS 2 (Quality of Service): o QoS se trata do nível de garantia que a mensagem vai chegar ao destino, sendo como um "acordo" entre quem envia e quem recebe a mensagem. O QoS 2 em específico é o mais seguro nível de confirmação de envio, pois ele se certifica de comunicar ambas as partes do envio e recebimento da mensagem.  
+- SPI (Serial Peripheral Interface): é o protocolo de que permite a comunicação entre o microcontrolador e o módulo de cartão de memória, garantindo a possibilidade de armazenamento local de dados. 
+- I2C (Inter-Integrated Circuit): se trata do protocolo de comunicação que permite que o ESP32 entre em contato com o acelerômetro e o display LCD, utilizando os mesmos pinos, mas nunca perdendo informações. 
+
+
+&ensp; A seguir, você encontrará os diagramas de sequência UML, assim como os diagramas de fluxo e os trechos de código que permitem que as ações descritas sejam realizadas. <br>
+
+###### Diagrama 1: Visualização Remota dos Dados (Fluxo Online)
+
+&ensp; Este diagrama trata-se da forma como o sistema se comporta com a interação do usuário Engenheiro de Simulação quando ele tentar acessar os dados mais recentes coletados pelo protótipo. É importante ressaltar que a plataforma de visualização de dados está em constante busca pela atualização da apresentação dos dados, sendo assim ele também verifica se houve dados captados que não foram adicionados à plataforma. Desta forma, confira abaixo a descrição deste fluxo online de visualização dos dados. 
+
+- Descrição da Visualização Remota dos Dados (Fluxo Online):
+
+1. Usuário (Engenheiro de Simulação) -—> Plataforma de Visualização de Dados (Ubidots): solicita a atualização dos dados coletados.
+2. Plataforma de Visualização de Dados -—> Armazenamento em nuvem (Ubidots): requisita os dados mais recentes. 
+3. Armazenamento em Nuvem (Ubidots) -—> Plataforma de Visualização de dados (Ubidots): envia os dados mais recentes para a plataforma. 
+4. Plataforma de Visualização de Dados (Ubidots) -—> Usuário (Engenheiro de Simulação): apresenta, em forma de gráfico, os dados coletados.
+
+- Trecho do código implementado:
+ 
+
+``` .c++ 
+
+// Arquivo Ubidots.cpp (Dentro da pasta src/firmware/Ubidots)
+
+//Variáveis de controle para a publicação dos dados dos sensores no Ubidots.
+unsigned long temporizadorParaPublicacao = 0;
+const int FREQUENCIA_DE_PUBLICACAO = 3000;
+
+//Função padrão do Ubidots para realizar a comunicação via MQTT.
+void callback(char *topico, byte *dadosSensores, unsigned int tamanhoDados) {
+    Serial.print("Mensagem [");
+    Serial.print(topico);
+    Serial.print("] ");
+    for (int i = 0; i < tamanhoDados; i++) {
+        Serial.print((char)dadosSensores[i]);
+    }
+    Serial.println();
+}
+
+//Função para inicializar o Ubidots.
+void iniciarUbidots() {
+    WiFi.begin(WIFI_SSID, WIFI_PASS);
+
+    //Temporizador para verificar conexão WI-FI.
+    unsigned long inicioTemporizadorMillis = millis();
+
+    //Se o WI-FI não está conectado, espera dois segundos.
+    if(WiFi.status() != WL_CONNECTED && millis() - inicioTemporizadorMillis < 1000){
+        Serial.print(".");
+        delay(200);
+    }
+
+    ubidots.setCallback(callback);
+    ubidots.setup();
+    //ubidots.reconnect();
+}
+
+//Função para publicar os dados dos sensores no Ubidots.
+void publicarUbidots(float ax, float piezo, float ay, float az) {
+    if(WiFi.status() != WL_CONNECTED){
+        return;
+    }
+
+    //Se o Ubidots não está conectado, ele é forçado a se reconectar.
+    if (!ubidots.connected()){
+        ubidots.reconnect();
+    }
+```
+
+- Diagrama de sequência UML deste fluxo de visualização de dados:
+
+<div align="center">
+
+ <p> Figura X - Diagrama de Sequência sobre a Visualização de Dados Coletados </p>
+
+ ![Diagrama de Sequência 1](<../assets/DS - 1.png>)
+
+ <p> Fonte: material produzido pelos autores (2025). </p>
+</div>
+
+###### Diagrama 2: Operação local e Armazenamento de dados (visão do piloto)
+
+&ensp; Este fluxo representa a interação física da solução, abrangendo as interações homem-máquina (botões, LED, e etc.), além da lógica de contingência (armazenamento no cartão SD). Logo abaixo, você encontrá todo o detalhamento do fluxo, bem como os trechos de código que explicitam o funcionamento e um diagrama de sequência.
+
+- Descrição do fluxo de utilização do sistemas na visão do usuário piloto de teste:
+
+1. Usuário (Piloto de Teste) -—> Painel: pressiona o botão de inicializar (botão 1) o protótipo. 
+2. Painel -—> Microcontrolador (ESP32): indica que o botão de inicialização (botão 1) do protótipo foi pressionado. 
+3. Microcontrolador (ESP32) -—> LED Vermelho: o LED acende para indicar que o sistema está pronto para uso.
+    - 3.1 Regra de Negócio: O LED Aceso indica estado de "PRONTO". O sistema aguarda a seleção de pista e não está gravando dados. 
+4. Microcontrolador (ESP32) -—> Display LCD: troca a mensagem da tela para indicar que está pronto para uso.
+5. Display LCD --> Usuário (Piloto de Teste): o usuário identifica por meio do painel que a solução está pronta para uso.
+6. Usuário (Piloto de Teste) --> Painel: pressiona o botão (botão 2) para troca de pista;
+7. Painel --> Microcontrolador (ESP32): sinaliza que o botão (botão 2) foi pressionado;
+8. Microcontrolador --> Display LCD: mostra nova opção de pista.
+9. Usuário (Piloto de Teste) --> Painel: pressiona o botão (botão 3) de seleção pista.
+10. Painel --> Microcontrolador (ESP32): indica que o botão (botão 3) foi pressionado.
+11. Microcontrolador (ESP32) --> Display LCD: troca a mensagem na tela para indicar que uma pista foi selecionada e o teste iniciará.
+12. Usuário (Piloto de Teste) --> Display LCD: visualiza a mensagem e inicia o teste. 
+13. Microcontrolador (ESP32) --> Sensores (acelerômetro e sensor piezoelétrico): assim que a coleta de dados inicia, o microcontrolador captura e armazena os dados dos sensores.
+14. Microcontrolador (ESP32) --> Cartão micro SD: o microcontrolador realiza uma cópia dos dados coletados independentemente de haver conexão com rede Wi-Fi.
+15. Usuário (Piloto de Teste) --> Painel: o piloto finaliza o teste e pressiona o botão 1.
+16. Microcontrolador (ESP32) --> LED Verde: o LED verde é ligado quando o microcontrolador identifica a conexão com rede Wi-Fi.  
+17. Microcontrolador (ESP32) --> Cartão micro SD: o microcontrolador busca os dados mais recentes armazenados dentro do cartão micro SD.
+18. Microcontrolador (ESP32) --> Broker MQTT: o microcontrolador se utiliza do protocolo MQTT (QoS = 2) para envio dos dados para armazenamento na plataforma em nuvem (Ubidots).
+19. Broker MQTT --> Plataforma de Armazenamento em Nuvem (Ubidots): utilizando o protocolo MQTT (Subscriber) os dados são enviados para a plataforma de armazenamento dos dados em nuvem (Ubidots). 
+20. Plataforma de Visualização de Dados (Ubidots) --> Plataforma de Armazenamento em Nuvem (Ubidots): a plataforma de visualização está, constantemente, requerindo a atualização dos dados que estão armazenados. 
+21. Usuário (Engenheiro de Simulação) --> Plataforma de Visualização de Dados (Ubidots): o engenheiro de simulação confere os dados mais atualizados na plataforma de visualização.     
+
+- Trecho de código que permite este fluxo: 
+
+```.c++
+
+// Arquivo LCD.cpp (Dentro da pasta src/firmware/LED)
+
+//Variáveis de controle para a escolha das pistas para o teste
+bool _teste = false;
+bool _pistaEscolhida = false;
+int _tipoPista = 0;
+
+//Pinos dos botões.
+const uint8_t botaoSelecionaPista = 13;
+const uint8_t botaoConfirmaPista = 14;
+const uint8_t botaoFinalizaTeste = 27;
+
+//Variáveis para controle de tempo e de debounce dos botões.
+unsigned long ultimoMomentoEmQueOBotaoFoiApertado = 0;
+const unsigned long debounce = 300;
+
+//Função para inicializar o display lcd.
+void iniciarLCD() {
+    //Iniciando lcd, ligando sua luz de fundo e limpando seu visor.
+    lcd.init();
+    lcd.backlight();
+    lcd.clear();
+
+    //Posicionando o texto inicial no LCD.
+    lcd.setCursor(0,0); 
+    lcd.print("Clique no botao");
+    lcd.setCursor(0,1); 
+    lcd.print("iniciar");
+
+    //Configurando os botões para entrada.
+    pinMode(botaoSelecionaPista, INPUT_PULLUP);
+    pinMode(botaoConfirmaPista, INPUT_PULLUP);
+    pinMode(botaoFinalizaTeste, INPUT_PULLUP);
+}
+
+//Função para gerenciar o teste (verificando se ele foi finalizado ou não).
+void gerenciarBotaoTeste() {
+    int estadoDoBotaoFinalizaTeste = digitalRead(botaoFinalizaTeste);
+    if (estadoDoBotaoFinalizaTeste == LOW && millis() - ultimoMomentoEmQueOBotaoFoiApertado > debounce) {
+        _teste = !_teste;
+        lcd.clear();
+
+        //Se o teste estiver sendo feito, aparece "Teste iniciado!" no LCD. Se não, exibe que o teste terminou, reseta a escolha da pista e apaga o LED.
+        if(_teste){
+             //Reinicia a pista ao iniciar um novo teste.
+             _pistaEscolhida = false;
+             _tipoPista = 0;
+             ledInicioTeste.desligarLed();
+             lcd.print("Teste iniciado!");
+        }else{
+            lcd.print("Teste finalizado!");
+            lcd.setCursor(0,1);
+            lcd.print("Salvo no cartao");
+            _pistaEscolhida = false;
+            ledInicioTeste.desligarLed();
+        }
+
+        ultimoMomentoEmQueOBotaoFoiApertado = millis();
+    }
+}
+
+//Função para mostrar o estado do teste.
+bool testeAtivo() { 
+    return _teste; 
+}
+
+//Função para selecionar.
+void selecionarPista() {
+    //Se a pista já foi escolhida anteriormente, sai da função e não permite alterar novamente, o que é feito por meio do return.
+    if (_pistaEscolhida){
+        return;
+    }
+
+    //Configurações do LCD para mostrar a parte de seleção de pista.
+    lcd.setCursor(0,0); 
+    lcd.print("Escolha pista:");
+    lcd.setCursor(0,1); 
+    lcd.print("                ");
+    lcd.setCursor(0,1);  
+
+    //Verificação dos tipos de pista disponíveis (conforme mencionado pelo parceiro na sprint review 3).
+    switch(_tipoPista){
+        case 0:
+            lcd.print("600 m");
+            break;
+        case 1:
+            lcd.print("20 km");
+            break;
+        case 2:
+            lcd.print("Circuito livre");
+            break;
+        default:
+            lcd.print("Nenhuma pista");
+            break;
+    }
+   
+  
+    //Registrando o momento atual do botão de selecionar pista.
+    unsigned long momentoAtual = millis();
+
+    //Alternando os tipos de pista.
+    if (!digitalRead(botaoSelecionaPista) && momentoAtual - ultimoMomentoEmQueOBotaoFoiApertado > debounce) {
+        _tipoPista = (_tipoPista + 1) % 3;
+        ultimoMomentoEmQueOBotaoFoiApertado = momentoAtual;
+    }
+
+    //Verificando se a pista escolhida foi confirmada.
+    if (!digitalRead(botaoConfirmaPista) && momentoAtual - ultimoMomentoEmQueOBotaoFoiApertado > debounce) {
+        _pistaEscolhida = true;
+        lcd.clear();
+        lcd.print("Pista confirmada!");
+        ultimoMomentoEmQueOBotaoFoiApertado = momentoAtual;
+    }
+}
+
+//Função para retornar se a pista foi escolhida ou não.
+bool pistaEscolhida() { 
+    return _pistaEscolhida; 
+}
+
+//Função para retornar o tipo de pista escolhida.
+int tipoDePista() { 
+    return _tipoPista; 
+}
+
+//Função para retornar o nome da pista.
+String obterNomePista() {
+    switch (_tipoPista) {
+        case 0:
+            return "600 m";
+        case 1:
+            return "20 km";
+        case 2:
+            return "Circuito livre";
+        default:
+            return "Nenhuma pista encontrada, meu caro dev!";
+    }
+}
+
+//Função para atualizar o LCD.
+void atualizarLCD(float ax, float ay, float az, int vib) {
+    static unsigned long ultimoMomentoAtualizacao = 0;  
+    unsigned long agora = millis();
+
+    //Mostrar média das acelerações no LCD.
+    float mediaAceleracoes = (ax + ay + az)/3;
+
+    //Se a pista foi escolhida, os dados de aceleração no eixo x e de vibração do piezo vão sendo atualizados no display a cada 500 ms.
+    if (_pistaEscolhida && (agora - ultimoMomentoAtualizacao) > 500) {
+        lcd.setCursor(0,0);
+        lcd.print("Acel.: "); 
+        lcd.print(mediaAceleracoes, 2);
+        lcd.print(" m/s2"); 
+
+        lcd.setCursor(0,1);
+        lcd.print("Vibr: "); 
+        lcd.print((vib / 4095.0) * 100.0, 2);
+        lcd.print("   ");
+        
+        ultimoMomentoAtualizacao = agora;  
+    }
+}
+
+```
+
+&ensp; A seguir, contamos com o arquivo que permite o funcionamento esperado dos LEDs implementados no protótipo: 
+
+``` .c++
+
+// Arquivo LED.h (Dentro da pasta src/firmware/LED)
+
+//Classe do LED.
+class Led{
+  private:
+    int _led;
+  public:
+    //Método construtor.
+    Led(int led); 
+
+    //Função para definir o led como input ou output.
+    void iniciarLed();
+
+    //Função para ligar o led.
+    void ligarLed();
+
+    //Função para desligar o led.
+    void desligarLed();
+};
+
+//Indicando que existe uma instância externa da classe Led.
+extern Led ledInicioTeste;
+extern Led ledWifi;
+
+```
+
+&ensp; Abaixo se encontram os códigos que possibilitam a captura dos dados por meio dos sensores implementados:
+
+``` .c++
+
+// Arquivo acelerometro.cpp (Dentro da pasta src/firmware/Sensores/Acelerometro)
+
+//Inicializando o acelerômetro.
+void Acelerometro::iniciarAcelerometro(){
+    acelerometro.begin();
+}
+
+//Pegando a aceleração no eixo x.
+float Acelerometro::lerAceleracaoNoEixoX(){
+    sensors_event_t a, g, temp;
+    acelerometro.getEvent(&a, &g, &temp);
+    return fabs(a.acceleration.x);
+}
+
+//Pegando a aceleração no eixo y.
+float Acelerometro::lerAceleracaoNoEixoY(){
+    sensors_event_t a, g, temp;
+    acelerometro.getEvent(&a, &g, &temp);
+    return fabs(a.acceleration.y);
+}
+
+//Pegando a aceleração no eixo z.
+float Acelerometro::lerAceleracaoNoEixoZ(){
+    sensors_event_t a, g, temp;
+    acelerometro.getEvent(&a, &g, &temp);
+    return fabs(a.acceleration.z);
+}
+
+```
+
+``` .c++
+
+// Arquivo piezoeletrico.cpp (Dentro da pasta src/firmware/Sensores/Piezoeletrico)
+
+//Portas do piezoelétrico.
+const uint8_t pinoPiezo = 34;
+
+//Inicializando piezoelétrico.
+void iniciarPiezo() {
+    pinMode(pinoPiezo, INPUT);
+}
+
+//Função para a leitura do piezo.
+int lerPiezo(){ 
+    return analogRead(pinoPiezo); 
+}
+
+```
+
+&ensp; A seguir se encontram os dados que falam sobre o armazenamento dos dados no cartão de memória micro SD:
+
+```.c++
+
+// Arquivo CartaoSD.cpp (Dentro de src/firmware/CartaoSD) 
+
+//Variável para guardar o nome do arquivo .csv
+String nomeDoArquivo = "";
+
+bool initSD() {
+    //Pino CS do módulo SD.
+    const uint32_t CS = 5;
+
+    //Print para mostrar a inicialização do SD.
+    Serial.println("Iniciando SD...");
+
+    //Inicializando as portas do CLK, do MISO e do MOSI (respectivamente).
+    SPI.begin(18, 19, 23);
+
+    //Verificando se o SD inicializa corretamente.
+    if (!SD.begin(CS, SPI, 4000000)) {
+        Serial.println("Falha ao iniciar SD! Meu caro dev, confira as conexões físicas do seu módulo, se o seu cartão de memória está formatado em FAT32 ou se o seu módulo SD está com defeito de hardware.");
+        return false;
+    }
+
+    //Mostrando quando o SD inicializa corretamente.
+    Serial.println("SD iniciado com sucesso, meu caro dev!");
+    return true;
+}
+
+//Função para iniciar o arquivo .csv com os dados dos sensores.
+void iniciarArquivoCsv(){
+    int maiorIndice = -1;
+
+    //Abrindo o diretório raiz do SD.
+    File root = SD.open("/");
+    File arquivo = root.openNextFile();
+    String arquivoMaisRecente = "";
+
+    
+    //Lógica para nomeação dos arquivos .csv de teste.
+    //Em linhas gerais, todos os arquivos existentes são percorridos para descobrir qual é o último testeX_dados.csv
+    while(arquivo){
+        if(!arquivo.isDirectory()){
+            String nomeArquivo = String(arquivo.name());
+
+            //Filtrando arquivos no formato testeX_dados.csv
+            if(nomeArquivo.startsWith("teste") && nomeArquivo.indexOf("_dados") != -1){
+                //Extraindo o número entre "teste" e "_dados".
+                int inicio = nomeArquivo.indexOf("teste") + 5;
+                int fim = nomeArquivo.indexOf("_dados");
+                int numero = nomeArquivo.substring(inicio, fim).toInt();
+
+                //Verificando se o número é válido e maior que os anteriores.
+                if(fim > inicio && numero >= 0 && numero < 100000){
+                    if (numero > maiorIndice) {
+                        maiorIndice = numero;
+                        arquivoMaisRecente = "/" + nomeArquivo;
+                    }
+                }
+            }
+        }
+        File anterior = arquivo;
+        arquivo = root.openNextFile();
+        anterior.close();
+    }
+
+    root.close();
+
+    //Basicamente, o próximo arquivo será o último índice encontrado + 1.
+    int novoIndiceDeArquivo = maiorIndice + 1;
+    nomeDoArquivo =  "/teste" + String(novoIndiceDeArquivo) + "_dados.csv";
+    
+    Serial.println(novoIndiceDeArquivo);
+
+    //Se já existir o nome do arquivo, remove (garantia de arquivo limpo).
+    if (SD.exists(nomeDoArquivo)) {
+        SD.remove(nomeDoArquivo);
+    }
+
+    //Criando o novo arquivo.
+    File arquivoNovo = SD.open(nomeDoArquivo, FILE_WRITE);
+
+    if(arquivoNovo){
+        //Primeira linha do .csv: nome da pista selecionada.
+        String pista = "Pista: " + obterNomePista();
+        arquivoNovo.println(pista);
+
+        //Cabeçalhos para os dados dos sensores.
+        arquivoNovo.println("aceleracao_x,piezo,aceleracao_y,aceleracao_z");
+        arquivoNovo.close();
+        Serial.println("Arquivo que foi criado: ");
+        Serial.println(nomeDoArquivo);
+    }else{
+        Serial.println("Não tem nenhum arquivo, meu caro dev!");
+    }
+}
+
+
+//Função para gravar dados dos sensores no .csv
+void gravarLinhaNoCsv(float ax, float piezo, float ay, float az){
+    //Se não existe arquivo criado, não faz nada.
+    if(nomeDoArquivo == ""){
+        return;
+    } 
+
+    //Abrindo o arquivo .csv no modo append (gravar no final do .csv de maneira iterativa).
+    File arquivo = SD.open(nomeDoArquivo, FILE_APPEND);
+
+    //Se o arquivo existe, é criado um .csv com os dados dos sensores. Se não, aparece que o arquivo não existe.
+    if(arquivo){
+        arquivo.print(ax);
+        arquivo.print(",");
+        arquivo.print(piezo);
+        arquivo.print(",");
+        arquivo.print(ay);
+        arquivo.print(",");
+        arquivo.println(az);
+        arquivo.close();
+    }else{
+        Serial.println("O arquivo não existe, meu caro dev!");
+    }
+}
+
+
+//Função para verificar se existe o arquivo com dados para enviar posteriormente ao Ubidots.
+bool existeArquivoParaEnviar(){
+    //Abrindo a raiz dos arquivos.
+    File root = SD.open("/");
+    File arquivo = root.openNextFile();
+    bool existeArquivo = false;
+
+    while(arquivo){
+        if(!arquivo.isDirectory()){
+            String nomeArquivo = String(arquivo.name());
+
+            //Arquivo válido para envio: termina com _dados.csv e não tem _OK.csv (ainda não enviado).
+            if(nomeArquivo.endsWith("_dados.csv") && nomeArquivo.indexOf("_OK.csv") == -1){
+                existeArquivo = true;
+                arquivo.close();
+                break;
+            }
+        }
+
+        File anterior = arquivo;
+        arquivo = root.openNextFile();
+        anterior.close();
+    }
+
+    root.close();
+    return existeArquivo;
+}
+
+//Função para retornar o próximo arquivo .csv para enviar.
+String pegarNomeCsv(){
+    File root = SD.open("/");
+    File arquivo = root.openNextFile();
+    String nomeEncontrado = "";
+
+    while(arquivo){
+        if(!arquivo.isDirectory()){
+            String nomeArquivo = String(arquivo.name());
+            if(nomeArquivo.endsWith("_dados.csv") && nomeArquivo.indexOf("_OK.csv") == -1){
+                nomeEncontrado = "/" + nomeArquivo;
+                arquivo.close();
+                break;
+            }
+        }
+
+        File anterior = arquivo;
+        arquivo = root.openNextFile();
+        anterior.close();
+    }
+
+    root.close();
+    return nomeEncontrado;
+}
+
+//Função para enviar os dados para o Ubidots.
+bool enviarArquivoParaUbidots(String nome) {
+    //Garantindo o formato "/nome.csv" para os arquivos .csv
+    if(!nome.startsWith("/")){
+        nome = "/" + nome;
+    }
+
+    File arquivo = SD.open(nome);
+    if (!arquivo) {
+        Serial.println("Erro ao abrir arquivo para envio.");
+        return false;
+    }
+
+    //Leitura dos arquivos linha por linha.
+    while (arquivo.available()) {
+        String linha = arquivo.readStringUntil('\n');
+        linha.trim();
+
+        //Ignorando linhas muito curtas (pode ser a linha da pista ou vazias).
+        if (linha.length() < 3) {
+            continue;
+        }
+
+        //Dividindo a linha pelos 4 valores separados por vírgula.
+        int p1 = linha.indexOf(',');
+        int p2 = linha.indexOf(',', p1 + 1);
+        int p3 = linha.indexOf(',', p2 + 1);
+
+        //Convertendo cada parte da linha para float.
+        float ax = linha.substring(0, p1).toFloat();
+        float piezo = linha.substring(p1 + 1, p2).toFloat();
+        float ay = linha.substring(p2 + 1, p3).toFloat();
+        float az = linha.substring(p3 + 1).toFloat();
+
+        //Envio dos dados para o Ubidots.
+        publicarUbidots(ax, piezo, ay, az);
+        delay(100);
+    }
+
+    arquivo.close();
+    return true;
+}
+
+//Função para pegar o .csv mais antigo para enviar para o Ubidots (em caso do teste sem internet).
+String pegarCsvMaisAntigo() {
+    File root = SD.open("/");
+    File arquivo = root.openNextFile();
+    int menorIndice = 99999;
+    String arquivoMaisAntigo = "";
+
+    while (arquivo) {
+        if (!arquivo.isDirectory()) {
+            String nome = String(arquivo.name());
+
+            if (nome.endsWith("_dados.csv") && nome.indexOf("_OK") == -1) {
+                int inicio = nome.indexOf("teste") + 5;
+                int fim = nome.indexOf("_dados");
+
+                //Busca o menor índice para obter o arquivo mais antigo. Primeiro, é necessário mandar os dados mais antigos para depois enviar os mais recentes.
+                if (inicio >= 0 && fim > inicio) {
+                    int numero = nome.substring(inicio, fim).toInt();
+                    if (numero < menorIndice) {
+                        menorIndice = numero;
+                        arquivoMaisAntigo = "/" + nome;
+                    }
+                }
+            }
+        }
+
+        File anterior = arquivo;
+        arquivo = root.openNextFile();
+        anterior.close();
+    }
+
+    root.close();
+    return arquivoMaisAntigo;
+}
+
+```
+
+&ensp; A seguir temos o código que permite a entrega dos dados coletados ao servidor de software Ubidots: 
+
+``` .c++
+
+// Arquivo Ubidots.cpp (Dentro de src/firmware/Ubidots)
+
+//Credenciais de rede (WI-FI).
+const char* WIFI_SSID = "Inteli.Iot";
+const char* WIFI_PASS = "XXXXXXXXXXXXXXXXX";
+
+//Configurações específicas do dispositivo que o grupo criou no Ubidots.
+const char *UBIDOTS_TOKEN = "BBUS-EexT5ssIh7ERLarUqaqF6BCm0O675z";
+const char *DEVICE_LABEL = "g1_t15_barbegazi";
+const char *VARIABLE_LABEL1 = "acelerometro_x";
+const char *VARIABLE_LABEL2 = "piezoeletrico";
+const char *VARIABLE_LABEL3 = "acelerometro_y";
+const char *VARIABLE_LABEL4 = "acelerometro_z";
+const char *CLIENT_ID = "mari";
+
+//Criando uma instância da classe Ubidots.
+Ubidots ubidots(UBIDOTS_TOKEN, CLIENT_ID);
+
+//Variáveis de controle para a publicação dos dados dos sensores no Ubidots.
+unsigned long temporizadorParaPublicacao = 0;
+const int FREQUENCIA_DE_PUBLICACAO = 3000;
+
+//Função padrão do Ubidots para realizar a comunicação via MQTT.
+void callback(char *topico, byte *dadosSensores, unsigned int tamanhoDados) {
+    Serial.print("Mensagem [");
+    Serial.print(topico);
+    Serial.print("] ");
+    for (int i = 0; i < tamanhoDados; i++) {
+        Serial.print((char)dadosSensores[i]);
+    }
+    Serial.println();
+}
+
+//Função para inicializar o Ubidots.
+void iniciarUbidots() {
+    ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+    ubidots.setCallback(callback);
+    ubidots.setup();
+    ubidots.reconnect();
+}
+
+//Função para publicar os dados dos sensores no Ubidots.
+void publicarUbidots(float ax, float piezo, float ay, float az) {
+    //Se o Ubidots não está conectado, ele é forçado a se reconectar.
+    if (!ubidots.connected()){
+        ubidots.reconnect();
+    }
+
+    //Se o intervalo de publicação de dados já passou, basicamente é iniciada uma nova publicação.
+    if (millis() - temporizadorParaPublicacao > FREQUENCIA_DE_PUBLICACAO) {
+        ubidots.add(VARIABLE_LABEL1, ax);
+        ubidots.add(VARIABLE_LABEL2, piezo);
+        ubidots.add(VARIABLE_LABEL3, ay);
+        ubidots.add(VARIABLE_LABEL4, az);
+
+        ubidots.publish(DEVICE_LABEL);
+        temporizadorParaPublicacao = millis();
+    }
+
+}
+
+//Função para manter a comunicação com o Ubidots via MQTT de forma contínua.
+void ubidotsLoop() {
+    ubidots.loop()
+
+```
+
+- Diagrama de sequência UML deste fluxo de visualização de dados, desta vez para usuário que acessam por meio de dispositivo móvel:
+
+<div align= "center">
+
+ <p> Figura X - Diagrama de Sequência Sobre a Utilização do Sistema na Visão do Piloto de Teste </p>
+
+ ![Diagrama de Sequência 2](<../assets/DS - 2.png>)
+
+ <p> Fonte: material produzido pelos autores (2025). </p> 
+</div>
+
+<br>
+
+&ensp; A implementação do protótipo validou a arquitetura proposta nas seções anteriores. Os casos de teste demonstraram que o sistema cumpre os requisitos de usabilidade e feedback: o comportamento do LED Vermelho mostrou-se eficaz para alertar o piloto sobre o estado operacional do dispositivo, evitando erros de operação durante a coleta. Além da garantia da integridade dos dados que estão sendo coletados, armazenados e compartilhados por meio dos protocolos mencionados nos diagramas. 
+
+###### [Casos de teste]
+
+&ensp; Os casos de teste tem o objetivo de validar de forma eficaz o funcionamento de soluções propostas. Nesta seção, os casos de teste foram pensados em validar de forma visual o que as personas desenvolvidas podem experienciar ao entrar em contato com a solução. Com isto, decidimos realizar casos de testes centrais pensando em como os usuários irão interagir com a solução. Portanto, no quadro abaixo, você encontra a descrição e elaboração dos casos de teste:  
+
+<p align= "center" > Quadro X - Casos de Teste do Protótipo Físico do Projeto (Online) </p>
+
+| # | Descrição | Objetivo | Pré-condição | Procedimento do teste | Resultado esperado | Observações |
+|----|-------------|-----------|---------------|---------------|--------------------|-----------|
+| 1 | Feedback de inicialização | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado. | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrito no manual de instruções, conectado a uma fonte de 5V. | O piloto de teste verifica se o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
+| 2 | Conexão com rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi para que aconteça o envio dos dados coletados durante a execução do teste. | Se o dispositivo estiver conectado a rede Wi-Fi, o LED verde se apresentará ativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V e estar próximo a rede Wi-Fi definida. | O LED está ativo | Sucesso |
+| 3 | Modo Offline | O protótipo sinaliza para o usuário piloto de teste que o dispositivo não está em conexão com rede Wi-Fi. | Se o dispositivo não estiver em conexão a rede Wi-Fi, o LED verde se apresentará inativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V e estar longe da rede Wi-Fi definida. | O LED está apagado | Sucesso |
+| 4 | Visualização dos dados coletados por meio da plataforma | O engenheiro de simulação visualiza e exporta os dados coletados na plataforma de visualização. | Ao findar do teste, se o dispositivo estiver conectado a rede Wi-Fi, os dados coletados serão visualizados na plataforma de visualização de dados. | O teste foi finalizado e o dispositivo está em um local de conexão de rede Wi-Fi. | Os dados foram enviados para a plataforma | Sucesso |
+
+<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+
+&ensp; Para validação do teste, você pode acessar os seguintes links para visualizar os vídeos de cada um dos testes propostos no quadro acima: 
+
+[Caso de teste 1 e 2]: https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing
+[Caso de teste 1 e 3]: https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing
+[Caso de teste 4]: (Link do Video).
+
+Para ilustrar a plataforma de visualização de dados (mencionado no caso de teste 4), deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
+
+
+<p align = "center"> Figura X - Frontend Ubidots </p>
+
+![visualização de dados](../assets/dashboard-V3.png)
+
+<p align = "center"> Fonte: material produzido pelos autores (2025). </p>
+
+&ensp;Desta forma, podemos concluir que a sequência de ações propostas nos diagramas UML nesta seção são verdadeiros e condizem com o que acontece em uma situação real. 
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
