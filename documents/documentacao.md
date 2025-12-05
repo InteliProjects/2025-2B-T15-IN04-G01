@@ -1952,8 +1952,9 @@ void ubidotsLoop() {
 
 |Caso de teste | Objetivo | Pré-condição | Passo a passo | Resultado esperado | Status |
 |-------------|-----------|---------------|---------------|--------------------|-----------|
-|O protótipo está pronto para configuração | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrico no manual de instruções, conectado a uma fonte de 5V | 1. O piloto de teste verifica de o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
-|O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi|   |||||
+|O dispositivo está pronto para configuração | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrico no manual de instruções, conectado a uma fonte de 5V | 1. O piloto de teste verifica de o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
+| Dispositivo conectado a rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi para que aconteça o envio dos dados coletados durante a execução do teste. | Se o dispositivo estiver conectado a rede Wi-Fi, o lED verde se apresentará ativo. | 1. o piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V. 2. estar próximo a rede Wi-Fi definida. | O LED está ativo | Sucesso |
+| Dispositivo desconectado a rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste que o dispositivo não está em conexão com rede Wi-Fi. | Se o dispositivo não estiver em conexão a rede Wi-Fi, o LED verde se apresentará inativo. | 1. o piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V. 2. estar longe da rede Wi-Fi definida. | O LED está apagado | Sucesso |
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
