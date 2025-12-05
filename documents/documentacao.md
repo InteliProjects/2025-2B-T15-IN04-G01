@@ -1237,7 +1237,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 &ensp; O protótipo físico do projeto (online), se trata da forma como a solução se comportará durante o uso deste após a implementação. Temos como objetivo apresentar ao usuário de maneira simplificada os processos que estão por trás da solução já implementada. Porém, antes de seguir com o planejado para esta seção, é importante que você saiba de alguns termos que aparecerão em nossos diagramas e fluxos de sequência. Estes termos estão presentes no presente glossário:
 
-###### [Glossário]
+###### [Glossário técnico]
 
 - ACK (Acknowledgment): sinal de confirmação de recebimento. Ele aparece durante a transferencia de dados.
 - QoS 2 (Quality of Service): o QoS se trata do nível de garantia que a mensagem vai chegar ao destino, sendo como um "acordo" entre quem envia e quem recebe a mensagem. O QoS 2 em específico é o mais seguro nível de confirmação de envio, pois ele se certifica de comunicar ambas as partes do envio e recebimento da mensagem.  
