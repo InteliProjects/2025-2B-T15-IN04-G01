@@ -1235,7 +1235,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 ### 3.4.4. Protótipo Físico do Projeto (online) 
 
-&ensp; O protótipo físico de projeto (online), se trata da forma como a solução se comportará durante o uso deste após a implementação. Temos como objetivo apresentar ao usuário de maneira simplificada os processos que estão por trás da solução já implementada. Porém, antes de seguir com o planejado para esta seção, é importante que você saiba de alguns termos que aparecerão em nossos diagramas e fluxos de sequência. Estes termos estão presentes no presente glossário:
+&ensp; O protótipo físico do projeto (online), se trata da forma como a solução se comportará durante o uso deste após a implementação. Temos como objetivo apresentar ao usuário de maneira simplificada os processos que estão por trás da solução já implementada. Porém, antes de seguir com o planejado para esta seção, é importante que você saiba de alguns termos que aparecerão em nossos diagramas e fluxos de sequência. Estes termos estão presentes no presente glossário:
 
 ###### [Glossário]
 
@@ -1249,7 +1249,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 ###### Diagrama 1: Visualização Remota dos Dados (Fluxo Online)
 
-&ensp; Este diagrama se trata da forma como o sistema se comporta com a interação do usuário Engenheiro de Simulação quando ele tentar acessar os dados mais recentes coletados pelo protótipo. É importante ressaltar que o a plataforma de visualização de dados está em constante busca pela atualização da apresentação dos dados, sendo assim ele também verifica se houveram dados captados que não foram adicionados a plataforma. Desta forma, confira abaixo a descrição deste fluxo online de visualização dos dados. 
+&ensp; Este diagrama se trata da forma como o sistema se comporta com a interação do usuário Engenheiro de Simulação quando ele tentar acessar os dados mais recentes coletados pelo protótipo. É importante ressaltar que a plataforma de visualização de dados está em constante busca pela atualização da apresentação dos dados, sendo assim ele também verifica se houveram dados captados que não foram adicionados a plataforma. Desta forma, confira abaixo a descrição deste fluxo online de visualização dos dados. 
 
 - Descrição da Visualização Remota dos Dados (Fluxo Online):
 
@@ -1549,7 +1549,7 @@ extern Led ledWifi;
 
 ```
 
-&ensp; Abaixo se encontra os códigos que possibilita a captura dos dados por meio dos sensores implementados:
+&ensp; Abaixo se encontram os códigos que possibilitam a captura dos dados por meio dos sensores implementados:
 
 ``` .c++
 
