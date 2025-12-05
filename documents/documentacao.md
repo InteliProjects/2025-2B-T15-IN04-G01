@@ -995,7 +995,7 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 
 &nbsp; &nbsp; &nbsp; &nbsp;Primeiramente, pode-se mencionar os seguintes componentes físicos foram utilizados no que se refere à arquitetura (quadro x):
 
-<p align="center"> Quadro X - Quadro dos componentes físicos usados </p>
+<p align="center"> Quadro 6 - Quadro dos componentes físicos usados </p>
 
 | **Componente**                     | **Descrição**                                                                                                                                                             | **Tipo**               |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
@@ -1073,7 +1073,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 &nbsp;&nbsp;&nbsp;&nbsp;Para garantir o pleno funcionamento do projeto foram desenvolvidos casos de teste que simulam situações que poderiam acontecer, com o objetivo de detectar erros e corrigi-los.
 
 <div align = "center">
-<p>Quadro 6 - Quadro de Testes</p>
+<p>Quadro 7 - Quadro de Testes</p>
 
 | **#** | **Bloco**           | **Componente de entrada**                             | **Leitura da entrada**                               | **Componente de saída** | **Leitura da saída**      | **Descrição**                                                                                                                                                                                               |
 | ----------- | ------------------------- | ----------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------ | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1155,7 +1155,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 &nbsp;&nbsp;&nbsp;&nbsp;Após realizar a simulação e os testes no Wokwi (realizados na sprint 1), realizou-se o protótipo físico offline da solução proposta. Tal etapa é crucial, tendo em vista que o próximo passo é o desenvolvimento do protótipo com os protocolos MQTT e I2C. Nesse sentido, a testagem deste protótipo levou em consideração os seguintes casos de teste (quadro 7), a fim de averiguar diversos cenários (inclusive de falha) de execução da solução:
 
 <div align = "center">
-    <p>Quadro 7 - casos de teste do protótipo físico (offline)</p>
+    <p>Quadro 8 - casos de teste do protótipo físico (offline)</p>
 
 | **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** |
 |------|---------------|-----------------|----------------------------|-------------------------------------|----------------|
@@ -1230,7 +1230,7 @@ Os resultados dos casos de teste realizados podem ser visualizados na tabela aba
 
 
 <div align = "center">
-    <p>Quadro 8 - casos de teste do protótipo com protocolo MQTT e I2C </p>
+    <p>Quadro 9 - casos de teste do protótipo com protocolo MQTT e I2C </p>
 
 | # | Configuração do ambiente | Ação do usuário | Resposta esperada do sistema |
 |---|---|---|---|
@@ -1355,7 +1355,7 @@ void publicarUbidots(float ax, float piezo, float ay, float az) {
 
 <div align="center">
 
- <p> Figura X - Diagrama de Sequência sobre a Visualização de Dados Coletados </p>
+ <p> Figura 33 - Diagrama de Sequência sobre a Visualização de Dados Coletados </p>
 
  ![Diagrama de Sequência 1](<../assets/DS - 1.png>)
 
@@ -1976,7 +1976,7 @@ void ubidotsLoop() {
 
 <div align= "center">
 
- <p> Figura X - Diagrama de Sequência Sobre a Utilização do Sistema na Visão do Piloto de Teste </p>
+ <p> Figura 34 - Diagrama de Sequência Sobre a Utilização do Sistema na Visão do Piloto de Teste </p>
 
  ![Diagrama de Sequência 2](<../assets/DS - 2.png>)
 
@@ -1991,7 +1991,7 @@ void ubidotsLoop() {
 
 &ensp; Os casos de teste tem o objetivo de validar de forma eficaz o funcionamento de soluções propostas. Nesta seção, os casos de teste foram pensados em validar de forma visual o que as personas desenvolvidas podem experienciar ao entrar em contato com a solução. Com isto, decidimos realizar casos de testes centrais pensando em como os usuários irão interagir com a solução. Portanto, no quadro abaixo, você encontra a descrição e elaboração dos casos de teste:  
 
-<p align= "center" > Quadro X - Casos de Teste do Protótipo Físico do Projeto (Online) </p>
+<p align= "center" > Quadro 10 - Casos de Teste do Protótipo Físico do Projeto (Online) </p>
 
 | # | Descrição | Objetivo | Pré-condição | Procedimento do teste | Resultado esperado | Observações |
 |----|-------------|-----------|---------------|---------------|--------------------|-----------|
@@ -2011,7 +2011,7 @@ void ubidotsLoop() {
 Para ilustrar a plataforma de visualização de dados (mencionado no caso de teste 4), deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
 
 
-<p align = "center"> Figura X - Frontend Ubidots </p>
+<p align = "center"> Figura 35 - Frontend Ubidots </p>
 
 ![visualização de dados](../assets/dashboard-V3.png)
 
@@ -2155,7 +2155,7 @@ $$
 ### Cálculos e Montagem do Circuito
 &emsp;Os cálculos de resistência de constante de tempo foram feitos sobre o seguinte circuito:
 
-<p align="center"> Figura 33 - Diagrama do circuito</p>
+<p align="center"> Figura 36 - Diagrama do circuito</p>
 <div align = "center">
    <img src="../assets/circuito.png">
 </div>
@@ -2201,7 +2201,7 @@ $$ τ ~= 61,14 s $$
 
 #### Montagem 
 
-<p align="center"> Figura 34 - Circuito físico</p>
+<p align="center"> Figura 37 - Circuito físico</p>
 <img src="../assets/circuitoRC.jpg">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
@@ -2293,7 +2293,7 @@ void loop() {
 
 &emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo (o código do gráfico se encontra no arquivo grafico.py):
 
-<p align="center"> Figura 35 - Gráfico de Tensão (V) por Tempo (S)</p>
+<p align="center"> Figura 38 - Gráfico de Tensão (V) por Tempo (S)</p>
 <img src="../assets/grafico-corrigido.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
