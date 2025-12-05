@@ -22,6 +22,8 @@
 
 [3. Desenvolvimento e Resultados](#c3)
 
+[3.4.6 Teste de Guerrilha](#c06)
+
 [4. Conclusões e Recomendações](#c4)
 
 [5. Referências](#c5)
@@ -991,6 +993,8 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 &ensp; O informativo complementa o objetivo do desenvolvimento da arquitetura da solução, demonstrando passo a passo de que forma o dispositivo funcionará e se comunicará com a plataforma de visualização de dados. Em conclusão, percebe-se a utilização deste planejamento se mostrou de suma importância para prosseguir no desenvolvimento do dispositivo da solução. 
 
 ### 3.3.4. Arquitetura do protótipo
+_Link do vídeo de explicação da arquitetura do protótipo: https://drive.google.com/drive/folders/13j7DvF2h0nik-geBUXtoJtZ2hjYlSCG5?usp=sharing_
+
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, a arquitetura do protótipo IoT consiste em como um sistema será estruturado, mostrando componentes físicos (sensores, microcontroladores etc) e sua interação com as tecnologias usadas, a exemplo de banco de dados. Nesse sentido, esta seção apresenta a arquitetura do protótipo Barbegazi, demonstrando sua estrutura de funcionamento completa, desde a obtenção dos dados por meio dos sensores e seu armazenamento em um cartão de memória até seu envio via MQTT para um dashboard no Ubidots, dashboard este que é visualizado pelo usuário. Por fim, destaca-se que foram identificadas conexões com e sem fio por meio das ligações entre os componentes e as tecnologias, com o objetivo de apresentar com mais clareza ainda a forma de funcionamento do protótipo.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Primeiramente, pode-se mencionar os seguintes componentes físicos foram utilizados no que se refere à arquitetura (quadro x):
@@ -2006,7 +2010,7 @@ void ubidotsLoop() {
 
 [Caso de teste 1 e 2]: https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing
 [Caso de teste 1 e 3]: https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing
-[Caso de teste 4]: (Link do Video).
+[Caso de teste 4]: https://drive.google.com/file/d/1V918w86WncZriNogZIEXDBEyBb32I5A0/view?usp=sharing.
 
 Para ilustrar a plataforma de visualização de dados (mencionado no caso de teste 4), deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
 
@@ -2024,7 +2028,7 @@ Para ilustrar a plataforma de visualização de dados (mencionado no caso de tes
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-### 3.4.6. Teste de Guerrilha
+### <a name="c6"></a> 3.4.6. Teste de Guerrilha
 
 &ensp; Testes de guerrilha são testes de sotware e/ou hardware que acontecem sem a realização da escolha de qual público em específico testará a solução desenvolvida. Ao longo desta seção, você encontrará um relatório sobre a execução deste teste com a solução desenvolvida: Barbegazi. 
 
