@@ -1249,7 +1249,7 @@ Os testes realizados demonstraram que o sistema atende plenamente às funcionali
 
 ###### Diagrama 1: Visualização Remota dos Dados (Fluxo Online)
 
-&ensp; Este diagrama se trata da forma como o sistema se comporta com a interação do usuário Engenheiro de Simulação quando ele tentar acessar os dados mais recentes coletados pelo protótipo. É importante ressaltar que a plataforma de visualização de dados está em constante busca pela atualização da apresentação dos dados, sendo assim ele também verifica se houveram dados captados que não foram adicionados a plataforma. Desta forma, confira abaixo a descrição deste fluxo online de visualização dos dados. 
+&ensp; Este diagrama trata-se da forma como o sistema se comporta com a interação do usuário Engenheiro de Simulação quando ele tentar acessar os dados mais recentes coletados pelo protótipo. É importante ressaltar que a plataforma de visualização de dados está em constante busca pela atualização da apresentação dos dados, sendo assim ele também verifica se houve dados captados que não foram adicionados à plataforma. Desta forma, confira abaixo a descrição deste fluxo online de visualização dos dados. 
 
 - Descrição da Visualização Remota dos Dados (Fluxo Online):
 
@@ -1323,7 +1323,7 @@ void publicarUbidots(float ax, float piezo, float ay, float az) {
 
 ###### Diagrama 2: Operação local e Armazenamento de dados (visão do piloto)
 
-&ensp; Este fluxo representa a interação física da solução, abrangendo as interações homem-máquina (botões, LED, e etc.), além da lógica de contingência (armazenamento no cartão SD). Logo abaixo, voocê encontrá todo o detalhamento do fluxo, bem como os trechos de código que explicitam o funcionamento e um diagrama de sequência.
+&ensp; Este fluxo representa a interação física da solução, abrangendo as interações homem-máquina (botões, LED, e etc.), além da lógica de contingência (armazenamento no cartão SD). Logo abaixo, você encontrá todo o detalhamento do fluxo, bem como os trechos de código que explicitam o funcionamento e um diagrama de sequência.
 
 - Descrição do fluxo de utilização do sistemas na visão do usuário piloto de teste:
 
@@ -1931,7 +1931,7 @@ void ubidotsLoop() {
 
 ```
 
-- Diagrama de sequência UML deste fluxo de visualização de dados, desta vez para usuário que acessão por meio de dispositivo móvel:
+- Diagrama de sequência UML deste fluxo de visualização de dados, desta vez para usuário que acessam por meio de dispositivo móvel:
 
 <div align= "center">
 
@@ -1948,13 +1948,13 @@ void ubidotsLoop() {
 
 ###### [Casos de teste]
 
-&ensp; Os casos de teste tem o objetivo de validar de forma eficaz o funcionamento de soluções propostas. Nesta seção, os casos de teste foram pensados em validar de forma visual o que as personas desenvolvidas podem experienciar ao entrar em contato com a solução. Com isto, decidimos realizar casos de testes centrais pensando em como os usuários irão interagir com a solução. Por tanto, no quadro abaixo, você encontra a descrição e elaboração dos casos de teste:  
+&ensp; Os casos de teste tem o objetivo de validar de forma eficaz o funcionamento de soluções propostas. Nesta seção, os casos de teste foram pensados em validar de forma visual o que as personas desenvolvidas podem experienciar ao entrar em contato com a solução. Com isto, decidimos realizar casos de testes centrais pensando em como os usuários irão interagir com a solução. Portanto, no quadro abaixo, você encontra a descrição e elaboração dos casos de teste:  
 
 <p align= "center" > Quadro X - Casos de Teste do Protótipo Físico do Projeto (Online) </p>
 
 | # | Descrição | Objetivo | Pré-condição | Procedimento do teste | Resultado esperado | Observações |
 |----|-------------|-----------|---------------|---------------|--------------------|-----------|
-| 1 | Feedback de inicialização | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado. | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrico no manual de instruções, conectado a uma fonte de 5V. | O piloto de teste verifica de o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
+| 1 | Feedback de inicialização | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado. | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrico no manual de instruções, conectado a uma fonte de 5V. | O piloto de teste verifica se o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
 | 2 | Conexão com rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi para que aconteça o envio dos dados coletados durante a execução do teste. | Se o dispositivo estiver conectado a rede Wi-Fi, o lED verde se apresentará ativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V e estar próximo a rede Wi-Fi definida. | O LED está ativo | Sucesso |
 | 3 | Modo Offline | O protótipo sinaliza para o usuário piloto de teste que o dispositivo não está em conexão com rede Wi-Fi. | Se o dispositivo não estiver em conexão a rede Wi-Fi, o LED verde se apresentará inativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V e estar longe da rede Wi-Fi definida. | O LED está apagado | Sucesso |
 | 4 | Visualização dos dados coletados por meio da plataforma | O engenheiro de simulação visualiza e exporta os dados coletados na plataforma de visualização. | Ao findar do teste, se o dispositivo estiver conectado a rede Wi-Fi, os dados coletados serão visualizados na plataforma de visualização de dados. | O teste foi finalizado e o dispositivo está em um local de conexão de rede Wi-Fi. | Os dados foram enviados para a platforma | Sucesso |
@@ -1967,7 +1967,7 @@ void ubidotsLoop() {
 [Caso de teste 1 e 3]: https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing
 [Caso de teste 4]: (Link do Video).
 
- Para ilustrar a plataforma de visualização de dados (mencionado no caso de teste 4), deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
+Para ilustrar a plataforma de visualização de dados (mencionado no caso de teste 4), deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
 
 
 <p align = "center"> Figura X - Frontend Ubidots </p>
