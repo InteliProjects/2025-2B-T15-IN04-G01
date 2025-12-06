@@ -59,11 +59,13 @@ O projeto pode ser executado em:
 O projeto utiliza PlatformIO, compatível com todos os sistemas acima.
 
 ---
+<br>
 
 ### Linguagem de programação
 Este projeto foi desenvolvido utilizando a linguagem de programação C++, muito comum para projetos de sistemas embarcados.
 
 ---
+<br>
 
 ### Pré-requisitos
 #### 1) Instalar o Visual Studio Code
@@ -94,9 +96,11 @@ Este projeto foi desenvolvido utilizando a linguagem de programação C++, muito
 - Ubidots MQTT for ESP32 @ 1.0: responsável pela comunicação MQTT com a plataforma Ubidots, permitindo o envio de dados do acelerômetro e do piezoelétrico usados neste projeto.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Observação: essas bibliotecas são automaticamente instaladas pelo PlatformIO ao compilar o projeto pela primeira vez.
+<br>
 
 #### 3)Instale o git 
 &nbsp; &nbsp; &nbsp; &nbsp;Para obter o código-fonte do projeto, você pode cloná-lo diretamente utilizando o git (versões a partir de 2.30). Caso ainda não tenha o git instalado, baixe-o <a href = "https://git-scm.com/">clicando aqui.</a>
+<br>
 
 #### 4) Instalar os drivers do ESP32 (CH340/CP210x)
 &nbsp; &nbsp; &nbsp; &nbsp;Para que o computador reconheça o ESP32 (microcontrolador usado neste projeto) corretamente, pode ser necessário instalar os drivers USB, dependendo do modelo da placa utilizada. Os drivers mais comuns são:
@@ -124,6 +128,7 @@ No Windows, pode ser o PowerShell, CMD ou o terminal embutido no VS Code.
 ```bash
 git clone https://github.com/Inteli-College/2025-2B-T15-IN04-G01.git
 ```
+<br>
 
 #### 3) Acesse a pasta do projeto:
 &nbsp; &nbsp; &nbsp; &nbsp;Execute o comando abaixo no terminal para abrir a pasta do projeto:
@@ -132,11 +137,14 @@ git clone https://github.com/Inteli-College/2025-2B-T15-IN04-G01.git
 cd 2025-2B-T15-IN04-G01
 ```
 
+<br>
+
 #### 4) Abra o projeto no VS Code com PlatformIO com o seguinte comando no terminal:
 
 ```bash
 code .
 ```
+<br>
 
 ### Configurando o Ubidots
 - No painel do Ubidots, acesse Devices, depois Create Device e crie um novo dispositivo (ex.: esp32-sensor).  
@@ -147,14 +155,18 @@ code .
    <img src="./assets/imagens-readme-sprint4/ubidots.png"  border="0">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
+<br>
 
-- Substitua esta linha no Ubidots.cpp pelo seu token:
+- Substitua esta linha no src/firmware/Ubidots/Ubidots.cpp pelo seu token gerado no Ubidots:
 
 ```cpp
 const char *UBIDOTS_TOKEN = "Insira seu token do Ubidots";
 ```
+<br>
 
 &nbsp; &nbsp; &nbsp; &nbsp;As variáveis de aceleração e vibração do piezoelétrico serão criadas automaticamente após o primeiro envio de dados do ESP32. 
+<br>
+<br>
 
 ### Modificando a rede WI-FI
 &nbsp; &nbsp; &nbsp; &nbsp;Vá no arquivo src/firmware/Ubidots/Ubidots.cpp e coloque as suas credenciais de rede, ou seja, insira o SSID da sua rede (o nome dela) e a senha.
@@ -164,14 +176,15 @@ const char *UBIDOTS_TOKEN = "Insira seu token do Ubidots";
 const char* WIFI_SSID = "Inteli.Iot";
 const char* WIFI_PASS = "XXXXXXXXXXXXXXX";
 ```
+<br>
 
 ### Criar o dashboard no Ubidots
 &nbsp; &nbsp; &nbsp; &nbsp;Você pode visualizar as informações em tempo real criando um dashboard personalizado no Ubidots.
 
 &nbsp; &nbsp; &nbsp; &nbsp;Siga os passos abaixo:
 
-- Acesse o menu lateral e clique em Dashboards, depois em New Dashboard.  
-- Dê um nome ao painel, por exemplo: monitoramento de vibração e aceleração.  
+- Acesse o menu lateral e clique em Dashboards, depois em New Dashboard;  
+- Dê um nome ao painel, por exemplo: monitoramento de vibração e aceleração;  
 - Clique em Add Widget e escolha o tipo de visualização desejado (indicadores, gráficos de linha, medidores etc.);
 - Em seguida, selecione a variável correspondente (ex.: acelerometro_x);
 - Configure limites, cores e estilo conforme queira.
@@ -181,6 +194,8 @@ const char* WIFI_PASS = "XXXXXXXXXXXXXXX";
 <br>
 
 &nbsp; &nbsp; &nbsp; &nbsp;Link para o manual de instruções: https://docs.google.com/document/d/1NhJ3-o2fYVsUQt3EWY3GJMs-497ip54W/edit?usp=sharing&ouid=107355196202862107786&rtpof=true&sd=true
+
+<br>
 
 
 ## 🗃 Histórico de lançamentos
