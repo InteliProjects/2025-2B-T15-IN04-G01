@@ -1054,8 +1054,6 @@ _Link do vídeo de explicação da arquitetura do protótipo: https://drive.goog
 #### Usuários
 &nbsp; &nbsp; &nbsp; &nbsp;Os usuários finais (piloto de teste e engenheiro de simulação) podem visualizar os dados por meio de dispositivos mobile, desktop ou híbrido, basta ter acesso ao dashboard criado no Ubidots.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Por fim, este é o link para o vídeo demonstrativo da arquitetura do protótipo: 
-
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
 _Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
@@ -1393,7 +1391,7 @@ void publicarUbidots(float ax, float piezo, float ay, float az) {
 19. Broker MQTT --> Plataforma de Armazenamento em Nuvem (Ubidots): utilizando o protocolo MQTT (Subscriber) os dados são enviados para a plataforma de armazenamento dos dados em nuvem (Ubidots). 
 20. Plataforma de Visualização de Dados (Ubidots) --> Plataforma de Armazenamento em Nuvem (Ubidots): a plataforma de visualização está, constantemente, requerindo a atualização dos dados que estão armazenados. 
 21. Usuário (Engenheiro de Simulação) --> Plataforma de Visualização de Dados (Ubidots): o engenheiro de simulação confere os dados mais atualizados na plataforma de visualização.     
-
+<br>
 - Trecho de código que permite este fluxo: 
 
 ```.c++
@@ -1562,8 +1560,9 @@ void atualizarLCD(float ax, float ay, float az, int vib) {
 }
 
 ```
+<br><br>
 
-&ensp; A seguir, contamos com o arquivo que permite o funcionamento esperado dos LEDs implementados no protótipo: 
+&nbsp; &nbsp; &nbsp; &nbsp;A seguir, contamos com o arquivo que permite o funcionamento esperado dos LEDs implementados no protótipo: 
 
 ``` .c++
 
@@ -1592,12 +1591,12 @@ extern Led ledInicioTeste;
 extern Led ledWifi;
 
 ```
-
-&ensp; Abaixo se encontram os códigos que possibilitam a captura dos dados por meio dos sensores implementados:
+<br><br>
+&nbsp; &nbsp; &nbsp; &nbsp; Abaixo se encontram os códigos que possibilitam a captura dos dados por meio dos sensores implementados:
 
 ``` .c++
 
-// Arquivo acelerometro.cpp (Dentro da pasta src/firmware/Sensores/Acelerometro)
+// Arquivo Acelerometro.cpp (Dentro da pasta src/firmware/Sensores/Acelerometro)
 
 //Inicializando o acelerômetro.
 void Acelerometro::iniciarAcelerometro(){
@@ -1626,10 +1625,11 @@ float Acelerometro::lerAceleracaoNoEixoZ(){
 }
 
 ```
+<br>
 
 ``` .c++
 
-// Arquivo piezoeletrico.cpp (Dentro da pasta src/firmware/Sensores/Piezoeletrico)
+// Arquivo Piezoeletrico.cpp (Dentro da pasta src/firmware/Sensores/Piezoeletrico)
 
 //Portas do piezoelétrico.
 const uint8_t pinoPiezo = 34;
@@ -1904,7 +1904,9 @@ String pegarCsvMaisAntigo() {
 
 ```
 
-&ensp; A seguir temos o código que permite a entrega dos dados coletados ao servidor de software Ubidots: 
+<br><br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;A seguir temos o código que permite a entrega dos dados coletados ao servidor de software Ubidots: 
 
 ``` .c++
 
@@ -1974,6 +1976,7 @@ void ubidotsLoop() {
     ubidots.loop()
 
 ```
+<br><br>
 
 - Diagrama de sequência UML deste fluxo de visualização de dados, desta vez para usuário que acessam por meio de dispositivo móvel:
 
@@ -1988,7 +1991,7 @@ void ubidotsLoop() {
 
 <br>
 
-&ensp; A implementação do protótipo validou a arquitetura proposta nas seções anteriores. Os casos de teste demonstraram que o sistema cumpre os requisitos de usabilidade e feedback: o comportamento do LED Vermelho mostrou-se eficaz para alertar o piloto sobre o estado operacional do dispositivo, evitando erros de operação durante a coleta. Além da garantia da integridade dos dados que estão sendo coletados, armazenados e compartilhados por meio dos protocolos mencionados nos diagramas. 
+&nbsp; &nbsp; &nbsp; &nbsp;A implementação do protótipo validou a arquitetura proposta nas seções anteriores. Os casos de teste demonstraram que o sistema cumpre os requisitos de usabilidade e feedback: o comportamento do LED Vermelho mostrou-se eficaz para alertar o piloto sobre o estado operacional do dispositivo, evitando erros de operação durante a coleta. Além da garantia da integridade dos dados que estão sendo coletados, armazenados e compartilhados por meio dos protocolos mencionados nos diagramas. 
 
 ###### [Casos de teste]
 
@@ -2004,14 +2007,19 @@ void ubidotsLoop() {
 | 4 | Visualização dos dados coletados por meio da plataforma | O engenheiro de simulação visualiza e exporta os dados coletados na plataforma de visualização. | Ao findar do teste, se o dispositivo estiver conectado a rede Wi-Fi, os dados coletados serão visualizados na plataforma de visualização de dados. | O teste foi finalizado e o dispositivo está em um local de conexão de rede Wi-Fi. | Os dados foram enviados para a plataforma | Sucesso |
 
 <p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+<br>
 
-&ensp; Para validação do teste, você pode acessar os seguintes links para visualizar os vídeos de cada um dos testes propostos no quadro acima: 
+&nbsp; &nbsp; &nbsp; &nbsp;Para validação do teste, você pode acessar os seguintes links para visualizar os vídeos de cada um dos testes propostos no quadro acima: 
 
-[Caso de teste 1 e 2]: https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing
-[Caso de teste 1 e 3]: https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing
-[Caso de teste 4]: https://drive.google.com/file/d/1V918w86WncZriNogZIEXDBEyBb32I5A0/view?usp=sharing.
+- Caso de teste 1 e 2: https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing
 
-Para ilustrar a plataforma de visualização de dados (mencionado no caso de teste 4), deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
+- Caso de teste 1 e 3: https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing
+
+- Caso de teste 4: https://drive.google.com/file/d/1V918w86WncZriNogZIEXDBEyBb32I5A0/view?usp=sharing
+
+<br>
+
+&nbsp; &nbsp; &nbsp; &nbsp;Para ilustrar a plataforma de visualização de dados (mencionado no caso de teste 4), deixamos disposto abaixo uma figura de como ela se encontra ao final da sprint 4:
 
 
 <p align = "center"> Figura 35 - Frontend Ubidots </p>
