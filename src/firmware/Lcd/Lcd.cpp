@@ -9,6 +9,7 @@ LiquidCrystal_I2C lcd(0x27, 16, 2);
 bool _teste = false;
 bool _pistaEscolhida = false;
 int _tipoPista = 0;
+unsigned long tempoInicialTeste = 0;
 
 //Pinos dos botões.
 const uint8_t botaoSelecionaPista = 13;
@@ -53,6 +54,7 @@ void gerenciarBotaoTeste() {
              ledInicioTeste.desligarLed();
              lcd.print("Teste iniciado!");
         }else{
+            tempoInicialTeste = 0;
             lcd.print("Teste finalizado!");
             lcd.setCursor(0,1);
             lcd.print("Salvo no cartao");
@@ -115,6 +117,7 @@ void selecionarPista() {
         lcd.clear();
         lcd.print("Pista confirmada!");
         ultimoMomentoEmQueOBotaoFoiApertado = momentoAtual;
+        tempoInicialTeste = millis();
     }
 }
 

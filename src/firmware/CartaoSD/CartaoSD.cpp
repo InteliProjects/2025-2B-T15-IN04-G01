@@ -88,7 +88,7 @@ void iniciarArquivoCsv(){
         arquivoNovo.println(pista);
 
         //Cabeçalhos para os dados dos sensores.
-        arquivoNovo.println("aceleracao_x(m/s²),aceleracao_y(m/s²),aceleracao_z(m/s²),piezo");
+        arquivoNovo.println("aceleracao_x(m/s²),aceleracao_y(m/s²),aceleracao_z(m/s²),piezo(N/s),tempo(s)");
         arquivoNovo.close();
         Serial.println("Arquivo que foi criado: ");
         Serial.println(nomeDoArquivo);
@@ -99,7 +99,7 @@ void iniciarArquivoCsv(){
 
 
 //Função para gravar dados dos sensores no .csv
-void gravarLinhaNoCsv(float ax, float piezo, float ay, float az){
+void gravarLinhaNoCsv(float ax, float piezo, float ay, float az, float tempo){
     //Se não existe arquivo criado, não faz nada.
     if(nomeDoArquivo == ""){
         return;
@@ -116,7 +116,9 @@ void gravarLinhaNoCsv(float ax, float piezo, float ay, float az){
         arquivo.print(",");
         arquivo.print(az);
         arquivo.print(",");
-        arquivo.println(piezo);
+        arquivo.print(piezo);
+        arquivo.print(",");
+        arquivo.println(tempo);
         arquivo.close();
     }else{
         Serial.println("O arquivo não existe, meu caro dev!");
