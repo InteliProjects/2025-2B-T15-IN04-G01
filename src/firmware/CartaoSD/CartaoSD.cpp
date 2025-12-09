@@ -89,7 +89,7 @@ void iniciarArquivoCsv(){
 
         //Cabeçalhos para os dados dos sensores.
         //ALTERAÇÃO NA SPRINT 5: ADICIONAR COLUNA DE TEMPO DE REGISTRO DOS DADOS E REORGANIZAÇÃO DAS COLUNAS (AS DE ACELERAÇÃO ESTÃO UMA DO LADO DA OUTRA AGORA).
-        arquivoNovo.println("aceleracao_x(m/s²),aceleracao_y(m/s²),aceleracao_z(m/s²),piezo(N/s),tempo(s)");
+        arquivoNovo.println("aceleracao_x(m/s²),aceleracao_y(m/s²),aceleracao_z(m/s²),piezoeletrico(C/N),tempo(s)");
         arquivoNovo.close();
         Serial.println("Arquivo que foi criado: ");
         Serial.println(nomeDoArquivo);
