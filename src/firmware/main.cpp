@@ -128,7 +128,7 @@ void loop() {
 
     //Variáveis para controlar o tempo em que os dados dos sensores foram registrados (conforme mencionado pelo parceiro na sprint review 4).
     unsigned long tempoDecorrido = millis() - tempoInicialTeste;
-    float tempoSegundos = tempoDecorrido/1000;
+    float tempoSegundos = tempoDecorrido/1000.0;
 
     //Gravando no SD.
     gravarLinhaNoCsv(ax, piezo, ay, az, tempoSegundos);
