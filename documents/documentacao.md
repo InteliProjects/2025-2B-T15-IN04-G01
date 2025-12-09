@@ -2118,6 +2118,14 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &emsp;O dispositivo Barbegazi assegura à Renault uma avaliação precisa dos causadores de ruído, que permite a identificação de padrões específicos de vibração e força que geram ruídos indesejados. Isso resulta na atenuação dos riscos de falhas relacionadas a ruídos antes da produção em larga escala, o que diminui os custos de manutenção para a empresa.
 
+&emsp;A viabilidade técnica e operacional da solução é sustentada por diversos aspectos de seu projeto e arquitetura:
+
+1. **Componentes:**
+    - O microcontrolador ESP32 possui integração com Wi-Fi e recursos de processamento que cumprem com os requisitos de performance supracitados na seção de requisitos não funcionais (RNF01, RNF02). Além disso, os testes de guerrilha demonstraram que tanto os componentes quanto a conexão Wi-Fi (rede do Inteli) funcionam de forma consistente.
+
+2. **Consumo de Recursos:**
+    - Os componentes utilizados são de baixo custo (ESP32, Acelerômetro MPU6050 e sensor Piezoelétrico) como é detalhado na Visão 4 (Mecanismos de Engenharia) e Visão 5 (Tecnologia). Além disso, a otmização do ciclo de desenvolvimento de veículos por meio da detecção antecipada de ruídos, gera, no final, menos custos de manutenção à empresa.  
+
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
 ## <a name="c5"></a> 5. Referências
