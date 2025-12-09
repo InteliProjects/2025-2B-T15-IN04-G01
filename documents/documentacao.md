@@ -2030,10 +2030,15 @@ void ubidotsLoop() {
 
 &ensp;Desta forma, podemos concluir que a sequência de ações propostas nos diagramas UML nesta seção são verdadeiros e condizem com o que acontece em uma situação real. 
 
-### 3.4.5. Protótipo Final do Projeto (sprint 5)
+### 3.4.5. Protótipo Final do Projeto
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
-Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+&ensp; Nesta seção você está prestes a conhecer mais sobre as últimas atualizações do sistema e a versão final do protótipo da solução Barbegazi, onde foi realizada a construção da case para englobar o sistema embarcado. A seguir você encontrará as figuras sobre o resultado final. 
+
+<p align="center">Figura X - Foto superior da case.</p>
+(FIGURA)
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
+
+
 
 ### <a name="c6"></a> 3.4.6. Teste de Guerrilha
 
