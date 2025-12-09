@@ -2038,7 +2038,7 @@ void ubidotsLoop() {
 (FIGURA)
 <p align="center"> Fonte: material produzido pelos autores (2025). </p>
 
-
+&ensp; Não houve nenhuma alteração sobre a visualização de dados na plataforma Ubidots, bem como também não houve mudanças relacionadas ao fluxo de utilização da solução pelos dois usuários previstos (Engenheiro de Simulação e Piloto de Simulação). 
 
 ### <a name="c6"></a> 3.4.6. Teste de Guerrilha
 
