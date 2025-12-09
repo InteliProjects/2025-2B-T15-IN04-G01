@@ -131,6 +131,7 @@ void loop() {
     float tempoSegundos = tempoDecorrido/1000.0;
 
     //Gravando no SD.
+    //ALTERAÇÃO NA SPRINT 5: ADICIONAR COLUNA DE TEMPO DE REGISTRO DOS DADOS.
     gravarLinhaNoCsv(ax, piezo, ay, az, tempoSegundos);
 
     //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).

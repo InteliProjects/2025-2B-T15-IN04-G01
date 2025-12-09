@@ -88,6 +88,7 @@ void iniciarArquivoCsv(){
         arquivoNovo.println(pista);
 
         //Cabeçalhos para os dados dos sensores.
+        //ALTERAÇÃO NA SPRINT 5: ADICIONAR COLUNA DE TEMPO DE REGISTRO DOS DADOS E REORGANIZAÇÃO DAS COLUNAS (AS DE ACELERAÇÃO ESTÃO UMA DO LADO DA OUTRA AGORA).
         arquivoNovo.println("aceleracao_x(m/s²),aceleracao_y(m/s²),aceleracao_z(m/s²),piezo(N/s),tempo(s)");
         arquivoNovo.close();
         Serial.println("Arquivo que foi criado: ");
@@ -110,6 +111,7 @@ void gravarLinhaNoCsv(float ax, float piezo, float ay, float az, float tempo){
 
     //Se o arquivo existe, é criado um .csv com os dados dos sensores. Se não, aparece que o arquivo não existe.
     if(arquivo){
+        //ALTERAÇÃO NA SPRINT 5: ADICIONAR COLUNA DE TEMPO DE REGISTRO DOS DADOS.
         arquivo.print(ax);
         arquivo.print(",");
         arquivo.print(ay);
