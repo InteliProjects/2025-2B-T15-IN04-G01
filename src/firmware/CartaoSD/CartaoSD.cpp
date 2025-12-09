@@ -88,7 +88,7 @@ void iniciarArquivoCsv(){
         arquivoNovo.println(pista);
 
         //Cabeçalhos para os dados dos sensores.
-        arquivoNovo.println("aceleracao_x,piezo,aceleracao_y,aceleracao_z");
+        arquivoNovo.println("aceleracao_x(m/s²),aceleracao_y(m/s²),aceleracao_z(m/s²),piezo");
         arquivoNovo.close();
         Serial.println("Arquivo que foi criado: ");
         Serial.println(nomeDoArquivo);
@@ -112,11 +112,11 @@ void gravarLinhaNoCsv(float ax, float piezo, float ay, float az){
     if(arquivo){
         arquivo.print(ax);
         arquivo.print(",");
-        arquivo.print(piezo);
-        arquivo.print(",");
         arquivo.print(ay);
         arquivo.print(",");
-        arquivo.println(az);
+        arquivo.print(az);
+        arquivo.print(",");
+        arquivo.println(piezo);
         arquivo.close();
     }else{
         Serial.println("O arquivo não existe, meu caro dev!");
@@ -207,9 +207,9 @@ bool enviarArquivoParaUbidots(String nome) {
 
         //Convertendo cada parte da linha para float.
         float ax = linha.substring(0, p1).toFloat();
-        float piezo = linha.substring(p1 + 1, p2).toFloat();
-        float ay = linha.substring(p2 + 1, p3).toFloat();
-        float az = linha.substring(p3 + 1).toFloat();
+        float ay = linha.substring(p1 + 1, p2).toFloat();
+        float az = linha.substring(p2 + 1, p3).toFloat();
+        float piezo = linha.substring(p3 + 1).toFloat();
 
         //Envio dos dados para o Ubidots.
         publicarUbidots(ax, piezo, ay, az);
