@@ -2112,6 +2112,12 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ## <a name="c4"></a> 4. Conclusões e Recomendações
 
+### Conclusões
+
+&emsp;A conclusão central sobre o dispositivo IoT Barbegazi, desenvolvido para coletar dados dos testes de Squeak and Rattle da Renault a fim de alimentar algoritmos de simulação com dados consistentes e confiáveis, destaca sua eficácia em otimizar o ciclo de desenvolvimento de novos produtos da Renault. 
+
+&emsp;O dispositivo Barbegazi assegura à Renault uma avaliação precisa dos causadores de ruído, que permite a identificação de padrões específicos de vibração e força que geram ruídos indesejados. Isso resulta na atenuação dos riscos de falhas relacionadas a ruídos antes da produção em larga escala, o que diminui os custos de manutenção para a empresa.
+
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
 ## <a name="c5"></a> 5. Referências
