@@ -35,17 +35,49 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Link do vídeo demonstrativo: <a href = "">a ser adicionado na sprint 5</a>.
 
-## 📁 Estrutura de pastas
+## 📁 Estrutura de Pastas
 
-Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
+```
+├── assets/                     # Imagens utilizadas
+│
+├── documents/                  # Documentação geral do projeto
+│   ├── documentacao.md
+│   └── guia-de-instalacao.md
+│
+├── src/
+│   └── firmware/               # Código-fonte do firmware embarcado
+│       ├── CartaoSD/
+│       │   ├── CartaoSD.cpp
+│       │   └── CartaoSD.h
+│       │
+│       ├── Lcd/
+│       │   ├── Lcd.cpp
+│       │   └── Lcd.h
+│       │
+│       ├── Led/
+│       │   ├── Led.cpp
+│       │   └── Led.h
+│       │
+│       ├── Sensores/
+│       │   ├── Acelerometro/
+│       │   │   ├── Acelerometro.cpp
+│       │   │   └── Acelerometro.h
+│       │   │
+│       │   └── Piezoeletrico/
+│       │       ├── Piezoeletrico.cpp
+│       │       └── Piezoeletrico.h
+│       │
+│       ├── Ubidots/
+│       │   ├── Ubidots.cpp
+│       │   └── Ubidots.h
+│       │
+│       └── main.cpp            # Arquivo principal do firmware
+│
+├── .gitignore
+├── README.md                   # Documentação principal do repositório
+└── platformio.ini              # Configurações do PlatformIO
+```
 
-- <b>assets</b>: aqui estão os arquivos relacionados a parte gráfica do projeto, ou seja, as imagens e vídeos.
-
-- <b>documents</b>: aqui estão todos os documentos do projeto, incluindo o manual de instruções.
-
-- <b>src</b>: todo o código fonte criado para o desenvolvimento do projeto, incluindo arquivos .cpp e .h.
-
-- <b>README.md</b>: arquivo que serve como guia e explicação geral sobre o projeto (o mesmo que você está lendo agora).
 
 ## 🔧 Instalação
 
