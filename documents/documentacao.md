@@ -2131,7 +2131,14 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ### Recomendações
 
-_Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
+&emsp;Para o sucesso contínuo do dispositivo e promover a adoção em larga escala pela Renault, as recomendações são baseadas em análise de risco e oportunidades de expansão identificadas.
+
+1. **Garantia de Qualidade e Confiabilidade dos Dados:**
+    - Devem ser implementadas validações de integridade e procedimentos de calibração no dispositivo, o que é fundamental para assegurar a confiabilidade das informações coletadas.
+    - Para garantir a segurança dos dados recomenda-se implementar checagens de checksum ou validações adicionais nos dados de aceleração e força no ESP32 antes de serem empacotados e publicados no broker MQTT, minimizando o risco de corrupção de dados entre o sensor e a nuvem (Ubidots).
+
+2. **Industrialização do Dispositivo:**
+    - Aproveite a seleção inicial de componentes de baixo custo (como ESP32, acelerômetro e sensor piezoelétrico) para manter a viabilidade econômica na produção em massa. Também estabeleça parcerias para a fabricação dos módulos, assegurando a padronização e o controle de qualidade.
 
 ## <a name="c5"></a> 5. Referências
 
