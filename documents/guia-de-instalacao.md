@@ -31,7 +31,7 @@ Este projeto foi desenvolvido utilizando a linguagem de programação C++, muito
 
 <div align = "center">
 <p>Figura 1 - PlatformIO</p>
-   <img src="./assets/imagens-readme-sprint4/platformio.png"  border="0">
+   <img src="../assets/imagens-readme-sprint4/platformio.png"  border="0">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 
@@ -103,7 +103,7 @@ code .
 
 <div align = "center">
 <p>Figura 2 - Ubidots</p>
-   <img src="./assets/imagens-readme-sprint4/ubidots.png"  border="0">
+   <img src="../assets/imagens-readme-sprint4/ubidots.png"  border="0">
 <p>Fonte: material produzido pelos autores (2025).</p>
 </div>
 <br>
