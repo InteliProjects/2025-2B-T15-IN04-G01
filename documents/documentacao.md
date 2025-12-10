@@ -2124,7 +2124,12 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
     - O microcontrolador ESP32 possui integração com Wi-Fi e recursos de processamento que cumprem com os requisitos de performance supracitados na seção de requisitos não funcionais (RNF01, RNF02). Além disso, os testes de guerrilha demonstraram que tanto os componentes quanto a conexão Wi-Fi (rede do Inteli) funcionam de forma consistente.
 
 2. **Consumo de Recursos:**
-    - Os componentes utilizados são de baixo custo (ESP32, Acelerômetro MPU6050 e sensor Piezoelétrico) como é detalhado na Visão 4 (Mecanismos de Engenharia) e Visão 5 (Tecnologia). Além disso, a otmização do ciclo de desenvolvimento de veículos por meio da detecção antecipada de ruídos, gera, no final, menos custos de manutenção à empresa.  
+    - Os componentes utilizados são de baixo custo (ESP32, Acelerômetro MPU6050 e sensor Piezoelétrico) como é detalhado na Visão 4 (Mecanismos de Engenharia) e Visão 5 (Tecnologia). Além disso, a otmização do ciclo de desenvolvimento de veículos por meio da detecção antecipada de ruídos, gera, no final, menos custos de manutenção à empresa. 
+
+3. **Facilidade de Acesso, Interpretação e Armazenamento dos dados:**
+    - Os dados de aceleração e força são enviados via protocolo MQTT para a plataforma Ubidots, onde os dados são organizados e podem ser facilmente acessados e exportados pela equipe de Engenharia da Renault. Vale ressaltar que a exportação de dados é um requisito funcional do porjeto (RF10). O sistema adota uma estratégia de armazenamento duplo (local, através do cartão SD e em nuvem através do protocolo MQTT e da plataforma Ubidots) para garantir a integridade dos dados, independentemente da conectividade durante o teste, que também é um requisito funcional (RF08)
+
+### Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
