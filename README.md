@@ -41,35 +41,20 @@
 ├── assets/                     # Imagens utilizadas
 │
 ├── documents/                  # Documentação geral do projeto
-│   ├── documentacao.md
-│   └── guia-de-instalacao.md
 │
 ├── src/
 │   └── firmware/               # Código-fonte do firmware embarcado
 │       ├── CartaoSD/
-│       │   ├── CartaoSD.cpp
-│       │   └── CartaoSD.h
 │       │
 │       ├── Lcd/
-│       │   ├── Lcd.cpp
-│       │   └── Lcd.h
 │       │
 │       ├── Led/
-│       │   ├── Led.cpp
-│       │   └── Led.h
 │       │
 │       ├── Sensores/
-│       │   ├── Acelerometro/
-│       │   │   ├── Acelerometro.cpp
-│       │   │   └── Acelerometro.h
-│       │   │
+│       │   ├── Acelerometro/h
 │       │   └── Piezoeletrico/
-│       │       ├── Piezoeletrico.cpp
-│       │       └── Piezoeletrico.h
 │       │
 │       ├── Ubidots/
-│       │   ├── Ubidots.cpp
-│       │   └── Ubidots.h
 │       │
 │       └── main.cpp            # Arquivo principal do firmware
 │
