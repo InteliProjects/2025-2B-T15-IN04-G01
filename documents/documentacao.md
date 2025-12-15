@@ -346,7 +346,7 @@
 - Data de execução do teste.
 - Conexão com rede Wi-Fi.
 
-#### `<a name="c7"></a>`3.1.6.4 Onde os dados são coletados
+#### 3.1.6.4 Onde os dados são coletados
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes:
 
@@ -1052,7 +1052,7 @@ _Link do vídeo de explicação da arquitetura do protótipo_: <a href ="https:/
 #### Usuários
 &nbsp; &nbsp; &nbsp; &nbsp;Os usuários finais (piloto de teste e engenheiro de simulação) podem visualizar os dados por meio de dispositivos mobile, desktop ou híbrido, basta ter acesso ao dashboard criado no Ubidots.
 
-### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
+### 3.3.5. Arquitetura Refinada da Solução
 
 _Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
@@ -1216,7 +1216,7 @@ _Link do protótipo_: <a href ="https://wokwi.com/projects/445701023299408897">c
 <br>
 <br>
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
+### 3.4.3. Protótipo do Projeto com MQTT e I2C
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Após as etapas iniciais de teste realizadas anteriormente, esta seção tem como objetivo apresentar os testes realizados no protótipo do projeto desenvolvido na sprint 3, utilizando os protocolos MQTT e I2C responsável por estabelecer a conexão com a tela LCD presente no protótipo. Para analisar os testes realizados é importante compreender as funcionalidades dos respectivos protocolos utilizados.
@@ -2028,7 +2028,7 @@ void ubidotsLoop() {
 
 &ensp;Desta forma, podemos concluir que a sequência de ações propostas nos diagramas UML nesta seção são verdadeiros e condizem com o que acontece em uma situação real. 
 
-### 3.4.5. Protótipo Final do Projeto (sprint 5)
+### 3.4.5. Protótipo Final do Projeto
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
