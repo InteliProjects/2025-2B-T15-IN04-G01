@@ -2112,7 +2112,33 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ## <a name="c4"></a> 4. Conclusões e Recomendações
 
-_Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
+### Conclusões
+
+&emsp;A conclusão central sobre o dispositivo IoT Barbegazi, desenvolvido para coletar dados dos testes de Squeak and Rattle da Renault a fim de alimentar algoritmos de simulação com dados consistentes e confiáveis, destaca sua eficácia em otimizar o ciclo de desenvolvimento de novos produtos da Renault. 
+
+&emsp;O dispositivo Barbegazi assegura à Renault uma avaliação precisa dos causadores de ruído, que permite a identificação de padrões específicos de vibração e força que geram ruídos indesejados. Isso resulta na atenuação dos riscos de falhas relacionadas a ruídos antes da produção em larga escala, o que diminui os custos de manutenção para a empresa.
+
+&emsp;A viabilidade técnica e operacional da solução é sustentada por diversos aspectos de seu projeto e arquitetura:
+
+1. **Componentes:**
+    - O microcontrolador ESP32 possui integração com Wi-Fi e recursos de processamento que cumprem com os requisitos de performance supracitados na seção de requisitos não funcionais (RNF01, RNF02). Além disso, os testes de guerrilha demonstraram que tanto os componentes quanto a conexão Wi-Fi (rede do Inteli) funcionam de forma consistente.
+
+2. **Consumo de Recursos:**
+    - Os componentes utilizados são de baixo custo (ESP32, Acelerômetro MPU6050 e sensor Piezoelétrico) como é detalhado na Visão 4 (Mecanismos de Engenharia) e Visão 5 (Tecnologia). Além disso, a otmização do ciclo de desenvolvimento de veículos por meio da detecção antecipada de ruídos, gera, no final, menos custos de manutenção à empresa. 
+
+3. **Facilidade de Acesso, Interpretação e Armazenamento dos dados:**
+    - Os dados de aceleração e força são enviados via protocolo MQTT para a plataforma Ubidots, onde os dados são organizados e podem ser facilmente acessados e exportados pela equipe de Engenharia da Renault. Vale ressaltar que a exportação de dados é um requisito funcional do porjeto (RF10). O sistema adota uma estratégia de armazenamento duplo (local, através do cartão SD e em nuvem através do protocolo MQTT e da plataforma Ubidots) para garantir a integridade dos dados, independentemente da conectividade durante o teste, que também é um requisito funcional (RF08).
+
+### Recomendações
+
+&emsp;Para o sucesso contínuo do dispositivo e promover a adoção em larga escala pela Renault, as recomendações são baseadas em análise de risco e oportunidades de expansão identificadas.
+
+1. **Garantia de Qualidade e Confiabilidade dos Dados:**
+    - Devem ser implementadas validações de integridade e procedimentos de calibração no dispositivo, o que é fundamental para assegurar a confiabilidade das informações coletadas.
+    - Para garantir a segurança dos dados recomenda-se implementar checagens de checksum ou validações adicionais nos dados de aceleração e força no ESP32 antes de serem empacotados e publicados no broker MQTT, minimizando o risco de corrupção de dados entre o sensor e a nuvem (Ubidots).
+
+2. **Industrialização do Dispositivo:**
+    - Aproveite a seleção inicial de componentes de baixo custo (como ESP32, acelerômetro e sensor piezoelétrico) para manter a viabilidade econômica na produção em massa. Também estabeleça parcerias para a fabricação dos módulos, assegurando a padronização e o controle de qualidade.
 
 ## <a name="c5"></a> 5. Referências
 
