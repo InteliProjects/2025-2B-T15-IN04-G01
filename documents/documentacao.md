@@ -22,8 +22,6 @@
 
 [3. Desenvolvimento e Resultados](#c3)
 
-[3.4.6 Teste de Guerrilha](#c06)
-
 [4. Conclusões e Recomendações](#c4)
 
 [5. Referências](#c5)
