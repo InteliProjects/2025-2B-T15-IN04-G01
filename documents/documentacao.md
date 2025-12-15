@@ -2127,7 +2127,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
     - Os componentes utilizados são de baixo custo (ESP32, Acelerômetro MPU6050 e sensor Piezoelétrico) como é detalhado na Visão 4 (Mecanismos de Engenharia) e Visão 5 (Tecnologia). Além disso, a otmização do ciclo de desenvolvimento de veículos por meio da detecção antecipada de ruídos, gera, no final, menos custos de manutenção à empresa. 
 
 3. **Facilidade de Acesso, Interpretação e Armazenamento dos dados:**
-    - Os dados de aceleração e força são enviados via protocolo MQTT para a plataforma Ubidots, onde os dados são organizados e podem ser facilmente acessados e exportados pela equipe de Engenharia da Renault. Vale ressaltar que a exportação de dados é um requisito funcional do porjeto (RF10). O sistema adota uma estratégia de armazenamento duplo (local, através do cartão SD e em nuvem através do protocolo MQTT e da plataforma Ubidots) para garantir a integridade dos dados, independentemente da conectividade durante o teste, que também é um requisito funcional (RF08)
+    - Os dados de aceleração e força são enviados via protocolo MQTT para a plataforma Ubidots, onde os dados são organizados e podem ser facilmente acessados e exportados pela equipe de Engenharia da Renault. Vale ressaltar que a exportação de dados é um requisito funcional do porjeto (RF10). O sistema adota uma estratégia de armazenamento duplo (local, através do cartão SD e em nuvem através do protocolo MQTT e da plataforma Ubidots) para garantir a integridade dos dados, independentemente da conectividade durante o teste, que também é um requisito funcional (RF08).
 
 ### Recomendações
 
