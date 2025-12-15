@@ -711,89 +711,93 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 <br>
 
-###### [RF01]
+#### [RF01] Captação de Ruídos Mecânicos
 
- &ensp; Os dados de ruídos mecânicos devem ser captados por meio do sensor piezoelétrico e do sensor de acelereção.
+Os dados de ruídos mecânicos devem ser captados por meio do sensor piezoelétrico e do sensor de aceleração.
 
-- Nível de prioridade: Essencial.
-- Regra de negócio: Captação de ruídos mecânicos.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Captação de ruídos mecânicos.
 
-<br>
+---
 
-###### [RF02]
+#### [RF02] Seleção de Circuitos de Teste
 
-&ensp; O dispositivo da solução deve ofertar pelo menos três tipos diferentes de circuitos de realização de teste.
+O dispositivo da solução deve ofertar pelo menos três tipos diferentes de circuitos para a realização dos testes.
 
-- Nível de prioridade: Essencial.
-- Regra de negócio: Distinção dos dados coletados.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Distinção dos dados coletados.
 
-<br>
+---
 
-###### [RF03]
+#### [RF03] Interface de Interação com o Usuário
 
-&ensp; O dispositivo da solução deve ser integrado a um Display LCD para permitir a interação do usuário com a solução. 
+O dispositivo da solução deve ser integrado a um display LCD para permitir a interação do usuário com a solução.
 
-- Nível de prioridade: Importante.
-- Regra de Negócios: Experiência do usuário.
+- **Nível de prioridade:** Importante.  
+- **Regra de negócio:** Experiência do usuário.
 
-<br>
+---
 
-###### [RF04]
+#### [RF04] Troca de Percurso (Pista)
 
-&ensp; O dispositivo de solução deve ser integrado a um botão de troca de percurso (pista).
+O dispositivo da solução deve ser integrado a um botão para troca de percurso (pista) durante a realização dos testes.
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Distinção dos dados coletados.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Distinção dos dados coletados.
 
-<br>
+---
 
-###### [RF05]
+#### [RF05] Seleção de Percurso (Pista)
 
-&ensp; O dispositivo de solução deve ser integrado a um botão de seleção de percurso (pista).
+O dispositivo da solução deve ser integrado a um botão para seleção do percurso (pista) a ser testado.
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Distinção dos dados coletados.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Distinção dos dados coletados.
 
-<br>
+---
 
-###### [RF06]
+#### [RF06] Encerramento da Captação de Dados
 
-&ensp; O dispositivo de solução deve ser integrado a um botão que encerre a captação de dados, quando o usuário finalizar o teste.
+O dispositivo da solução deve ser integrado a um botão que permita encerrar a captação de dados quando o usuário finalizar o teste.
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Envio de dados coletados.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Envio de dados coletados.
 
-<br>
+---
 
-###### [RF07]
-&ensp; O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT (Broker) para uma plataforma de serviço de nuvem para armazenamento e visualização de dados.
+#### [RF07] Transmissão de Dados via MQTT
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Envio de dados coletados.
+O dispositivo da solução deve transmitir os dados coletados, via protocolo MQTT (Broker), para uma plataforma de serviço em nuvem para armazenamento e visualização dos dados.
 
-<br>
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Envio de dados coletados.
 
-###### [RF08]
-&ensp; O dispositivo da solução deve conter um método de armazenamento de dados alternativo em caso do microcontrolador não encontrar conexão Wi-Fi disponível no momento do realização do teste. 
+---
 
-- Nível de prioridade: Importante.
-- Regra de Negócios: Armazenamento de dados coletados.
+#### [RF08] Armazenamento Local Alternativo
 
-<br>
+O dispositivo da solução deve conter um método alternativo de armazenamento de dados para os casos em que o microcontrolador não encontre conexão Wi-Fi disponível no momento da realização do teste.
 
-###### [RF09]
-&ensp; A plataforma de visualização de dados deve conter gráficos intuitivos que demonstrem os dados captados pelos sensores.  
+- **Nível de prioridade:** Importante.  
+- **Regra de negócio:** Armazenamento de dados coletados.
 
-- Nível de prioridade: Importante. 
-- Regra de Negócios: Visualização dos dados.
+---
 
-<br>
+#### [RF09] Visualização Gráfica dos Dados
 
-###### [RF10]
-&ensp; A plataforma de visualização de dados deve permitir a exportação dos dados coletados durante o teste.  
+A plataforma de visualização de dados deve conter gráficos intuitivos que representem os dados captados pelos sensores.
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Exportação dos dados coletados.
+- **Nível de prioridade:** Importante.  
+- **Regra de negócio:** Visualização dos dados.
+
+---
+
+#### [RF10] Exportação de Dados
+
+A plataforma de visualização de dados deve permitir a exportação dos dados coletados durante os testes.
+
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Exportação dos dados coletados.
 
 <br>
 
@@ -823,7 +827,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 - Demanda do negócio: Garantir a captura e transmissão dos dados de maneira eficiente, para que o engenheiro de simulação possa usurfruir dos dados coletados.  
 
-###### [RNF01] 
+#### [RNF01] Tempo de Carregamento dos Dados
 
 &nbsp; &nbsp; &nbsp; &nbsp;O carregamento dos dados coletados pelo dispositivo deve ser realizado em até 1 minuto após o fim da realização do teste. 
 
@@ -833,7 +837,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 <br>
 
-###### [RNF02]
+#### [RNF02] Tempo de Confirmação da Seleção de Pista
 
 &nbsp; &nbsp; &nbsp; &nbsp;A seleção do tipo de pista deve ser confirmada em um tempo de até 5 segundos após a realização manual do usuário.
 
@@ -847,7 +851,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 - Demanda do negócio: Atender as normas da LGPD previstas na seção 3.1.6, garantindo a proteção dos dados obtidos por meio do dispositivo. 
 
-###### [RNF03]
+#### [RNF03] Criptografia dos Dados
 
 &nbsp; &nbsp; &nbsp; &nbsp; Os dados coletados durante o teste devem ser cripotografados antes de serem enviados para o servidor em núvem.  
 
@@ -860,7 +864,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 - Garantir a facilidade do uso e da instalação do dispositivo, otimizando o tempo instalação e treinamento do dispositivo antes do início do teste. 
 
-###### [RNF04]
+#### [RNF04] Facilidade de Conexão ao Veículo
 
 &nbsp; &nbsp; &nbsp; &nbsp; O dispositivo da solução deve ser de fácil conexão ao veículo de teste, para a melhor captura dos dados de ruídos mecânico e aceleração.
 
@@ -869,7 +873,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 <br>
 
-###### [RNF05]
+#### [RNF05] Tempo de Disponibilidade do Dispositivo
 
 &nbsp; &nbsp; &nbsp; &nbsp; O dispositivo deve estar disponível para uso até 1 minuto após a inserção da solução no veículo de teste. 
 
