@@ -823,7 +823,7 @@ A plataforma de visualização de dados deve permitir a exportação dos dados c
 
 <br>
 
-##### Eficiência de performance
+### Eficiência de performance
 
 - Demanda do negócio: Garantir a captura e transmissão dos dados de maneira eficiente, para que o engenheiro de simulação possa usurfruir dos dados coletados.  
 
@@ -835,7 +835,7 @@ A plataforma de visualização de dados deve permitir a exportação dos dados c
 
 - ISO 25010: Eficiência de performance. 
 
-<br>
+---
 
 #### [RNF02] Tempo de Confirmação da Seleção de Pista
 
@@ -845,9 +845,9 @@ A plataforma de visualização de dados deve permitir a exportação dos dados c
 
 - ISO 25010: Eficiência de performance.
 
-<br>
+---
 
-##### Segurança
+### Segurança
 
 - Demanda do negócio: Atender as normas da LGPD previstas na seção 3.1.6, garantindo a proteção dos dados obtidos por meio do dispositivo. 
 
@@ -858,9 +858,9 @@ A plataforma de visualização de dados deve permitir a exportação dos dados c
 - Nível de prioridade: Importante. 
 - ISO 25010: Segurança.
 
-<br>
+---
 
-##### Usabilidade
+### Usabilidade
 
 - Garantir a facilidade do uso e da instalação do dispositivo, otimizando o tempo instalação e treinamento do dispositivo antes do início do teste. 
 
@@ -871,7 +871,7 @@ A plataforma de visualização de dados deve permitir a exportação dos dados c
 - Nível de prioridade: Essencial.
 - ISO 25010: Usabilidade.
 
-<br>
+---
 
 #### [RNF05] Tempo de Disponibilidade do Dispositivo
 
@@ -880,7 +880,7 @@ A plataforma de visualização de dados deve permitir a exportação dos dados c
 - Nível de prioridade: Essencial.
 - ISO 25010: Usabilidade. 
 
-<br>
+
 
 ##### Conclusão e testes dos requisitos não funcionais
 
