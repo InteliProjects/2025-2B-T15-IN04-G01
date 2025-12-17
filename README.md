@@ -36,6 +36,17 @@
 &nbsp; &nbsp; &nbsp; &nbsp;Link do vídeo demonstrativo: <a href = "">a ser adicionado na sprint 5</a>.
 
 ## 📁 Estrutura de Pastas
+&nbsp; &nbsp; &nbsp; &nbsp;Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
+
+- assets: aqui estão os arquivos relacionados a parte gráfica do projeto, ou seja, as imagens e vídeos que os representam.
+
+- documents: aqui estão todos os documentos do projeto, incluindo o manual de instruções.
+
+- src: Todo o código fonte criado para o desenvolvimento do projeto, incluindo firmware e código do circuito RC.
+
+- README.md: arquivo que serve como guia e explicação geral sobre o projeto (o mesmo que você está lendo agora).
+
+<br>
 
 ```
 ├── assets/                     # Imagens utilizadas
@@ -45,10 +56,23 @@
 ├── src/
 │   └── firmware/               # Código-fonte do firmware embarcado
 │       └── main.cpp            # Arquivo principal do firmware
+│       └── Ubidots.h
+│       └── Ubidots.cpp
+│       └── CartaoSD.h
+│       └── CartaoSD.cpp
+│       └── Led.h
+│       └── Led.cpp
+│       └── Lcd.h
+│       └── Lcd.cpp
+│   └── codigoGraficoArtefatoMatematica/ # Gráfico de circuito RC
+│       └── codigo.py
 │
 ├── .gitignore
 ├── README.md                   # Documentação principal do repositório
 └── platformio.ini              # Configurações do PlatformIO
+└── wokwi.toml                  # Arquivo para configurações da placa
+└── diagram.json                # Simulação do projeto
+└── desktop.ini                 # Configurações do Windows
 ```
 
 
