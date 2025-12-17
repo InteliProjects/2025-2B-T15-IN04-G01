@@ -51,7 +51,7 @@
 │       ├── Led/
 │       │
 │       ├── Sensores/
-│       │   ├── Acelerometro/h
+│       │   ├── Acelerometro/
 │       │   └── Piezoeletrico/
 │       │
 │       ├── Ubidots/
