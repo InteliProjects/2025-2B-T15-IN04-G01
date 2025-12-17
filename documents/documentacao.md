@@ -2069,11 +2069,15 @@ void ubidotsLoop() {
 
 &ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 1: "feedback de inicialização". 
 
-(ADICIONAR FLUXO)
+Usuário (Piloto de teste) --> botão de iniciar: o usuário seleciona o botão de iniciar presente na case da solução.
+Microcontrolador (ESP32) --> LED vermelho: ao acionar o botão de iniciar o teste, o LED vermelho é acionado.
+Usuário (Piloto de teste) --> LED vermelho: o usuário percebe que o dispositivo está pronto para a seleção de pista. 
+
+&ensp; A seguir você encontra o diagrama destinado este fluxo.
 
 <p align="center"> Figura 37 - Diagrama de Sequência UML Caso de teste 1 </p>
 
-(ADICIONAR DIAGRAMA)
+![Caso de teste 1](<../assets/Caso de teste 2.png>)
 
 <p align ="center"> Fonte: material produzido pelos autores (2025). </p>
 
