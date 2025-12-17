@@ -2034,14 +2034,18 @@ void ubidotsLoop() {
 
 &ensp; Nesta seção você está prestes a conhecer mais sobre as últimas atualizações do sistema e a versão final do protótipo da solução Barbegazi, onde foi realizada a construção da case para englobar o sistema embarcado. A seguir você encontrará as figuras sobre o resultado final. 
 
-<p align="center">Figura X - Foto superior da case.</p>
-(FIGURA)
+<p align="center">Figura 36 - Foto frontal da case.</p>
+
+![Case 1](<../assets/foto da case.png>)
+
 <p align="center"> Fonte: material produzido pelos autores (2025). </p>
 
 <br>
 
-<p align="center">Figura X - Foto superior da case.</p>
-(FIGURA)
+<p align="center">Figura 37 - Foto superior da case.</p>
+
+![foto de lado](<../assets/foto de lado da case.png>)
+
 <p align="center"> Fonte: material produzido pelos autores (2025). </p>
 
 &ensp; Não houve nenhuma alteração sobre a visualização de dados na plataforma Ubidots, porém houve mudanças relacionadas ao fluxo de utilização da solução pelos do usuário piloto de simulação. Dito isso, nós repartimos o segundo diagrama UML em três diagramas que ilustram os fluxos descrevidos na tabela da seção 3.4.4. A seguir, você encontrará estes diagramas, bem como a devida descrição e novamente o quadro de casos de teste elaborado. 
@@ -2067,7 +2071,7 @@ void ubidotsLoop() {
 
 (ADICIONAR FLUXO)
 
-<p align="center"> Figura X - Diagrama de Sequência UML Caso de teste 1 </p>
+<p align="center"> Figura 37 - Diagrama de Sequência UML Caso de teste 1 </p>
 
 (ADICIONAR DIAGRAMA)
 
