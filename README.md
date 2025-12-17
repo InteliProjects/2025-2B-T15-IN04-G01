@@ -68,6 +68,8 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;O guia com as instruções de instalação necessárias para o uso efetivo do projeto pode ser acessado a partir do seguinte link: <a href = "https://github.com/Inteli-College/2025-2B-T15-IN04-G01/blob/docs/criar-documento-instalacao/documents/guia-de-instalacao.md">Guia de Instalação</a>
 
+&nbsp; &nbsp; &nbsp; &nbsp;Ademais, o manual com instruções, que contém mais detalhadamente informações acerca de configurações, montagem, possíveis problemas, entre outras orientações, pode ser acessado a partir do seguinte link: <a href = "https://docs.google.com/document/d/1NhJ3-o2fYVsUQt3EWY3GJMs-497ip54W/edit?usp=sharing&ouid=107355196202862107786&rtpof=true&sd=true">Manual de Instruções</a>
+
 
 ## 🗃 Histórico de lançamentos
 
