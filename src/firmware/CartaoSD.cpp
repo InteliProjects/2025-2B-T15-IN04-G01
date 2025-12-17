@@ -2,8 +2,8 @@
 #include <SD.h>
 #include <SPI.h>
 #include <Arduino.h>
-#include "../Ubidots/Ubidots.h"
-#include "../Lcd/Lcd.h"
+#include "Ubidots.h"
+#include "Lcd.h"
 
 //Variável para guardar o nome do arquivo .csv
 String nomeDoArquivo = "";

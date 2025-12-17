@@ -1,11 +1,11 @@
 //Incluindo os headers que foram criados para cada parte do projeto.
 #include <Arduino.h>
-#include "Sensores/Acelerometro/Acelerometro.h"
-#include "Sensores/Piezoeletrico/Piezoeletrico.h"
-#include "Lcd/Lcd.h"
-#include "Led/Led.h"
-#include "Ubidots/Ubidots.h"
-#include "CartaoSD/CartaoSD.h"
+#include "Acelerometro.h"
+#include "Piezoeletrico.h"
+#include "Lcd.h"
+#include "Led.h"
+#include "Ubidots.h"
+#include "CartaoSD.h"
 #include <WiFi.h>
 
 //Variável de controle para verificar se havia teste em execução anterior.
