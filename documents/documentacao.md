@@ -1055,12 +1055,7 @@ _Link do vídeo de explicação da arquitetura do protótipo: https://drive.goog
 &nbsp; &nbsp; &nbsp; &nbsp;Os usuários finais (piloto de teste e engenheiro de simulação) podem visualizar os dados por meio de dispositivos mobile, desktop ou híbrido, basta ter acesso ao dashboard criado no Ubidots.
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
-
-_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
-
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
-
-A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada._
+&nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o refinamento da arquitetura da solução consiste no aprimoramento do planejamento da execução de um projeto. Nesse sentido, com base na seção 3.3.3 (que não recebeu nenhum apontamento formal de melhoria durante a sprint 3), não se realizou nenhuma alteração para esta seção (3.3.5, feita na sprint 5). Além disso, os requisitos funcionais e não funcionais foram corrigidos durante a sprint 3, ou seja, todos os pontos elencados na arquitetura da solução (3.3.3) já estavam em conformidade com os requisitos atualizados. Desse modo, não foram realizadas alterações no que se refere à arquitetura da solução, uma vez que que não foram solicitadas mudanças.
 
 ## 3.4. Resultados
 
