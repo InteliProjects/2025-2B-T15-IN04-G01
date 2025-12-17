@@ -2083,11 +2083,14 @@ Usuário (Piloto de teste) --> LED vermelho: o usuário percebe que o dispositiv
 
 &ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 2: "conexão com rede Wi-Fi".
 
-(ADICIONAR FLUXO)
+Dispositivo IoT (Solução) --> Rede Wi-Fi: o dispositivo tenta conectar a rede Wi-Fi, por meio do protocolo MQTT.
+Dispositivo IoT (Solução) --> LED verde: se o dispositivo detectar conexão com a rede Wi-Fi, o microcontrolador aciona o LED verde, sinalizando esta conexão. 
 
-<p align="center"> Figura X - Diagrama de Sequência UML Caso de teste 2 </p>
+&ensp; A seguir, você encontra um diagrama UML que descreve a situação:
 
-(ADICIONAR DIAGRAMA)
+<p align="center"> Figura 38 - Diagrama de Sequência UML Caso de teste 2 </p>
+
+![caso de teste 2](<../assets/Caso de teste 3.png>)
 
 <p align ="center"> Fonte: material produzido pelos autores (2025). </p>
 
