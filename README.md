@@ -44,18 +44,6 @@
 │
 ├── src/
 │   └── firmware/               # Código-fonte do firmware embarcado
-│       ├── CartaoSD/
-│       │
-│       ├── Lcd/
-│       │
-│       ├── Led/
-│       │
-│       ├── Sensores/
-│       │   ├── Acelerometro/
-│       │   └── Piezoeletrico/
-│       │
-│       ├── Ubidots/
-│       │
 │       └── main.cpp            # Arquivo principal do firmware
 │
 ├── .gitignore
