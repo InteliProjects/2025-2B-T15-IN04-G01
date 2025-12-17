@@ -2048,7 +2048,7 @@ void ubidotsLoop() {
 
 <p align="center"> Fonte: material produzido pelos autores (2025). </p>
 
-&ensp; Não houve nenhuma alteração sobre a visualização de dados na plataforma Ubidots, porém houve mudanças relacionadas ao fluxo de utilização da solução pelos do usuário piloto de simulação. Dito isso, nós repartimos o segundo diagrama UML em três diagramas que ilustram os fluxos descrevidos na tabela da seção 3.4.4. A seguir, você encontrará estes diagramas, bem como a devida descrição e novamente o quadro de casos de teste elaborado. 
+&ensp; Não houve nenhuma alteração sobre a visualização de dados na plataforma Ubidots, porém ocorreram mudanças relacionadas ao fluxo de utilização da solução pelos do usuário. Dito isso, nós repartimos o segundo diagrama UML em três diagramas que ilustram os fluxos descritos na tabela da seção 3.4.4. A seguir, você encontrará estes diagramas, bem como a devida descrição e novamente o quadro de casos de teste elaborado. 
 
 <p align="center"> Quadro 11 - Casos de teste elaborados na seção 3.4.4 </p>
 
