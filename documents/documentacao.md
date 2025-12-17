@@ -2081,28 +2081,20 @@ Usuário (Piloto de teste) --> LED vermelho: o usuário percebe que o dispositiv
 
 <p align ="center"> Fonte: material produzido pelos autores (2025). </p>
 
-&ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 2: "conexão com rede Wi-Fi".
+&ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 2: "conexão com rede Wi-Fi". Assim como o caso de teste 3 também: "modo offline"
 
 Dispositivo IoT (Solução) --> Rede Wi-Fi: o dispositivo tenta conectar a rede Wi-Fi, por meio do protocolo MQTT.
 Dispositivo IoT (Solução) --> LED verde: se o dispositivo detectar conexão com a rede Wi-Fi, o microcontrolador aciona o LED verde, sinalizando esta conexão. 
 
 &ensp; A seguir, você encontra um diagrama UML que descreve a situação:
 
-<p align="center"> Figura 38 - Diagrama de Sequência UML Caso de teste 2 </p>
+<p align="center"> Figura 38 - Diagrama de Sequência UML Caso de teste 2 e 3 </p>
 
 ![caso de teste 2](<../assets/Caso de teste 3.png>)
 
 <p align ="center"> Fonte: material produzido pelos autores (2025). </p>
 
-&ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 3: "modo offline".
-
-(ADICIONAR FLUXO)
-
-<p align="center"> Figura X - Diagrama de Sequência UML Caso de teste 3 </p>
-
-(ADICIONAR DIAGRAMA)
-
-<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+&ensp; Desta forma, fica-se explicito o funcionamento de cada caso de teste desenvolvido e aplicado ao projeto. Para consultar a realização dos testes novamente, por favor acesse os links disponibilizados na seção 3.4.4. 
 
 ### <a name="c6"></a> 3.4.6. Teste de Guerrilha
 
