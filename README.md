@@ -40,7 +40,7 @@
 
 - assets: aqui estão os arquivos relacionados a parte gráfica do projeto, ou seja, as imagens e vídeos que os representam.
 
-- documents: aqui estão todos os documentos do projeto, incluindo o manual de instruções.
+- documents: aqui estão todos os documentos do projeto, incluindo o manual de instruções e a pasta other (que possui guia-de-instalacao.md).
 
 - src: Todo o código fonte criado para o desenvolvimento do projeto, incluindo firmware e código do circuito RC.
 
@@ -52,6 +52,7 @@
 ├── assets/                     # Imagens utilizadas
 │
 ├── documents/                  # Documentação geral do projeto
+│   └── other/                  # Pasta para arquivos complementares de documentação
 │
 ├── src/
 │   └── firmware/               # Código-fonte do firmware embarcado
