@@ -2109,7 +2109,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ###### Conclusão do teste de guerrilha
 
-&ensp; Desta forma, pudemos observar que ainda há alguns pontos de melhoria da solução antes de montá-la em uma caixa, além da necessidade de sinalização de como utilizar a plataforma de vsualização de dados. Para a melhor visualização da execução do teste, gravamos alguns trechos que podem ser encontrados dentro desta pasta do Google Drive: https://drive.google.com/drive/folders/1VFtYTk79e0i29xc2zMzn4aJW-6M7Ema1?usp=sharing. Para visualizar a planilha com os resultados mais detalhados do teste, acesse o seguinte link: https://docs.google.com/spreadsheets/d/1UBzCzrALRhW_4xhJwfolIFnPQa5EK8EBW8H_TJGqCEc/edit?usp=sharing. 
+&ensp; Desta forma, pudemos observar que ainda há alguns pontos de melhoria da solução antes de montá-la em uma caixa, além da necessidade de sinalização de como utilizar a plataforma de visualização de dados. Para a melhor visualização da execução do teste, gravamos alguns trechos que podem ser encontrados dentro desta pasta do Google Drive: <a href ="https://drive.google.com/drive/folders/1VFtYTk79e0i29xc2zMzn4aJW-6M7Ema1?usp=sharing">clique aqui</a>. Para visualizar a planilha com os resultados mais detalhados do teste, acesse o seguinte link: <a href ="https://docs.google.com/spreadsheets/d/1UBzCzrALRhW_4xhJwfolIFnPQa5EK8EBW8H_TJGqCEc/edit?usp=sharing">clique aqui</a>. 
 
 
 ## <a name="c4"></a> 4. Conclusões e Recomendações
@@ -2318,3 +2318,55 @@ void loop() {
 &emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. A constante de tempo experimental $\tau=61,14s$ também se encontra bem próxima da constante teórica $\tau=60s$, estando dentro da margem de erro de $10s$. 
 
 &emsp;No gráfico é possível notar que a curva experimental encontra-se sistemáticamente abaixo da curva teórica a partir de um certo $t$ pequeno. Esse tipo de situação sugere que componentes reais ou influências externas estão afetando o sistema. Um possível motivo para a leve imprecisão dos dados experimentais é o fato do capacitor eletrolítico não ser um isolante perfeito, resultando numa pequena corrente que "vaza" através do dielétrico do capacitor. Isso cria um divisor de tensão com o resistor de carga, fazendo com que o capacitor nunca alcance sua tensão máxima, pois parte da energia está sendo vazada, e consequentemente, fazendo com que a curva experimental fique mais baixa que a teórica.
+
+### Links de Materiais Complementares
+
+Arquitetura da Solução: <a href ="https://drive.google.com/file/d/1unDRJFQtDY8xlimPlI-ucusC9HI5Nf7-/view?usp=sharing">clique aqui</a>
+
+Vídeo de explicação da arquitetura do protótipo: <a href ="https://drive.google.com/drive/folders/13j7DvF2h0nik-geBUXtoJtZ2hjYlSCG5?usp=sharing">clique aqui</a>
+
+Link do protótipo: <a href ="https://wokwi.com/projects/445701023299408897">clique aqui</a>
+
+#### Vídeos do Protótipo Inicial Offline
+
+Teste 5: <a href ="https://drive.google.com/file/d/1sMWi5RLgRfV3uovfUGcQQbps9eaZZDwI/view?usp=sharing">clique aqui</a>
+
+Teste 6: <a href ="https://drive.google.com/file/d/1y5tvqkG6vmqDjsZnMZdmrbbRGaLRRJa2/view?usp=sharing">clique aqui</a>
+
+Teste 7: <a href ="https://drive.google.com/file/d/1s_Ssu9Fzu_9BheKNd6D02OYAVvMW3ze-/view?usp=sharing">clique aqui</a>
+
+Teste 8: <a href ="https://drive.google.com/file/d/164J5WWgyLNXDq7s3codoY3xzPY_oGNJD/view?usp=sharing">clique aqui</a>
+
+Teste 9: <a href ="https://drive.google.com/file/d/1gjYIFwkGVNrub01nZI7H9Tqv9-HJ8Pbv/view?usp=sharing">clique aqui</a>
+
+Teste 10: <a href ="https://drive.google.com/file/d/1ngKACIncHmSVJegwmxZrF0bUezFh-pzb/view?usp=sharing">clique aqui</a>
+
+Teste 11: <a href ="https://drive.google.com/file/d/1HDuJq6SMkLjXkvybAC4pj0hxGFrazq5K/view?usp=sharing">clique aqui</a>
+
+#### Vídeos do Protótipo com MQTT e I2C
+
+Teste 1: <a href ="https://drive.google.com/file/d/1NFqt6ItmqkQn0R1lPlvpYyRInMXPT5k2/view?usp=drive_link">clique aqui</a>
+
+Teste 3: <a href ="https://drive.google.com/file/d/1TZN5wJH8a5yvLyBCI3qUkGYLqZiweX1G/view?usp=drive_link">clique aqui</a>
+
+Teste 4: <a href ="https://drive.google.com/file/d/1ObHYvVgnAz8LPUNh2ib28PEkz-OBR4z5/view?usp=drive_link">clique aqui</a>
+
+Teste 5: <a href ="https://drive.google.com/file/d/1dnzOlQDkzy-FUsMaD_QII_893Jg_msOM/view?usp=drive_link">clique aqui</a>
+
+Teste 9: <a href ="https://drive.google.com/file/d/1zmmQgoM68qckADo5rOZp77E-jTNTfpUc/view?usp=drive_link">clique aqui</a>
+
+#### Vídeos dos Casos de Teste
+
+Casos de teste 1 e 2: <a href ="https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing">clique aqui</a>
+
+Casos de teste 1 e 3: <a href ="https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing">clique aqui</a>
+
+Caso de teste 4: <a href ="https://drive.google.com/file/d/1V918w86WncZriNogZIEXDBEyBb32I5A0/view?usp=sharing">clique aqui</a>
+
+#### Teste de Guerrilha
+
+Gravação do teste de guerrilha: <a href ="https://drive.google.com/drive/folders/1VFtYTk79e0i29xc2zMzn4aJW-6M7Ema1?usp=sharing">clique aqui</a>
+
+Planilha detalhada do teste de guerrilha: <a href ="https://docs.google.com/spreadsheets/d/1UBzCzrALRhW_4xhJwfolIFnPQa5EK8EBW8H_TJGqCEc/edit?usp=sharing">clique aqui</a>
+
+
