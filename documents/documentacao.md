@@ -2044,7 +2044,26 @@ void ubidotsLoop() {
 (FIGURA)
 <p align="center"> Fonte: material produzido pelos autores (2025). </p>
 
-&ensp; Não houve nenhuma alteração sobre a visualização de dados na plataforma Ubidots, bem como também não houve mudanças relacionadas ao fluxo de utilização da solução pelos dois usuários previstos (Engenheiro de Simulação e Piloto de Simulação). 
+&ensp; Não houve nenhuma alteração sobre a visualização de dados na plataforma Ubidots, porém houve mudanças relacionadas ao fluxo de utilização da solução pelos do usuário piloto de simulação. Dito isso, nós repartimos o segundo diagrama UML em três diagramas que ilustram os fluxos descrevidos na tabela da seção 3.4.4. A seguir, você encontrará estes diagramas, bem como a devida descrição e novamente o quadro de casos de teste elaborado. 
+
+<p align="center"> Quadro 11 - Casos de teste elaborados na seção 3.4.4 </p>
+
+| # | Descrição | Objetivo | Pré-condição | Procedimento do teste | Resultado esperado | Observações |
+|----|-------------|-----------|---------------|---------------|--------------------|-----------|
+| 1 | Feedback de inicialização | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado. | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrito no manual de instruções, conectado a uma fonte de 5V. | O piloto de teste verifica se o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
+| 2 | Conexão com rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi para que aconteça o envio dos dados coletados durante a execução do teste. | Se o dispositivo estiver conectado a rede Wi-Fi, o LED verde se apresentará ativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V e estar próximo a rede Wi-Fi definida. | O LED está ativo | Sucesso |
+| 3 | Modo Offline | O protótipo sinaliza para o usuário piloto de teste que o dispositivo não está em conexão com rede Wi-Fi. | Se o dispositivo não estiver em conexão a rede Wi-Fi, o LED verde se apresentará inativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V e estar longe da rede Wi-Fi definida. | O LED está apagado | Sucesso |
+| 4 | Visualização dos dados coletados por meio da plataforma | O engenheiro de simulação visualiza e exporta os dados coletados na plataforma de visualização. | Ao findar do teste, se o dispositivo estiver conectado a rede Wi-Fi, os dados coletados serão visualizados na plataforma de visualização de dados. | O teste foi finalizado e o dispositivo está em um local de conexão de rede Wi-Fi. | Os dados foram enviados para a plataforma | Sucesso |
+
+<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+
+<br>
+
+&ensp; Na sub-seção abaixo, você encontra os diagramas referentes aos casos de teste 2, 3 e 4.
+
+##### Diagramas de sequência UML
+
+
 
 ### <a name="c6"></a> 3.4.6. Teste de Guerrilha
 
