@@ -22,8 +22,6 @@
 
 [3. Desenvolvimento e Resultados](#c3)
 
-[3.4.6 Teste de Guerrilha](#c06)
-
 [4. Conclusões e Recomendações](#c4)
 
 [5. Referências](#c5)
@@ -348,7 +346,7 @@
 - Data de execução do teste.
 - Conexão com rede Wi-Fi.
 
-#### `<a name="c7"></a>`3.1.6.4 Onde os dados são coletados
+#### 3.1.6.4 Onde os dados são coletados
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os dados serão coletados por meio dos seguintes componentes:
 
@@ -408,11 +406,11 @@
 
 | **Nome**          | **Quantidade**                                                                  | **Descrição**                                                                                                     | **Preço**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | ----------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ESP32                   | 1                                                                                     | Microcontrolador com conexões WI-FI e Bluetooth, adequado para a transmissão de dados dos sensores usados neste projeto | R$ 48,40, segundo[Robocore](https://www.robocore.net/wifi/esp32-wifi-bluetooth?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEVAKjjMlH95I-St1_aG8UkLbG2Q3EhJMWZm3OB4HGBZotll6OyHJphoCiYYQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| Protoboard              | 1                                                                                     | Placa de plástico com 400 pinos para montagem de circuitos eletrônicos                                                  | R$ 6,90, segundo[Robocore](https://www.robocore.net/protoboard/protoboard-400-pontos?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNES8IG_zpmREk8lRqiHIQSXfB5JkyUrRlvDtjWcUzDKhyjAvUbGT0ERoCvfkQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| Sensor piezoelétrico   | 1                                                                                     | Sensor que converte sinais de vibração em sinais elétricos                                                             | R$ 19,00, segundo[Mercado Livre](https://www.mercadolivre.com.br/sensor-piezoeletrico-disco-20mm-sensores-e-robotica-kit-3-un/up/MLBU3366122791?pdp_filters=item_id:MLB4167048581&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=494502565&matt_product_id=MLB4167048581&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEbaY76R0p7HMbTh78vNiZx2XqA6NTsA9ubWssHVQCmsgTkYU5Mft6RoCIbwQAvD_BwE) |
-| Acelerômetro           | 1                                                                                     | Sensor para detectar a variação de velocidade de um objeto                                                              | R$ 23,99, segundo[Casa da Robótica](https://www.casadarobotica.com/sensores-modulos/sensores/movimento-proximidade/modulo-acelerometro-3-eixos-gy-291-adxl345-sensor-aceleracao-da-gravidade?parceiro=3259&srsltid=AfmBOoqpEDZ7S3WS877XadaflC9RMHj5TNRy3bHUsHxDD0vuMxjxnoP7XOU)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| Jumper                  | 40 (foi pesquisado um conjunto com jumpers macho-macho, macho-fêmea e fêmea-fêmea) | Componente para expandir ou fechar circuitos elétricos                                                                   | R$ R$ 32,75, segundo [Mercado Livre](https://www.mercadolivre.com.br/kit-cabo-jumper-120pcs-20cm-m-x-m--f-x-f--macho-x-femea/up/MLBU731327902?pdp_filters=item_id:MLB1406918293&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=139590642&matt_product_id=MLB1406918293&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESIN7f_6flW8RrfGZcvrsiAmQaA_g5xkXD4C8_APO1SJjTuGH8S8eRoCfJ8QAvD_BwE) |
+| ESP32                   | 1                                                                                     | Microcontrolador com conexões WI-FI e Bluetooth, adequado para a transmissão de dados dos sensores usados neste projeto | R$ 48,40, segundo <a href="https://www.robocore.net/wifi/esp32-wifi-bluetooth?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEVAKjjMlH95I-St1_aG8UkLbG2Q3EhJMWZm3OB4HGBZotll6OyHJphoCiYYQAvD_BwE">Robocore</a>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Protoboard              | 1                                                                                     | Placa de plástico com 400 pinos para montagem de circuitos eletrônicos                                                  | R$ 6,90, segundo [Robocore](https://www.robocore.net/protoboard/protoboard-400-pontos?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNES8IG_zpmREk8lRqiHIQSXfB5JkyUrRlvDtjWcUzDKhyjAvUbGT0ERoCvfkQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Sensor piezoelétrico   | 1                                                                                     | Sensor que converte sinais de vibração em sinais elétricos                                                             | R$ 19,00, segundo [Mercado Livre](https://www.mercadolivre.com.br/sensor-piezoeletrico-disco-20mm-sensores-e-robotica-kit-3-un/up/MLBU3366122791?pdp_filters=item_id:MLB4167048581&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=494502565&matt_product_id=MLB4167048581&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEbaY76R0p7HMbTh78vNiZx2XqA6NTsA9ubWssHVQCmsgTkYU5Mft6RoCIbwQAvD_BwE) |
+| Acelerômetro           | 1                                                                                     | Sensor para detectar a variação de velocidade de um objeto                                                              | R$ 23,99, segundo [Casa da Robótica](https://www.casadarobotica.com/sensores-modulos/sensores/movimento-proximidade/modulo-acelerometro-3-eixos-gy-291-adxl345-sensor-aceleracao-da-gravidade?parceiro=3259&srsltid=AfmBOoqpEDZ7S3WS877XadaflC9RMHj5TNRy3bHUsHxDD0vuMxjxnoP7XOU)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Jumper                  | 40 (foi pesquisado um conjunto com jumpers macho-macho, macho-fêmea e fêmea-fêmea) | Componente para expandir ou fechar circuitos elétricos                                                                   | R$ 32,75, segundo [Mercado Livre](https://www.mercadolivre.com.br/kit-cabo-jumper-120pcs-20cm-m-x-m--f-x-f--macho-x-femea/up/MLBU731327902?pdp_filters=item_id:MLB1406918293&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=139590642&matt_product_id=MLB1406918293&matt_product_partition_id=2424443221566&matt_target_id=pla-2424443221566&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcCOLyXGNAnwH6uJJ7FLemP_T&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESIN7f_6flW8RrfGZcvrsiAmQaA_g5xkXD4C8_APO1SJjTuGH8S8eRoCfJ8QAvD_BwE) |
 | LCD                     | 1                                                                                     | Componente para mostrar dados de maneira visual                                                                           | R$ 14,90, segundo[Robocore](https://www.robocore.net/display/lcd-16x2-5v-branco-no-azul?gad_source=4&gad_campaignid=16517456855&gbraid=0AAAAADzrkI5K04kz7ZVlmoaT3J35gU4Lz&gclid=CjwKCAjwgeLHBhBuEiwAL5gNESUdsRjisiaY_IXTl3u4QMM8ITNBxpgNkOw7yRtVY_5plaae6Q1rJxoCEHsQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | Resistores 1 KΩ        | 10                                                                                    | Componentes para controlar a corrente elétrica                                                                           | R$ 0,71, segundo[Robocore](https://www.robocore.net/resistor-potenciometro/resistor-1k-pacote-com-10-unidades?gad_source=1&gad_campaignid=16517456855&gbraid=0AAAAADzrkI6RTPFs7nlYjk6xz5Pn_xGyJ&gclid=CjwKCAjwgeLHBhBuEiwAL5gNEUHMMRxw8DvnBh-eqJvRcWFalXqTWTvri0_E_Y-gkpbO9AyeCUR5XBoCQJoQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | Capacitor de 10uF e 25V | 1                                                                                     | Componente de carga e descarga para atenuar os ruídos nos sensores piezoelétricos                                       | R$ 0,15, segundo[Baú da Eletrônica](https://www.baudaeletronica.com.br/produto/capacitor-eletrolitico-10uf-25v-105c.html?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&gad_source=1&gad_campaignid=20292490697&gbraid=0AAAAADonfB1oW_gyCiLelP0wva7AZsAq_&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEjtpklCOhrYRaeZVC87QUE8s9LfLxbvZBMxgPFd2W_cJYdmmupPVRRoCMkIQAvD_BwE)                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
@@ -713,89 +711,93 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 <br>
 
-###### [RF01]
+#### [RF01] Captação de Ruídos Mecânicos
 
- &ensp; Os dados de ruídos mecânicos devem ser captados por meio do sensor piezoelétrico e do sensor de acelereção.
+Os dados de ruídos mecânicos devem ser captados por meio do sensor piezoelétrico e do sensor de aceleração.
 
-- Nível de prioridade: Essencial.
-- Regra de negócio: Captação de ruídos mecânicos.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Captação de ruídos mecânicos.
 
-<br>
+---
 
-###### [RF02]
+#### [RF02] Seleção de Circuitos de Teste
 
-&ensp; O dispositivo da solução deve ofertar pelo menos três tipos diferentes de circuitos de realização de teste.
+O dispositivo da solução deve ofertar pelo menos três tipos diferentes de circuitos para a realização dos testes.
 
-- Nível de prioridade: Essencial.
-- Regra de negócio: Distinção dos dados coletados.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Distinção dos dados coletados.
 
-<br>
+---
 
-###### [RF03]
+#### [RF03] Interface de Interação com o Usuário
 
-&ensp; O dispositivo da solução deve ser integrado a um Display LCD para permitir a interação do usuário com a solução. 
+O dispositivo da solução deve ser integrado a um display LCD para permitir a interação do usuário com a solução.
 
-- Nível de prioridade: Importante.
-- Regra de Negócios: Experiência do usuário.
+- **Nível de prioridade:** Importante.  
+- **Regra de negócio:** Experiência do usuário.
 
-<br>
+---
 
-###### [RF04]
+#### [RF04] Troca de Percurso (Pista)
 
-&ensp; O dispositivo de solução deve ser integrado a um botão de troca de percurso (pista).
+O dispositivo da solução deve ser integrado a um botão para troca de percurso (pista) durante a realização dos testes.
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Distinção dos dados coletados.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Distinção dos dados coletados.
 
-<br>
+---
 
-###### [RF05]
+#### [RF05] Seleção de Percurso (Pista)
 
-&ensp; O dispositivo de solução deve ser integrado a um botão de seleção de percurso (pista).
+O dispositivo da solução deve ser integrado a um botão para seleção do percurso (pista) a ser testado.
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Distinção dos dados coletados.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Distinção dos dados coletados.
 
-<br>
+---
 
-###### [RF06]
+#### [RF06] Encerramento da Captação de Dados
 
-&ensp; O dispositivo de solução deve ser integrado a um botão que encerre a captação de dados, quando o usuário finalizar o teste.
+O dispositivo da solução deve ser integrado a um botão que permita encerrar a captação de dados quando o usuário finalizar o teste.
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Envio de dados coletados.
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Envio de dados coletados.
 
-<br>
+---
 
-###### [RF07]
-&ensp; O dispositivo da solução deve transmitir os dados coletados via protocolo MQTT (Broker) para uma plataforma de serviço de nuvem para armazenamento e visualização de dados.
+#### [RF07] Transmissão de Dados via MQTT
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Envio de dados coletados.
+O dispositivo da solução deve transmitir os dados coletados, via protocolo MQTT (Broker), para uma plataforma de serviço em nuvem para armazenamento e visualização dos dados.
 
-<br>
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Envio de dados coletados.
 
-###### [RF08]
-&ensp; O dispositivo da solução deve conter um método de armazenamento de dados alternativo em caso do microcontrolador não encontrar conexão Wi-Fi disponível no momento do realização do teste. 
+---
 
-- Nível de prioridade: Importante.
-- Regra de Negócios: Armazenamento de dados coletados.
+#### [RF08] Armazenamento Local Alternativo
 
-<br>
+O dispositivo da solução deve conter um método alternativo de armazenamento de dados para os casos em que o microcontrolador não encontre conexão Wi-Fi disponível no momento da realização do teste.
 
-###### [RF09]
-&ensp; A plataforma de visualização de dados deve conter gráficos intuitivos que demonstrem os dados captados pelos sensores.  
+- **Nível de prioridade:** Importante.  
+- **Regra de negócio:** Armazenamento de dados coletados.
 
-- Nível de prioridade: Importante. 
-- Regra de Negócios: Visualização dos dados.
+---
 
-<br>
+#### [RF09] Visualização Gráfica dos Dados
 
-###### [RF10]
-&ensp; A plataforma de visualização de dados deve permitir a exportação dos dados coletados durante o teste.  
+A plataforma de visualização de dados deve conter gráficos intuitivos que representem os dados captados pelos sensores.
 
-- Nível de prioridade: Essencial.
-- Regra de Negócios: Exportação dos dados coletados.
+- **Nível de prioridade:** Importante.  
+- **Regra de negócio:** Visualização dos dados.
+
+---
+
+#### [RF10] Exportação de Dados
+
+A plataforma de visualização de dados deve permitir a exportação dos dados coletados durante os testes.
+
+- **Nível de prioridade:** Essencial.  
+- **Regra de negócio:** Exportação dos dados coletados.
 
 <br>
 
@@ -821,11 +823,11 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 <br>
 
-##### Eficiência de performance
+### Eficiência de performance
 
 - Demanda do negócio: Garantir a captura e transmissão dos dados de maneira eficiente, para que o engenheiro de simulação possa usurfruir dos dados coletados.  
 
-###### [RNF01] 
+#### [RNF01] Tempo de Carregamento dos Dados
 
 &nbsp; &nbsp; &nbsp; &nbsp;O carregamento dos dados coletados pelo dispositivo deve ser realizado em até 1 minuto após o fim da realização do teste. 
 
@@ -833,9 +835,9 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 - ISO 25010: Eficiência de performance. 
 
-<br>
+---
 
-###### [RNF02]
+#### [RNF02] Tempo de Confirmação da Seleção de Pista
 
 &nbsp; &nbsp; &nbsp; &nbsp;A seleção do tipo de pista deve ser confirmada em um tempo de até 5 segundos após a realização manual do usuário.
 
@@ -843,42 +845,42 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 - ISO 25010: Eficiência de performance.
 
-<br>
+---
 
-##### Segurança
+### Segurança
 
 - Demanda do negócio: Atender as normas da LGPD previstas na seção 3.1.6, garantindo a proteção dos dados obtidos por meio do dispositivo. 
 
-###### [RNF03]
+#### [RNF03] Criptografia dos Dados
 
 &nbsp; &nbsp; &nbsp; &nbsp; Os dados coletados durante o teste devem ser cripotografados antes de serem enviados para o servidor em núvem.  
 
 - Nível de prioridade: Importante. 
 - ISO 25010: Segurança.
 
-<br>
+---
 
-##### Usabilidade
+### Usabilidade
 
 - Garantir a facilidade do uso e da instalação do dispositivo, otimizando o tempo instalação e treinamento do dispositivo antes do início do teste. 
 
-###### [RNF04]
+#### [RNF04] Facilidade de Conexão ao Veículo
 
 &nbsp; &nbsp; &nbsp; &nbsp; O dispositivo da solução deve ser de fácil conexão ao veículo de teste, para a melhor captura dos dados de ruídos mecânico e aceleração.
 
 - Nível de prioridade: Essencial.
 - ISO 25010: Usabilidade.
 
-<br>
+---
 
-###### [RNF05]
+#### [RNF05] Tempo de Disponibilidade do Dispositivo
 
 &nbsp; &nbsp; &nbsp; &nbsp; O dispositivo deve estar disponível para uso até 1 minuto após a inserção da solução no veículo de teste. 
 
 - Nível de prioridade: Essencial.
 - ISO 25010: Usabilidade. 
 
-<br>
+
 
 ##### Conclusão e testes dos requisitos não funcionais
 
@@ -895,7 +897,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ### 3.3.3. Arquitetura da Solução 
 
-_Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google.com/file/d/1unDRJFQtDY8xlimPlI-ucusC9HI5Nf7-/view?usp=sharing )_
+_Vídeo de explicação sobre a arquitetura da solução: <a href ="https://drive.google.com/file/d/1unDRJFQtDY8xlimPlI-ucusC9HI5Nf7-/view?usp=sharing">clique aqui</a>
 
 &ensp; A arquitetura da solução se trata do planejamento da execução de um projeto. Esta é uma metodologia muito utilizada não só por arquitetos de construções civís, como também por arquitetos de software como orientação de implementação de uma solução. No caso deste presente projeto também não se faz diferente, antes da implementação física do projeto, foi necessário que realizemos o planejamento da arquitetura da solução, bem como a associação da utilidade de cada componente escolhido e de cada requisito funcional e não funcional levantado nas sessões anteriores. 
 
@@ -993,7 +995,7 @@ _Vídeo de explicação sobre a arquitetura da solução: ( https://drive.google
 &ensp; O informativo complementa o objetivo do desenvolvimento da arquitetura da solução, demonstrando passo a passo de que forma o dispositivo funcionará e se comunicará com a plataforma de visualização de dados. Em conclusão, percebe-se a utilização deste planejamento se mostrou de suma importância para prosseguir no desenvolvimento do dispositivo da solução. 
 
 ### 3.3.4. Arquitetura do protótipo
-_Link do vídeo de explicação da arquitetura do protótipo: https://drive.google.com/drive/folders/13j7DvF2h0nik-geBUXtoJtZ2hjYlSCG5?usp=sharing_
+_Link do vídeo de explicação da arquitetura do protótipo_: <a href ="https://drive.google.com/drive/folders/13j7DvF2h0nik-geBUXtoJtZ2hjYlSCG5?usp=sharing">clique aqui</a> 
 
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, a arquitetura do protótipo IoT consiste em como um sistema será estruturado, mostrando componentes físicos (sensores, microcontroladores etc) e sua interação com as tecnologias usadas, a exemplo de banco de dados. Nesse sentido, esta seção apresenta a arquitetura do protótipo Barbegazi, demonstrando sua estrutura de funcionamento completa, desde a obtenção dos dados por meio dos sensores e seu armazenamento em um cartão de memória até seu envio via MQTT para um dashboard no Ubidots, dashboard este que é visualizado pelo usuário. Por fim, destaca-se que foram identificadas conexões com e sem fio por meio das ligações entre os componentes e as tecnologias, com o objetivo de apresentar com mais clareza ainda a forma de funcionamento do protótipo.
 
@@ -1064,7 +1066,7 @@ _Link do vídeo de explicação da arquitetura do protótipo: https://drive.goog
 
 &nbsp;&nbsp;&nbsp;&nbsp;De acordo com a documentação oficial do Wokwi, ele é um simulador de eletronica online onde se pode simular curcuitos com Arduino, ESP32 e muitas mais placas. Essa ferramenta auxilia na criação de circuitos hardware, já que é possivel se visualizar o funcionamento antes da montagem física do projeto.
 &nbsp;&nbsp;&nbsp;&nbsp;Em nosso projeto utilizamos essa ferramenta para fazer um protótipo inicial do projeto. Foi utilizado um sensor mpu6050 6-Axis Accel & Gyro Sensor que mede a aceleração do sistema em 3 eixos: x, y e z, um potenciometro para simular o fucionamento de um piezoelétric (o Wokwi não possui como componente um piezoelétrico), leds que indicam a intensidade das medidadas desses sensores e um botão de pause.
-link do protótipo: https://wokwi.com/projects/445701023299408897
+_Link do protótipo_: <a href ="https://wokwi.com/projects/445701023299408897">clique aqui</a> 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para garantir o pleno funcionamento do projeto foram desenvolvidos casos de teste que simulam situações que poderiam acontecer, com o objetivo de detectar erros e corrigi-los.
 
@@ -1143,7 +1145,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 <img src="../assets/casos-de-teste/led_vermelho_acel.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para o melhor entedimento do projeto, foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo, basta acessar o seguinte link: https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing. 
+&nbsp;&nbsp;&nbsp;&nbsp;Para o melhor entedimento do projeto, foi gravado um vídeo demostrando todas as funcionalidades disponíveis até esse momento. Para assisti-lo, basta acessar o seguinte link: <a href ="https://drive.google.com/file/d/1NO-gFG9mowdLFcDX-S5RnBw1pe7Uf_PO/view?usp=sharing">clique aqui</a>. 
 
 <br>
 
@@ -1213,7 +1215,7 @@ link do protótipo: https://wokwi.com/projects/445701023299408897
 <br>
 <br>
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
+### 3.4.3. Protótipo do Projeto com MQTT e I2C
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Após as etapas iniciais de teste realizadas anteriormente, esta seção tem como objetivo apresentar os testes realizados no protótipo do projeto desenvolvido na sprint 3, utilizando os protocolos MQTT e I2C responsável por estabelecer a conexão com a tela LCD presente no protótipo. Para analisar os testes realizados é importante compreender as funcionalidades dos respectivos protocolos utilizados.
@@ -2006,11 +2008,11 @@ void ubidotsLoop() {
 
 &nbsp; &nbsp; &nbsp; &nbsp;Para validação do teste, você pode acessar os seguintes links para visualizar os vídeos de cada um dos testes propostos no quadro acima: 
 
-- Caso de teste 1 e 2: https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing
+- Caso de teste 1 e 2: <a href ="https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing">clique aqui</a>
 
-- Caso de teste 1 e 3: https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing
+- Caso de teste 1 e 3: <a href ="https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing">clique aqui</a>
 
-- Caso de teste 4: https://drive.google.com/file/d/1V918w86WncZriNogZIEXDBEyBb32I5A0/view?usp=sharing
+- Caso de teste 4: <a href ="https://drive.google.com/file/d/1V918w86WncZriNogZIEXDBEyBb32I5A0/view?usp=sharing">clique aqui</a>
 
 <br>
 
@@ -2025,7 +2027,7 @@ void ubidotsLoop() {
 
 &ensp;Desta forma, podemos concluir que a sequência de ações propostas nos diagramas UML nesta seção são verdadeiros e condizem com o que acontece em uma situação real. 
 
-### 3.4.5. Protótipo Final do Projeto (sprint 5)
+### 3.4.5. Protótipo Final do Projeto
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
@@ -2102,7 +2104,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ###### Conclusão do teste de guerrilha
 
-&ensp; Desta forma, pudemos observar que ainda há alguns pontos de melhoria da solução antes de montá-la em uma caixa, além da necessidade de sinalização de como utilizar a plataforma de vsualização de dados. Para a melhor visualização da execução do teste, gravamos alguns trechos que podem ser encontrados dentro desta pasta do Google Drive: https://drive.google.com/drive/folders/1VFtYTk79e0i29xc2zMzn4aJW-6M7Ema1?usp=sharing. Para visualizar a planilha com os resultados mais detalhados do teste, acesse o seguinte link: https://docs.google.com/spreadsheets/d/1UBzCzrALRhW_4xhJwfolIFnPQa5EK8EBW8H_TJGqCEc/edit?usp=sharing. 
+&ensp; Desta forma, pudemos observar que ainda há alguns pontos de melhoria da solução antes de montá-la em uma caixa, além da necessidade de sinalização de como utilizar a plataforma de visualização de dados. Para a melhor visualização da execução do teste, gravamos alguns trechos que podem ser encontrados dentro desta pasta do Google Drive: <a href ="https://drive.google.com/drive/folders/1VFtYTk79e0i29xc2zMzn4aJW-6M7Ema1?usp=sharing">clique aqui</a>. Para visualizar a planilha com os resultados mais detalhados do teste, acesse o seguinte link: <a href ="https://docs.google.com/spreadsheets/d/1UBzCzrALRhW_4xhJwfolIFnPQa5EK8EBW8H_TJGqCEc/edit?usp=sharing">clique aqui</a>. 
 
 
 ## <a name="c4"></a> 4. Conclusões e Recomendações
@@ -2337,3 +2339,55 @@ void loop() {
 &emsp;Os resultados mostram que a tensão no capacitor aumenta progressivamente seguindo um comportamento logístico. Os dados experimentais acompanham bem a curva teórica, principalmente nos segundos iniciais da carga, e tanto a curva teórica quanto os dados experimentais tendem a se estabilizar em 5V, caracterizando o estado estável do capacitor carregado. A constante de tempo experimental $\tau=61,14s$ também se encontra bem próxima da constante teórica $\tau=60s$, estando dentro da margem de erro de $10s$. 
 
 &emsp;No gráfico é possível notar que a curva experimental encontra-se sistemáticamente abaixo da curva teórica a partir de um certo $t$ pequeno. Esse tipo de situação sugere que componentes reais ou influências externas estão afetando o sistema. Um possível motivo para a leve imprecisão dos dados experimentais é o fato do capacitor eletrolítico não ser um isolante perfeito, resultando numa pequena corrente que "vaza" através do dielétrico do capacitor. Isso cria um divisor de tensão com o resistor de carga, fazendo com que o capacitor nunca alcance sua tensão máxima, pois parte da energia está sendo vazada, e consequentemente, fazendo com que a curva experimental fique mais baixa que a teórica.
+
+### Links de Materiais Complementares
+
+Arquitetura da Solução: <a href ="https://drive.google.com/file/d/1unDRJFQtDY8xlimPlI-ucusC9HI5Nf7-/view?usp=sharing">clique aqui</a>
+
+Vídeo de explicação da arquitetura do protótipo: <a href ="https://drive.google.com/drive/folders/13j7DvF2h0nik-geBUXtoJtZ2hjYlSCG5?usp=sharing">clique aqui</a>
+
+Link do protótipo: <a href ="https://wokwi.com/projects/445701023299408897">clique aqui</a>
+
+#### Vídeos do Protótipo Inicial Offline
+
+Teste 5: <a href ="https://drive.google.com/file/d/1sMWi5RLgRfV3uovfUGcQQbps9eaZZDwI/view?usp=sharing">clique aqui</a>
+
+Teste 6: <a href ="https://drive.google.com/file/d/1y5tvqkG6vmqDjsZnMZdmrbbRGaLRRJa2/view?usp=sharing">clique aqui</a>
+
+Teste 7: <a href ="https://drive.google.com/file/d/1s_Ssu9Fzu_9BheKNd6D02OYAVvMW3ze-/view?usp=sharing">clique aqui</a>
+
+Teste 8: <a href ="https://drive.google.com/file/d/164J5WWgyLNXDq7s3codoY3xzPY_oGNJD/view?usp=sharing">clique aqui</a>
+
+Teste 9: <a href ="https://drive.google.com/file/d/1gjYIFwkGVNrub01nZI7H9Tqv9-HJ8Pbv/view?usp=sharing">clique aqui</a>
+
+Teste 10: <a href ="https://drive.google.com/file/d/1ngKACIncHmSVJegwmxZrF0bUezFh-pzb/view?usp=sharing">clique aqui</a>
+
+Teste 11: <a href ="https://drive.google.com/file/d/1HDuJq6SMkLjXkvybAC4pj0hxGFrazq5K/view?usp=sharing">clique aqui</a>
+
+#### Vídeos do Protótipo com MQTT e I2C
+
+Teste 1: <a href ="https://drive.google.com/file/d/1NFqt6ItmqkQn0R1lPlvpYyRInMXPT5k2/view?usp=drive_link">clique aqui</a>
+
+Teste 3: <a href ="https://drive.google.com/file/d/1TZN5wJH8a5yvLyBCI3qUkGYLqZiweX1G/view?usp=drive_link">clique aqui</a>
+
+Teste 4: <a href ="https://drive.google.com/file/d/1ObHYvVgnAz8LPUNh2ib28PEkz-OBR4z5/view?usp=drive_link">clique aqui</a>
+
+Teste 5: <a href ="https://drive.google.com/file/d/1dnzOlQDkzy-FUsMaD_QII_893Jg_msOM/view?usp=drive_link">clique aqui</a>
+
+Teste 9: <a href ="https://drive.google.com/file/d/1zmmQgoM68qckADo5rOZp77E-jTNTfpUc/view?usp=drive_link">clique aqui</a>
+
+#### Vídeos dos Casos de Teste
+
+Casos de teste 1 e 2: <a href ="https://drive.google.com/file/d/1tzUXLQgGDXb-oRwvr6_70QX7nAE4zWzD/view?usp=sharing">clique aqui</a>
+
+Casos de teste 1 e 3: <a href ="https://drive.google.com/file/d/1XB42-Vbs2pXk_Liww7MBGopIYASPyE2p/view?usp=sharing">clique aqui</a>
+
+Caso de teste 4: <a href ="https://drive.google.com/file/d/1V918w86WncZriNogZIEXDBEyBb32I5A0/view?usp=sharing">clique aqui</a>
+
+#### Teste de Guerrilha
+
+Gravação do teste de guerrilha: <a href ="https://drive.google.com/drive/folders/1VFtYTk79e0i29xc2zMzn4aJW-6M7Ema1?usp=sharing">clique aqui</a>
+
+Planilha detalhada do teste de guerrilha: <a href ="https://docs.google.com/spreadsheets/d/1UBzCzrALRhW_4xhJwfolIFnPQa5EK8EBW8H_TJGqCEc/edit?usp=sharing">clique aqui</a>
+
+
