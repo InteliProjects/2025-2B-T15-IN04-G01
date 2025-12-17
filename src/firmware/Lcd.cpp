@@ -1,6 +1,6 @@
 #include "Lcd.h"
 #include <Arduino.h>
-#include "../Led/Led.h"
+#include "Led.h"
 
 //Instanciando o lcd.
 LiquidCrystal_I2C lcd(0x27, 16, 2);
