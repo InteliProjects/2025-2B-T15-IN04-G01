@@ -2059,11 +2059,39 @@ void ubidotsLoop() {
 
 <br>
 
-&ensp; Na sub-seção abaixo, você encontra os diagramas referentes aos casos de teste 2, 3 e 4.
+&ensp; Na sub-seção abaixo, você encontra os diagramas referentes aos casos de teste 1, 2 e 3.
 
 ##### Diagramas de sequência UML
 
+&ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 1: "feedback de inicialização". 
 
+(ADICIONAR FLUXO)
+
+<p align="center"> Figura X - Diagrama de Sequência UML Caso de teste 1 </p>
+
+(ADICIONAR DIAGRAMA)
+
+<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+
+&ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 2: "conexão com rede Wi-Fi".
+
+(ADICIONAR FLUXO)
+
+<p align="center"> Figura X - Diagrama de Sequência UML Caso de teste 2 </p>
+
+(ADICIONAR DIAGRAMA)
+
+<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+
+&ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 3: "modo offline".
+
+(ADICIONAR FLUXO)
+
+<p align="center"> Figura X - Diagrama de Sequência UML Caso de teste 3 </p>
+
+(ADICIONAR DIAGRAMA)
+
+<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
 
 ### <a name="c6"></a> 3.4.6. Teste de Guerrilha
 
