@@ -72,7 +72,7 @@
 ## 🗃 Histórico de lançamentos
 
 * 0.5.0 - 19/12/2025
-    * 
+    * **[sprint 5]**: protótipo final do projeto, código final do projeto, refino da arquitetura da solução, revisão do manual de instruções e adequação aos critérios de qualidade GITHUB.
 * 0.4.0 - 05/12/2025
     * **[sprint 4]**: desenvolvimento do manual de instruções (inclusive com possibilidade de descarte), refatoração do código, protótipo físico do projeto (online) com testes feitos com diagramas de sequência UML e estruturação da arquitetura do protótipo com diagrama de blocos.
 * 0.3.0 - 19/11/2025
