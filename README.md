@@ -8,6 +8,8 @@
 
 # Barbegazi
 
+&nbsp; &nbsp; &nbsp; &nbsp; Vídeo de demosntração do protótipo final: https://youtu.be/a1OzWTKm4RI?si=7x0wG2aOwWLt7kqU <a href = "https://docs.google.com/document/d/1NhJ3-o2fYVsUQt3EWY3GJMs-497ip54W/edit?usp=sharing&ouid=107355196202862107786&rtpof=true&sd=true">Vídeo</a>
+
 ## OS++
 
 ## 👨‍🎓 Integrantes: 
@@ -35,173 +37,59 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Link do vídeo demonstrativo: <a href = "">a ser adicionado na sprint 5</a>.
 
-## 📁 Estrutura de pastas
+## 📁 Estrutura de Pastas
+&nbsp; &nbsp; &nbsp; &nbsp;Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
-Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
+- assets: aqui estão os arquivos relacionados a parte gráfica do projeto, ou seja, as imagens e vídeos que os representam.
 
-- <b>assets</b>: aqui estão os arquivos relacionados a parte gráfica do projeto, ou seja, as imagens e vídeos.
+- documents: aqui estão todos os documentos do projeto, incluindo o manual de instruções e a pasta other (que possui guia-de-instalacao.md).
 
-- <b>documents</b>: aqui estão todos os documentos do projeto, incluindo o manual de instruções.
+- src: Todo o código fonte criado para o desenvolvimento do projeto, incluindo firmware e código do circuito RC.
 
-- <b>src</b>: todo o código fonte criado para o desenvolvimento do projeto, incluindo arquivos .cpp e .h.
+- README.md: arquivo que serve como guia e explicação geral sobre o projeto (o mesmo que você está lendo agora).
 
-- <b>README.md</b>: arquivo que serve como guia e explicação geral sobre o projeto (o mesmo que você está lendo agora).
+<br>
+
+```
+├── assets/                     # Imagens utilizadas
+│
+├── documents/                  # Documentação geral do projeto
+│   └── other/                  # Pasta para arquivos complementares de documentação
+│
+├── src/
+│   └── firmware/               # Código-fonte do firmware embarcado
+│       └── main.cpp            # Arquivo principal do firmware
+│       └── Ubidots.h
+│       └── Ubidots.cpp
+│       └── CartaoSD.h
+│       └── CartaoSD.cpp
+│       └── Led.h
+│       └── Led.cpp
+│       └── Lcd.h
+│       └── Lcd.cpp
+│   └── codigoGraficoArtefatoMatematica/ # Gráfico de circuito RC
+│       └── codigo.py
+│
+├── .gitignore
+├── README.md                   # Documentação principal do repositório
+└── platformio.ini              # Configurações do PlatformIO
+└── wokwi.toml                  # Arquivo para configurações da placa
+└── diagram.json                # Simulação do projeto
+└── desktop.ini                 # Configurações do Windows
+```
+
 
 ## 🔧 Instalação
 
-### Sistema operacional
-O projeto pode ser executado em:
+&nbsp; &nbsp; &nbsp; &nbsp;O guia com as instruções de instalação necessárias para o uso efetivo do projeto pode ser acessado a partir do seguinte link: <a href = "https://github.com/Inteli-College/2025-2B-T15-IN04-G01/blob/docs/ajustar-readme/documents/other/guia-de-instalacao.md">Guia de Instalação</a>
 
-- Windows 10 ou superior
-- macOS 10.15+
-- Distribuições Linux como Ubuntu 20.04+, Debian ou CentOS
-
-O projeto utiliza PlatformIO, compatível com todos os sistemas acima.
-
----
-<br>
-
-### Linguagem de programação
-Este projeto foi desenvolvido utilizando a linguagem de programação C++, muito comum para projetos de sistemas embarcados.
-
----
-<br>
-
-### Pré-requisitos
-#### 1) Instalar o Visual Studio Code
-&nbsp; &nbsp; &nbsp; &nbsp;Antes de instalar o PlatformIO, é necessário possuir o Visual Studio Code instalado.
-
-&nbsp; &nbsp; &nbsp; &nbsp;Download: <a href = "https://code.visualstudio.com/">Instale o VS Code clicando aqui</a>
-
-<br>
-
-#### 2) Instale o PlatformIO no VS Code
-&nbsp; &nbsp; &nbsp; &nbsp;Abra o VS Code, vá até a aba Extensões, procure por PlatformIO IDE e clique em Install (figura 1).
-
-<div align = "center">
-<p>Figura 1 - PlatformIO</p>
-   <img src="./assets/imagens-readme-sprint4/platformio.png"  border="0">
-<p>Fonte: material produzido pelos autores (2025).</p>
-</div>
-
-&nbsp; &nbsp; &nbsp; &nbsp;As dependências de firmware (como bibliotecas) são gerenciadas automaticamente pelo PlatformIO através do arquivo platformio.ini. Desse modo, as principais bibliotecas que foram utilizadas foram:
-- Adafruit MPU6050 @ 2.2.6: utilizada para realizar leituras do acelerômetro MPU6050;
-
-- Adafruit Unified Sensor @ 1.1.14: biblioteca de abstração que padroniza a interface de sensores Adafruit;
-
-- Adafruit BusIO @ 1.16.1: suporte à comunicação I2C/SPI necessária para sensores como o MPU6050;
-
-- LiquidCrystal_I2C @ 1.1.4: biblioteca destinada ao controle do display LCD 16x2 via comunicação I2C.
-
-- Ubidots MQTT for ESP32 @ 1.0: responsável pela comunicação MQTT com a plataforma Ubidots, permitindo o envio de dados do acelerômetro e do piezoelétrico usados neste projeto.
-
-&nbsp; &nbsp; &nbsp; &nbsp;Observação: essas bibliotecas são automaticamente instaladas pelo PlatformIO ao compilar o projeto pela primeira vez.
-<br>
-
-#### 3)Instale o git 
-&nbsp; &nbsp; &nbsp; &nbsp;Para obter o código-fonte do projeto, você pode cloná-lo diretamente utilizando o git (versões a partir de 2.30). Caso ainda não tenha o git instalado, baixe-o <a href = "https://git-scm.com/">clicando aqui.</a>
-<br>
-
-#### 4) Instalar os drivers do ESP32 (CH340/CP210x)
-&nbsp; &nbsp; &nbsp; &nbsp;Para que o computador reconheça o ESP32 (microcontrolador usado neste projeto) corretamente, pode ser necessário instalar os drivers USB, dependendo do modelo da placa utilizada. Os drivers mais comuns são:
-
-- Driver CH340: muito usado em placas ESP32 genéricas. <a href = "https://sparks.gogo.co.nz/ch340.html">Download</a>
-
-- Driver CP210x (CP2102/CP2104/CP2101...): utilizado em muitas placas DevKit. <a href = "https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers">Download</a>
-
- 
-Após instalar o driver adequado, reconecte o ESP32 ao USB para que a porta serial seja exibida no PlatformIO.
-<br>
-
-#### 5) Criar uma conta no Ubidots
-&nbsp; &nbsp; &nbsp; &nbsp;O projeto envia os dados dos sensores para a plataforma Ubidots utilizando o protocolo MQTT. Para isso, é necessário configurar uma conta e obter o token de acesso.
-
-- Crie uma conta no Ubidots: <a href="https://ubidots.com/">Clique aqui para acessar</a>  
- <br>
-
-### Clonando o repositório
-#### 1) Abra o terminal ou prompt de comando
-No Windows, pode ser o PowerShell, CMD ou o terminal embutido no VS Code.
-
-#### 2) Execute o comando abaixo:
-
-```bash
-git clone https://github.com/Inteli-College/2025-2B-T15-IN04-G01.git
-```
-<br>
-
-#### 3) Acesse a pasta do projeto:
-&nbsp; &nbsp; &nbsp; &nbsp;Execute o comando abaixo no terminal para abrir a pasta do projeto:
-
-```bash
-cd 2025-2B-T15-IN04-G01
-```
-
-<br>
-
-#### 4) Abra o projeto no VS Code com PlatformIO com o seguinte comando no terminal:
-
-```bash
-code .
-```
-<br>
-
-### Configurando o Ubidots
-- No painel do Ubidots, acesse Devices, depois Create Device e crie um novo dispositivo (ex.: esp32-sensor).  
-- Em seguida, acesse o dispositivo criado e selecione o token gerado no lado esquerdo da tela (figura 2).
-
-<div align = "center">
-<p>Figura 2 - Ubidots</p>
-   <img src="./assets/imagens-readme-sprint4/ubidots.png"  border="0">
-<p>Fonte: material produzido pelos autores (2025).</p>
-</div>
-<br>
-
-- Substitua esta linha no src/firmware/Ubidots/Ubidots.cpp pelo seu token gerado no Ubidots:
-
-```cpp
-const char *UBIDOTS_TOKEN = "Insira seu token do Ubidots";
-```
-<br>
-
-&nbsp; &nbsp; &nbsp; &nbsp;As variáveis de aceleração e vibração do piezoelétrico serão criadas automaticamente após o primeiro envio de dados do ESP32. 
-<br>
-<br>
-
-### Modificando a rede WI-FI
-&nbsp; &nbsp; &nbsp; &nbsp;Vá no arquivo src/firmware/Ubidots/Ubidots.cpp e coloque as suas credenciais de rede, ou seja, insira o SSID da sua rede (o nome dela) e a senha.
-
-```cpp
-//Credenciais de rede (WI-FI).
-const char* WIFI_SSID = "Inteli.Iot";
-const char* WIFI_PASS = "XXXXXXXXXXXXXXX";
-```
-<br>
-
-### Criar o dashboard no Ubidots
-&nbsp; &nbsp; &nbsp; &nbsp;Você pode visualizar as informações em tempo real criando um dashboard personalizado no Ubidots.
-
-&nbsp; &nbsp; &nbsp; &nbsp;Siga os passos abaixo:
-
-- Acesse o menu lateral e clique em Dashboards, depois em New Dashboard;  
-- Dê um nome ao painel, por exemplo: monitoramento de vibração e aceleração;  
-- Clique em Add Widget e escolha o tipo de visualização desejado (indicadores, gráficos de linha, medidores etc.);
-- Em seguida, selecione a variável correspondente (ex.: acelerometro_x);
-- Configure limites, cores e estilo conforme queira.
-
-&nbsp; &nbsp; &nbsp; &nbsp;Ao finalizar, o dashboard exibirá os dados enviados pelo ESP32 em tempo real, permitindo monitoramento contínuo e análise visual dos sensores utilizados.
-<br>
-<br>
-
-&nbsp; &nbsp; &nbsp; &nbsp;Link para o manual de instruções: https://docs.google.com/document/d/1NhJ3-o2fYVsUQt3EWY3GJMs-497ip54W/edit?usp=sharing&ouid=107355196202862107786&rtpof=true&sd=true
-
-<br>
+&nbsp; &nbsp; &nbsp; &nbsp;Ademais, o manual com instruções, que contém mais detalhadamente informações acerca de configurações, montagem, possíveis problemas, entre outras orientações, pode ser acessado a partir do seguinte link: <a href = "https://docs.google.com/document/d/1NhJ3-o2fYVsUQt3EWY3GJMs-497ip54W/edit?usp=sharing&ouid=107355196202862107786&rtpof=true&sd=true">Manual de Instruções</a>
 
 
 ## 🗃 Histórico de lançamentos
 
 * 0.5.0 - 19/12/2025
-    * 
+    * **[sprint 5]**: protótipo final do projeto, código final do projeto, refino da arquitetura da solução, revisão do manual de instruções e adequação aos critérios de qualidade GITHUB.
 * 0.4.0 - 05/12/2025
     * **[sprint 4]**: desenvolvimento do manual de instruções (inclusive com possibilidade de descarte), refatoração do código, protótipo físico do projeto (online) com testes feitos com diagramas de sequência UML e estruturação da arquitetura do protótipo com diagrama de blocos.
 * 0.3.0 - 19/11/2025
@@ -212,4 +100,5 @@ const char* WIFI_PASS = "XXXXXXXXXXXXXXX";
     * **[sprint 1]**: documentação do domínio dos fundamentos de negócio e das personas referentes ao projeto, elaboração dos requisitos funcionais e reaização do protótipo inicial do projeto usando o simulador wokwi.
 
 ## 📋 Licença/License
-<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Inteli-College/2025-2B-T15-IN04-G01.git">Barbegazi</a> by Inteli is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
+
+<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Inteli-College/2025-2B-T15-IN04-G01.git">Barbegazi</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" >Inteli, <a href="https://www.linkedin.com/in/alessandra-ns-sena?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Alessandra Nascimento Santos Sena</a>, <a href="https://www.linkedin.com/in/isabela-pe%C3%A7anha-27b91a356/">Isabela Rosati Peçanha</a>, <a href="https://www.linkedin.com/in/luana-de-jesus-lima/">Luana de Jesus Lima</a>, <a href="https://www.linkedin.com/in/luizhinuy/">Luiz Felipe Paravatti Maciel Hinuy</a>, <a href="https://www.linkedin.com/in/mariana-pereira-de-souza1/">Mariana Pereira de Souza</a>, <a href="https://www.linkedin.com/in/paulo-vitor-barros-de-almeida/">Paulo Vitor Barros de Almeida</a>, <a href="https://www.linkedin.com/in/sarah-araujo-duarte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">Sarah Araujo Duarte</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>

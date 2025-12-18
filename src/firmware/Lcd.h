@@ -10,3 +10,4 @@ void selecionarPista();
 bool pistaEscolhida();
 int tipoDePista();
 String obterNomePista();
+extern unsigned long tempoInicialTeste;

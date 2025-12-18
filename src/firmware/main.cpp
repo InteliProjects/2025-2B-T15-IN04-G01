@@ -1,11 +1,11 @@
 //Incluindo os headers que foram criados para cada parte do projeto.
 #include <Arduino.h>
-#include "Sensores/Acelerometro/Acelerometro.h"
-#include "Sensores/Piezoeletrico/Piezoeletrico.h"
-#include "Lcd/Lcd.h"
-#include "Led/Led.h"
-#include "Ubidots/Ubidots.h"
-#include "CartaoSD/CartaoSD.h"
+#include "Acelerometro.h"
+#include "Piezoeletrico.h"
+#include "Lcd.h"
+#include "Led.h"
+#include "Ubidots.h"
+#include "CartaoSD.h"
 #include <WiFi.h>
 
 //Variável de controle para verificar se havia teste em execução anterior.
@@ -126,8 +126,13 @@ void loop() {
     //Atualizando LCD.
     atualizarLCD(ax, ay, az, piezo);
 
+    //Variáveis para controlar o tempo em que os dados dos sensores foram registrados (conforme mencionado pelo parceiro na sprint review 4).
+    unsigned long tempoDecorrido = millis() - tempoInicialTeste;
+    float tempoSegundos = tempoDecorrido/1000.0;
+
     //Gravando no SD.
-    gravarLinhaNoCsv(ax, piezo, ay, az);
+    //ALTERAÇÃO NA SPRINT 5: ADICIONAR COLUNA DE TEMPO DE REGISTRO DOS DADOS.
+    gravarLinhaNoCsv(ax, piezo, ay, az, tempoSegundos);
 
     //Se há conexão WI-FI, vai tudo pro Ubidots diretamente (os dados ainda ficam salvos no SD).
     if(WiFi.status() == WL_CONNECTED){

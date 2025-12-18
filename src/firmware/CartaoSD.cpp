@@ -2,8 +2,8 @@
 #include <SD.h>
 #include <SPI.h>
 #include <Arduino.h>
-#include "../Ubidots/Ubidots.h"
-#include "../Lcd/Lcd.h"
+#include "Ubidots.h"
+#include "Lcd.h"
 
 //Variável para guardar o nome do arquivo .csv
 String nomeDoArquivo = "";
@@ -88,7 +88,8 @@ void iniciarArquivoCsv(){
         arquivoNovo.println(pista);
 
         //Cabeçalhos para os dados dos sensores.
-        arquivoNovo.println("aceleracao_x,piezo,aceleracao_y,aceleracao_z");
+        //ALTERAÇÃO NA SPRINT 5: ADICIONAR COLUNA DE TEMPO DE REGISTRO DOS DADOS E REORGANIZAÇÃO DAS COLUNAS (AS DE ACELERAÇÃO ESTÃO UMA DO LADO DA OUTRA AGORA).
+        arquivoNovo.println("aceleracao_x(m/s²),aceleracao_y(m/s²),aceleracao_z(m/s²),piezoeletrico(C/N),tempo(s)");
         arquivoNovo.close();
         Serial.println("Arquivo que foi criado: ");
         Serial.println(nomeDoArquivo);
@@ -99,7 +100,7 @@ void iniciarArquivoCsv(){
 
 
 //Função para gravar dados dos sensores no .csv
-void gravarLinhaNoCsv(float ax, float piezo, float ay, float az){
+void gravarLinhaNoCsv(float ax, float piezo, float ay, float az, float tempo){
     //Se não existe arquivo criado, não faz nada.
     if(nomeDoArquivo == ""){
         return;
@@ -110,13 +111,16 @@ void gravarLinhaNoCsv(float ax, float piezo, float ay, float az){
 
     //Se o arquivo existe, é criado um .csv com os dados dos sensores. Se não, aparece que o arquivo não existe.
     if(arquivo){
+        //ALTERAÇÃO NA SPRINT 5: ADICIONAR COLUNA DE TEMPO DE REGISTRO DOS DADOS.
         arquivo.print(ax);
-        arquivo.print(",");
-        arquivo.print(piezo);
         arquivo.print(",");
         arquivo.print(ay);
         arquivo.print(",");
-        arquivo.println(az);
+        arquivo.print(az);
+        arquivo.print(",");
+        arquivo.print(piezo);
+        arquivo.print(",");
+        arquivo.println(tempo);
         arquivo.close();
     }else{
         Serial.println("O arquivo não existe, meu caro dev!");
@@ -207,9 +211,9 @@ bool enviarArquivoParaUbidots(String nome) {
 
         //Convertendo cada parte da linha para float.
         float ax = linha.substring(0, p1).toFloat();
-        float piezo = linha.substring(p1 + 1, p2).toFloat();
-        float ay = linha.substring(p2 + 1, p3).toFloat();
-        float az = linha.substring(p3 + 1).toFloat();
+        float ay = linha.substring(p1 + 1, p2).toFloat();
+        float az = linha.substring(p2 + 1, p3).toFloat();
+        float piezo = linha.substring(p3 + 1).toFloat();
 
         //Envio dos dados para o Ubidots.
         publicarUbidots(ax, piezo, ay, az);
