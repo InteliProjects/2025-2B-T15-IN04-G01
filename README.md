@@ -8,6 +8,8 @@
 
 # Barbegazi
 
+&nbsp; &nbsp; &nbsp; &nbsp; Vídeo de demosntração do protótipo final: https://youtu.be/a1OzWTKm4RI?si=7x0wG2aOwWLt7kqU <a href = "https://docs.google.com/document/d/1NhJ3-o2fYVsUQt3EWY3GJMs-497ip54W/edit?usp=sharing&ouid=107355196202862107786&rtpof=true&sd=true">Vídeo</a>
+
 ## OS++
 
 ## 👨‍🎓 Integrantes: 
