@@ -40,7 +40,7 @@
 
 - assets: aqui estão os arquivos relacionados a parte gráfica do projeto, ou seja, as imagens e vídeos que os representam.
 
-- documents: aqui estão todos os documentos do projeto, incluindo o manual de instruções e a pasta other (que possui guia-de-instalacao.md).
+- documents: aqui estão todos os documentos do projeto, incluindo o manual de instruções e a pasta outros (que possui guia-de-instalacao.md).
 
 - src: Todo o código fonte criado para o desenvolvimento do projeto, incluindo firmware e código do circuito RC.
 
@@ -79,7 +79,7 @@
 
 ## 🔧 Instalação
 
-&nbsp; &nbsp; &nbsp; &nbsp;O guia com as instruções de instalação necessárias para o uso efetivo do projeto pode ser acessado a partir do seguinte link: <a href = "https://github.com/Inteli-College/2025-2B-T15-IN04-G01/blob/docs/ajustar-readme/documents/other/guia-de-instalacao.md">Guia de Instalação</a>
+&nbsp; &nbsp; &nbsp; &nbsp;O guia com as instruções de instalação necessárias para o uso efetivo do projeto pode ser acessado a partir do seguinte link: <a href = "https://github.com/Inteli-College/2025-2B-T15-IN04-G01/blob/main/document/outros/guia-de-instalacao.md">Guia de Instalação</a>
 
 &nbsp; &nbsp; &nbsp; &nbsp;Ademais, o manual com instruções, que contém mais detalhadamente informações acerca de configurações, montagem, possíveis problemas, entre outras orientações, pode ser acessado a partir do seguinte link: <a href = "https://docs.google.com/document/d/1NhJ3-o2fYVsUQt3EWY3GJMs-497ip54W/edit?usp=sharing&ouid=107355196202862107786&rtpof=true&sd=true">Manual de Instruções</a>
 
