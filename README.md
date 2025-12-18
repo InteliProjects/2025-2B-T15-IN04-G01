@@ -8,8 +8,6 @@
 
 # Barbegazi
 
-&nbsp; &nbsp; &nbsp; &nbsp; Vídeo de demosntração do protótipo final: https://youtu.be/a1OzWTKm4RI?si=7x0wG2aOwWLt7kqU <a href = "https://docs.google.com/document/d/1NhJ3-o2fYVsUQt3EWY3GJMs-497ip54W/edit?usp=sharing&ouid=107355196202862107786&rtpof=true&sd=true">Vídeo</a>
-
 ## OS++
 
 ## 👨‍🎓 Integrantes: 
@@ -35,7 +33,7 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, este projeto consiste em uma solução IoT (Internet of Things) direcionada à empresa automotiva Renault. Tal proposta visa adquirir dados dinâmicos (como aceleração e força) dos veículos da marca francesa (por meio de sensores piezoelétricos e acelerômetros) e transmiti-los a uma plataforma as a service, a fim de entender com profundidade a relação entre esses dados e ruídos que surgem nos carros da companhia em diferentes perfis de pista (asfaltada, rural etc). Nesse sentido, busca-se obter uma base de dados robusta por intermédio desse sistema embarcado, com o objetivo de tornar as simulações virtuais de teste de ruídos Squeak and Rattle (já realizadas pela Renault) mais precisas, aproximando virtual do real e eliminando esses ruídos antes mesmo da produção em larga escala dos carros testados. Portanto, a partir da eliminação desses ruídos, a Renault possibilitará uma melhor experiência de usuário aos seus clientes finais, uma vez que esse é um dos principais tópicos de reclamação deles no que tange aos veículos da marca.
 
-&nbsp; &nbsp; &nbsp; &nbsp;Link do vídeo demonstrativo: <a href = "">a ser adicionado na sprint 5</a>.
+&nbsp; &nbsp; &nbsp; &nbsp;Link do vídeo demonstrativo: <a href = "https://youtu.be/a1OzWTKm4RI?si=7x0wG2aOwWLt7kqU">clique aqui para ver o vídeo</a>.
 
 ## 📁 Estrutura de Pastas
 &nbsp; &nbsp; &nbsp; &nbsp;Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
@@ -53,8 +51,8 @@
 ```
 ├── assets/                     # Imagens utilizadas
 │
-├── documents/                  # Documentação geral do projeto
-│   └── other/                  # Pasta para arquivos complementares de documentação
+├── document/                  # Documentação geral do projeto
+│   └── outros/                  # Pasta para arquivos complementares de documentação
 │
 ├── src/
 │   └── firmware/               # Código-fonte do firmware embarcado

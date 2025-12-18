@@ -694,9 +694,6 @@
 Após a conversa, ele se aprofunda na análise das métricas geradas, buscando compreender melhor os padrões de vibração e ruído, com o objetivo de aperfeiçoar os testes de simulação Squeak and Rattle e elevar ainda mais a precisão dos resultados.
 
 ## 3.3. Solução Técnica
-
-_Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
-
 ### 3.3.1. Requisitos Funcionais
 
 &nbsp; &nbsp; &nbsp; &nbsp;Os requisitos funcionais falam sobre as especificações do que um sistema deve fazer, suas funcionalidades e interações com o usuário de forma detalhada. No quadro abaixo, as funcionalidade e especificações do projeto Barbegazi devem ser encontradas.
@@ -1056,7 +1053,7 @@ _Link do vídeo de explicação da arquitetura do protótipo_: <a href ="https:/
 #### Usuários
 &nbsp; &nbsp; &nbsp; &nbsp;Os usuários finais (piloto de teste e engenheiro de simulação) podem visualizar os dados por meio de dispositivos mobile, desktop ou híbrido, basta ter acesso ao dashboard criado no Ubidots.
 
-### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
+### 3.3.5. Arquitetura Refinada da Solução
 &nbsp; &nbsp; &nbsp; &nbsp;Em linhas gerais, o refinamento da arquitetura da solução consiste no aprimoramento do planejamento da execução de um projeto. Nesse sentido, com base na seção 3.3.3 (que não recebeu nenhum apontamento formal de melhoria durante a sprint 3), não se realizou nenhuma alteração para esta seção (3.3.5, feita na sprint 5). Além disso, os requisitos funcionais e não funcionais foram corrigidos durante a sprint 3, ou seja, todos os pontos elencados na arquitetura da solução (3.3.3) já estavam em conformidade com os requisitos atualizados. Desse modo, não foram realizadas alterações no que se refere à arquitetura da solução, uma vez que que não foram solicitadas mudanças.
 
 ## 3.4. Resultados
