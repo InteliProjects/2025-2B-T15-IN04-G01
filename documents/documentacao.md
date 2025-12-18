@@ -2029,8 +2029,69 @@ void ubidotsLoop() {
 
 ### 3.4.5. Protótipo Final do Projeto
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
-Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+&ensp; Nesta seção você está prestes a conhecer mais sobre as últimas atualizações do sistema e a versão final do protótipo da solução Barbegazi, onde foi realizada a construção da case para englobar o sistema embarcado. A seguir você encontrará as figuras sobre o resultado final. 
+
+<p align="center">Figura 36 - Foto frontal da case.</p>
+
+![Case 1](<../assets/foto da case.png>)
+
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
+
+<br>
+
+<p align="center">Figura 37 - Foto superior da case.</p>
+
+![foto de lado](<../assets/foto de lado da case.png>)
+
+<p align="center"> Fonte: material produzido pelos autores (2025). </p>
+
+&ensp; Não houve nenhuma alteração sobre a visualização de dados na plataforma Ubidots, porém ocorreram mudanças relacionadas ao fluxo de utilização da solução na visão do usuário piloto de teste. Dito isso, nós repartimos o segundo diagrama UML em três diagramas que ilustram os fluxos descritos na tabela da seção 3.4.4. A seguir, você encontrará estes diagramas, bem como a devida descrição e novamente o quadro de casos de teste elaborado. 
+
+<p align="center"> Quadro 11 - Casos de teste elaborados na seção 3.4.4 </p>
+
+| # | Descrição | Objetivo | Pré-condição | Procedimento do teste | Resultado esperado | Observações |
+|----|-------------|-----------|---------------|---------------|--------------------|-----------|
+| 1 | Feedback de inicialização | O protótipo sinaliza por meio do LED vermelho para o usuário piloto de teste quando o dispositivo está pronto para ser inicializado. | O dispositivo com LCD precisa estar devidamente posicionado no carro conforme o descrito no manual de instruções, conectado a uma fonte de 5V. | O piloto de teste verifica se o LED vermelho está ativo. | O LED vermelho está ativo, demonstrado que a solução está pronta para ser configurada. | Sucesso |
+| 2 | Conexão com rede Wi-Fi | O protótipo sinaliza para o usuário piloto de teste quando o dispositivo está em conexão com rede Wi-Fi para que aconteça o envio dos dados coletados durante a execução do teste. | Se o dispositivo estiver conectado a rede Wi-Fi, o LED verde se apresentará ativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V e estar próximo a rede Wi-Fi definida. | O LED está ativo | Sucesso |
+| 3 | Modo Offline | O protótipo sinaliza para o usuário piloto de teste que o dispositivo não está em conexão com rede Wi-Fi. | Se o dispositivo não estiver em conexão a rede Wi-Fi, o LED verde se apresentará inativo. | O piloto de teste precisa estar com o dispositivo conectado a fonte de alimentação de 5V e estar longe da rede Wi-Fi definida. | O LED está apagado | Sucesso |
+| 4 | Visualização dos dados coletados por meio da plataforma | O engenheiro de simulação visualiza e exporta os dados coletados na plataforma de visualização. | Ao findar do teste, se o dispositivo estiver conectado a rede Wi-Fi, os dados coletados serão visualizados na plataforma de visualização de dados. | O teste foi finalizado e o dispositivo está em um local de conexão de rede Wi-Fi. | Os dados foram enviados para a plataforma | Sucesso |
+
+<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+
+<br>
+
+&ensp; Na sub-seção abaixo, você encontra os diagramas referentes aos casos de teste 1, 2 e 3.
+
+##### Diagramas de sequência UML
+
+&ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 1: "feedback de inicialização". 
+
+Usuário (Piloto de teste) --> botão de iniciar: o usuário seleciona o botão de iniciar presente na case da solução.
+Microcontrolador (ESP32) --> LED vermelho: ao acionar o botão de iniciar o teste, o LED vermelho é acionado.
+Usuário (Piloto de teste) --> LED vermelho: o usuário percebe que o dispositivo está pronto para a seleção de pista. 
+
+&ensp; A seguir você encontra o diagrama destinado este fluxo.
+
+<p align="center"> Figura 37 - Diagrama de Sequência UML Caso de teste 1 </p>
+
+![Caso de teste 1](<../assets/Caso de teste 2.png>)
+
+<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+
+&ensp; O fluxo aqui descrito e diagrama a seguir falam sobre o caso de teste 2: "conexão com rede Wi-Fi". Assim como o caso de teste 3 também: "modo offline"
+
+Dispositivo IoT (Solução) --> Rede Wi-Fi: o dispositivo tenta conectar a rede Wi-Fi, por meio do protocolo MQTT.
+Dispositivo IoT (Solução) --> LED verde: se o dispositivo detectar conexão com a rede Wi-Fi, o microcontrolador aciona o LED verde, sinalizando esta conexão. 
+
+&ensp; A seguir, você encontra um diagrama UML que descreve a situação:
+
+<p align="center"> Figura 38 - Diagrama de Sequência UML Caso de teste 2 e 3 </p>
+
+![caso de teste 2](<../assets/Caso de teste 3.png>)
+
+<p align ="center"> Fonte: material produzido pelos autores (2025). </p>
+
+&ensp; Desta forma, fica-se explicito o funcionamento de cada caso de teste desenvolvido e aplicado ao projeto. Para consultar a realização dos testes novamente, por favor acesse os links disponibilizados na seção 3.4.4. 
 
 ### <a name="c6"></a> 3.4.6. Teste de Guerrilha
 
@@ -2327,7 +2388,7 @@ void loop() {
 
 &emsp;Após a coleta de dados de tensão do circuito, obtivemos o seguinte gráfico de tensão por tempo (o código do gráfico se encontra no arquivo grafico.py):
 
-<p align="center"> Figura 38 - Gráfico de Tensão (V) por Tempo (S)</p>
+<p align="center"> Figura 39 - Gráfico de Tensão (V) por Tempo (S)</p>
 <img src="../assets/grafico-corrigido.png">
 <p align="center">Fonte: material produzido pelos autores (2025).</p>
 <br>
